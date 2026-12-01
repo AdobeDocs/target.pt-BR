@@ -134,7 +134,7 @@ O SPA VEC não é compatível com o Direcionamento automático, mas as atividade
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | Sim |
 | [Públicos-alvo da Experience Cloud](/help/main/c-integrating-target-with-mac/mmp.md) | Sim |
-| [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | Sim |
+| [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=pt-BR){target=_blank} | Sim |
 | [Fragmentos de experiência do AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | Sim |
 
 ## Recursos compatíveis {#supported-features}

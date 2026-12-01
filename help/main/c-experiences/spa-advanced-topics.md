@@ -131,7 +131,7 @@ As configurações de **[!UICONTROL Entrega de página]** definem as regras que 
 
 ![Caixa de diálogo de opções de Entrega de página](/help/main/c-experiences/assets/page-delivery.png)
 
-Com as configurações de **[!UICONTROL Entrega de página]** mostradas acima, uma atividade [!DNL Target] é qualificada e executada quando um visitante acessa diretamente `https://www.adobe.com` *ou* em qualquer URL que contenha `https://www.adobe.com/products`. Essa configuração funciona para qualquer aplicativo de várias páginas no qual cada interação com a página chama um recarregamento de página, pois a at.js recupera as atividades qualificadas para o URL ao qual o usuário navega.
+Com as configurações de **[!UICONTROL Entrega de página]** mostradas acima, uma atividade [!DNL Target] é qualificada e executada quando um visitante acessa diretamente `https://www.adobe.com/br` *ou* em qualquer URL que contenha `https://www.adobe.com/br/products`. Essa configuração funciona para qualquer aplicativo de várias páginas no qual cada interação com a página chama um recarregamento de página, pois a at.js recupera as atividades qualificadas para o URL ao qual o usuário navega.
 
 Os SPAs funcionam de forma diferente, portanto, as configurações de **[!UICONTROL Entrega de página]** devem ser definidas de forma a permitir que todas as ações sejam aplicadas às Exibições definidas na atividade de SPA VEC.
 
