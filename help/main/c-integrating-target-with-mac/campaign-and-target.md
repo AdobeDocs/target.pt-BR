@@ -102,6 +102,6 @@ Para obter mais informações, consulte a documentação do [!DNL Adobe Campaign
 
 ## Vídeo: Integrar [!DNL Target] com [!DNL Campaign] {#video}
 
->[!VIDEO](https://video.tv.adobe.com/v/35149)
+>[!VIDEO](https://video.tv.adobe.com/v/3508010?captions=por_br)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

@@ -147,31 +147,31 @@ Este vídeo mostra como personalizar a próxima ocorrência com [!DNL Real-Time 
 
 Para obter mais informações, consulte [Personalização de próxima ocorrência com o Real-Time CDP e o Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=pt-BR){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/342981?captions=por_br&quality=12&learn=on)
 
 ### Vídeo: configurar o destino do [!DNL Adobe Target] na [!DNL Real-Time Customer Data Platform]
 
 Este vídeo mostra como configurar o destino [!DNL Adobe Target] no [!DNL Real-Time Customer Data Platform] para iniciar o envio de segmentos e atributos de perfil de [!DNL Real-Time CDP] para [!DNL Target].
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449798/?captions=por_br&learn=on)
 
 ### Vídeo: ativar segmentos e atributos de perfil
 
 Este vídeo mostra como ativar segmentos e atributos de perfil do [!DNL Adobe Real-Time Customer Data Platform] para [!DNL Adobe Target] para exibir conteúdo personalizado em tempo real em sites, aplicativos móveis e outras propriedades digitais.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447360/?captions=por_br&learn=on)
 
 ### Vídeo: usar segmentos da [!DNL Real-Time CDP] no [!DNL Target]
 
 Este vídeo mostra como usar segmentos do [!DNL Real-Time Customer Data Platform] no [!DNL Adobe Target] para fornecer experiências personalizadas em sites e aplicativos móveis.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446832/?captions=por_br&learn=on)
 
 ### Vídeo: usar atributos de perfil da [!DNL Real-Time CDP] no [!DNL Adobe Target]
 
 Este vídeo mostra como usar os atributos de perfil do [!DNL Adobe Real-Time Customer Data Platform] no [!DNL Adobe Target] para fornecer experiências personalizadas em sites e aplicativos móveis.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451898/?captions=por_br&learn=on)
 
 ### Blog e vídeo do [!DNL Adobe Target]: personalização aprimorada de mesma página
 
