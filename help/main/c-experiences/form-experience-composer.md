@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -100,7 +100,7 @@ Use estas opções para fornecer conteúdo que já existe em [!DNL Target].
   1. Selecione a imagem e clique em **[!UICONTROL Editar Links]**.
   1. Insira a URL ou selecione a página do site e clique em **[!UICONTROL Atualizar]**.
 
-* **[!UICONTROL Alterar fragmento de experiência]**: selecione um fragmento de experiência. Consulte [Fragmentos de experiência](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md).
+* **[!UICONTROL Alterar fragmento de experiência]**: selecione um fragmento de experiência. Consulte [Fragmentos de experiência](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 * **[!UICONTROL Alterar fragmento do conteúdo]**: selecione um fragmento do conteúdo. Consulte [Fragmentos de conteúdo](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md).
 * **[!UICONTROL Alterar Oferta de Redirecionamento]**: selecione uma oferta de redirecionamento existente. Consulte [Criar ofertas de redirecionamento](/help/main/c-experiences/c-manage-content/offer-redirect.md).
 * **[!UICONTROL Alterar oferta remota]**: selecione uma oferta remota existente. Consulte [Criar ofertas remotas](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
@@ -151,6 +151,6 @@ Este vídeo demonstra os seguintes tópicos:
 * Entenda quando usar o **[!UICONTROL Experience Composer baseado em formulário]** em vez do **[!UICONTROL Visual Experience Composer]**.
 * Use refinamentos para direcionar um local.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507884?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

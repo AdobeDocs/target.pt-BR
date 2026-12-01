@@ -1,7 +1,7 @@
 ---
 keywords: Analytics como fonte de geração de relatórios;a4t;A4T;requisitos
 description: Saiba como configurar os requisitos da conta de usuário necessários para criar uma atividade baseada em Adobe Analytics no Adobe [!DNL Target] usando o Analytics for [!DNL Target] (A4T).
-title: Quais requisitos de permissão de usuário são necessários para o A4T?
+title: Exigências de permissão do usuário
 feature: Analytics for Target (A4T)
 role: Admin
 level: Intermediate
@@ -27,56 +27,55 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '308'
-ht-degree: 31%
+source-wordcount: '375'
+ht-degree: 6%
 ---
-# Exigências de permissão do usuário
+# Exigências de permissão do usuário {#a4t-permissions}
 
-Informações sobre os requisitos da conta de usuário para criar uma atividade baseada em [!DNL Adobe Analytics] no [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-Para poder selecionar um conjunto de relatórios ao definir uma atividade do [!DNL Analytics], você precisa de uma conta de usuário do [!DNL Analytics] e de uma conta de usuário do [!DNL Target].
+**Nesta página:** saiba mais sobre os requisitos da conta de usuário para criar uma atividade baseada em [!DNL Adobe Analytics] no [!DNL Adobe Target] (A4T).
 
-Suas contas de usuário devem ser configuradas conforme descrito nas seguintes seções:
+>[!ENDSHADEBOX]
+
+A criação de uma atividade baseada em [!DNL Analytics] em [!DNL Target] requer uma conta de usuário [!DNL Analytics] e uma conta de usuário [!DNL Target]. Ambas as contas devem ser configuradas para que um conjunto de relatórios possa ser selecionado quando uma atividade [!DNL Analytics] for definida. A tabela a seguir resume os requisitos e as seções após ela descrevem como atendê-los.
+
+| Produto | Requisito |
+|---|---|
+| [!DNL Adobe Experience Cloud] | As contas de usuário do [!DNL Analytics] e do [!DNL Target] estão vinculadas à Adobe ID, e o usuário é membro de um ou mais grupos do [!DNL Experience Cloud] com acesso ao [!DNL Analytics] e ao [!DNL Target]. |
+| [!DNL Adobe Analytics] | O usuário tem acesso ao conjunto de relatórios e o acesso é concedido ao grupo [!DNL Web Services Access]. |
+| [!DNL Adobe Target] | Nenhum privilégio adicional é necessário. |
 
 ## Adobe Experience Cloud {#section_3931A2FAD38F4A4FA92CC77B92AF3F0D}
 
-Conclua as seguintes tarefas no [!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com):
+As tarefas a seguir vinculam as contas de usuário e configuram a associação de grupo. Conclua-os no [!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com).
 
 ### Vincular contas da solução à Adobe ID
 
-Suas contas de usuário do [!DNL Analytics] e do [!DNL Target] devem estar vinculadas a sua Adobe ID.
+As contas de usuário [!DNL Analytics] e [!DNL Target] devem estar vinculadas à Adobe ID.
 
-Para obter mais informações, consulte [Organizações e vinculação de contas](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=pt-BR).
+Para obter mais informações, consulte [Organizações e vinculação de contas](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en).
 
 ### Configurar a associação do grupo da Experience Cloud
 
-Você deve ser um membro de um ou mais grupos do [!DNL Experience Cloud] com acesso ao [!DNL Analytics] e [!DNL Target].
+O usuário deve ser membro de um ou mais grupos [!DNL Experience Cloud] com acesso a [!DNL Analytics] e [!DNL Target].
 
-Para obter mais informações, consulte [Gerenciar usuários e produtos da Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html?lang=pt-BR).
+Para obter mais informações, consulte [Gerenciar usuários e produtos da Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html).
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 
-Para usar o A4T em um conjunto de relatórios específico, você deve ter acesso a esse conjunto de relatórios e conceder acesso ao grupo [!DNL Web Services Access].
+Para usar o A4T em um conjunto de relatórios específico, o usuário deve ter acesso a esse conjunto de relatórios e acesso deve ser concedido ao grupo [!DNL Web Services Access]. As etapas a seguir verificam o acesso ao conjunto de relatórios e configuram o acesso do grupo.
 
-1. No **[!UICONTROL Admin Console]**, clique em um perfil de produto [!DNL Analytics] e na guia **[!UICONTROL Permissões]**.
+1. No **[!UICONTROL Admin Console]**, clique em um perfil de produto **[!DNL Analytics]** e na guia **[!UICONTROL Permissões]**. A guia lista os conjuntos de relatórios aos quais o perfil tem acesso.
 
-   Você pode ver a quais conjuntos de relatórios o perfil tem acesso.
+1. Verifique se o conjunto de relatórios a ser usado em [!DNL Target] é um dos conjuntos de relatórios listados no perfil de produto do usuário.
 
-1. Verifique se o conjunto de relatórios ao qual você deseja ter acesso no [!DNL Target] está listado no perfil de produto do qual você faz parte.
-
-   A ilustração a seguir é um exemplo de um perfil de produto que tem acesso a todos os conjuntos de relatórios:
+   A ilustração a seguir mostra um perfil de produto com acesso a todos os conjuntos de relatórios:
 
    ![Guia de Permissão do Admin Console](/help/main/c-integrating-target-with-mac/a4t/assets/permissions-tab.png)
 
-1. Configure o acesso ao grupo [!UICONTROL Acesso aos Serviços da Web].
-
-   O acesso ao grupo [!UICONTROL Acesso aos Serviços da Web] em [!DNL Analytics] é necessário para usar [!DNL Analytics] como a fonte de relatórios para [!DNL Target].
-
-
-## Adobe [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
-
-Nenhum privilégio adicional é necessário.
+1. Configure o acesso ao grupo **[!UICONTROL Acesso aos Serviços da Web]**. Esse acesso é necessário para usar [!DNL Analytics] como fonte de relatórios para [!DNL Target].
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

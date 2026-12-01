@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # Fazer upload ou excluir ofertas de imagem {#upload-image-offers}
@@ -43,7 +43,7 @@ Fazer upload de uma imagem a adiciona à biblioteca como uma oferta de imagem. P
 1. Navegue até a imagem a ser adicionada, selecione-a e clique em **[!UICONTROL Abrir]**.
 1. Se necessário, edite o nome do arquivo da imagem e clique em **[!UICONTROL Carregar]**.
 
-## Excluir ofertas ou pastas de imagem
+## Excluir ofertas ou pastas de imagem {#delete-image-offers}
 
 A exclusão remove uma oferta de imagem ou uma pasta da biblioteca. Para excluir uma oferta de imagem ou uma pasta:
 
@@ -54,5 +54,7 @@ A exclusão remove uma oferta de imagem ou uma pasta da biblioteca. Para excluir
    * Na [!UICONTROL Exibição de Lista], clique na miniatura no lado esquerdo da lista.
 
 1. Clique no ícone **[!UICONTROL Excluir]** ( ![Ícone Excluir](/help/main/assets/icons/DeleteOutline.svg) ).
+
+Antes de excluir uma pasta, consulte [Considerações ao excluir itens](/help/main/c-experiences/c-manage-content/assets-working.md#delete).
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

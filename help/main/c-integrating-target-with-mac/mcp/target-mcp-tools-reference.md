@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # Referência de ferramentas do servidor MCP [!DNL Adobe Target] {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba quais ferramentas o servidor MCP [!DNL Adobe Target] expõe, com os parâmetros, o valor de retorno e um prompt de exemplo para cada ferramenta.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >O servidor MCP [!DNL Adobe Target] está disponível para todos os clientes em **Beta Público**. Atualmente, ele tem suporte no **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** e **ChatGPT**.
 
-Esta página é uma referência completa para todas as ferramentas expostas pelo servidor MCP [!DNL Adobe Target]. Para cada ferramenta, você encontrará uma descrição, detalhes do parâmetro, valor de retorno e um exemplo de prompt de linguagem natural. Para obter instruções de configuração e casos de uso, consulte [Introdução](target-mcp-get-started.md) e [Casos de uso e apresentações](target-mcp-use-cases.md).
+Esta referência descreve todas as ferramentas expostas pelo servidor MCP [!DNL Adobe Target]. Cada ferramenta tem uma descrição, seus parâmetros, seu valor de retorno e um exemplo de prompt de linguagem natural. Para obter instruções de configuração e casos de uso, consulte [Introdução](target-mcp-get-started.md) e [Casos de uso e apresentações](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -46,10 +52,10 @@ Esta página é uma referência completa para todas as ferramentas expostas pelo
 
 ## Pré-requisitos {#tools-prerequisites}
 
-Sua função [!DNL Adobe Target] determina quais ferramentas estão disponíveis para você:
+A função [!DNL Adobe Target] do usuário determina quais ferramentas estão disponíveis:
 
 * Função de **Observador** ou superior: acesso a todas as ferramentas somente leitura
-* Função do **Editor** ou superior: acesso a ferramentas de leitura mais ferramentas de gravação (criar, atualizar)
+* Função do **Editor** ou superior: acesso às ferramentas de leitura e de gravação (criar, atualizar)
 * Função do **Aprovador**: acesso a todas as ferramentas, incluindo ativação e desativação
 
 Para obter instruções completas sobre a configuração, consulte [Introdução](target-mcp-get-started.md).
@@ -183,7 +189,7 @@ Cria uma atividade de XT que fornece experiências diferentes para públicos-alv
 
 Atualize uma atividade existente de Teste A/B, Direcionamento de experiência ou Automated Personalization.
 
-Usa um padrão de leitura-modificação-gravação: busca o estado atual, mescla as alterações, valida e envia a atualização. Oferece suporte a atividades de Teste A/B, Direcionamento de experiência e atividades do Automated Personalization; as atividades de Alocação automática, Teste multivariado e Recommendations são somente leitura. Os parâmetros `goal`, `audience_ids` e `additional_metrics` estruturados são suportados apenas para Teste A/B e Direcionamento de experiência; as atividades do Automated Personalization aceitam atualizações de mesclagem de campo simples.
+Usa um padrão de leitura-modificação-gravação: busca o estado atual, mescla as alterações solicitadas, valida e envia a atualização. Oferece suporte a atividades de Teste A/B, Direcionamento de experiência e atividades do Automated Personalization; as atividades de Alocação automática, Teste multivariado e Recommendations são somente leitura. Os parâmetros `goal`, `audience_ids` e `additional_metrics` estruturados são suportados apenas para Teste A/B e Direcionamento de experiência; as atividades do Automated Personalization aceitam atualizações de mesclagem de campo simples.
 
 | Parâmetro | Tipo | Obrigatório | Descrição |
 |---|---|---|---|
@@ -365,7 +371,7 @@ Remove a experiência, limpa opções órfãs e redistribui o tráfego de maneir
 
 **Ferramenta:** `list_target_offers`
 
-Liste todas as ofertas em seu locatário do [!DNL Target].
+Listar todas as ofertas no locatário [!DNL Target].
 
 Recupera uma lista paginada de ofertas de conteúdo com filtragem opcional.
 
@@ -458,7 +464,7 @@ Atualizar uma oferta existente.
 
 **Ferramenta:** `list_target_audiences`
 
-Liste todos os públicos do seu locatário do [!DNL Target].
+Liste todos os públicos no locatário [!DNL Target].
 
 | Parâmetro | Tipo | Obrigatório | Descrição |
 |---|---|---|---|
@@ -514,7 +520,7 @@ Crie um novo público com regras de direcionamento.
 
 **Ferramenta:** `list_target_mboxes`
 
-Liste todas as mboxes em seu locatário do [!DNL Target].
+Listar todas as mboxes no locatário [!DNL Target].
 
 | Parâmetro | Tipo | Obrigatório | Descrição |
 |---|---|---|---|
@@ -565,7 +571,7 @@ Nenhum parâmetro é necessário.
 
 **Ferramenta:** `list_target_properties`
 
-Liste todas as propriedades em seu locatário do [!DNL Target].
+Listar todas as propriedades no locatário [!DNL Target].
 
 As propriedades organizam atividades e controlam o acesso.
 
@@ -623,7 +629,7 @@ Suporta atividades de Teste A/B, Direcionamento de experiência, Automated Perso
 
 Procure uma atividade por nome e obtenha o relatório de desempenho.
 
-Útil quando você sabe o nome da atividade, mas não a ID.
+Útil quando o nome da atividade é conhecido, mas não a ID.
 
 | Parâmetro | Tipo | Obrigatório | Descrição |
 |---|---|---|---|
@@ -683,7 +689,7 @@ Cria links de visualização clicáveis que forçam a exibição de experiência
 
 **Ferramenta:** `list_target_response_tokens`
 
-Liste todos os tokens de resposta em seu locatário do [!DNL Target].
+Listar todos os tokens de resposta no locatário [!DNL Target].
 
 Recupera todos os tokens de resposta configurados, incorporados e personalizados.
 
@@ -792,7 +798,7 @@ Critérios são regras que determinam quais itens recomendar, com base em um con
 | `key` | string | Sim (criar/atualizar, a maioria dos tipos) | Chave de recomendação (por exemplo, `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
 | `type` | string | Sim (criar/atualizar, a maioria dos tipos) | Lógica de recomendação (por exemplo, `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | objeto | Sim (criar/atualizar) | Regras de inclusão, ponderação de atributo, filtro de preço e outras configurações específicas da família |
-| `daysCount` | string | Varia | Intervalo de tempo histórico considerado (ex.: `ONE_DAY` até `TWO_MONTHS`) |
+| `daysCount` | string | Varia | Intervalo de tempo histórico considerado (por exemplo, `ONE_DAY` até `TWO_MONTHS`) |
 
 `list_target_criteria` e `get_target_criteria` retornam metadados mínimos de critérios entre famílias (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Use `list_target_criteria_by_type` / `get_target_criteria_by_type` (ou `create_target_criteria` / `update_target_criteria`) com um `criteria_type` para trabalhar com a configuração completa específica de tipo. Os requisitos de campo são diferentes por família — consulte a [!DNL Adobe] [Referência da API de Recomendações](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"} para obter o esquema por tipo completo.
 
@@ -911,7 +917,7 @@ Ferramentas somente leitura para inspecionar o catálogo de produtos/conteúdo d
 |---|---|---|
 | Atividade | 13 | `list_target_activities`, `get_activity`, `create_ab_activity`, `create_xt_activity`, `update_activity`, `update_activity_schedule`, `update_activity_state`, `update_activity_name`, `update_activity_priority`, `add_activity_variant`, `update_traffic_split`, `update_variant_offer`, `remove_activity_variant` |
 | Oferta | 5 | `list_target_offers`, `get_target_offer`, `create_target_offer`, `create_target_json_offer`, `update_target_offer` |
-| Público | 4 | `list_target_audiences`, `get_target_audience`, `create_target_audience`, `update_target_audience` |
+| Público-alvo | 4 | `list_target_audiences`, `get_target_audience`, `create_target_audience`, `update_target_audience` |
 | Mbox | 3 | `list_target_mboxes`, `get_target_mbox`, `list_target_mbox_profile_attributes` |
 | Propriedade | 1 | `list_target_properties` |
 | Relatório | 4 | `get_activity_performance_report`, `get_activity_orders_report`, `get_activity_report_by_name`, `get_a4t_report` |
@@ -925,7 +931,7 @@ Ferramentas somente leitura para inspecionar o catálogo de produtos/conteúdo d
 
 ## Recursos relacionados {#tools-related}
 
-* [Trabalhar com clientes MCP](target-mcp.md)
+* [Visão geral](target-mcp.md)
 * [Referência da API de administração [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}
