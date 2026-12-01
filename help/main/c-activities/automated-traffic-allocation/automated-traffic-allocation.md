@@ -3,6 +3,8 @@ keywords: alocação automática de tráfego;direcionamento;Aumentar contagem e 
 description: Saiba como usar uma atividade de [!UICONTROL Alocação automática] em [!DNL Adobe Target] que identifica um vencedor entre duas ou mais experiências e realoca automaticamente mais tráfego para o vencedor.
 title: O que é uma atividade de [!UICONTROL Alocação automática]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 16%

@@ -1,8 +1,10 @@
 ---
 keywords: Direcionamento, fontes de tráfego, fontes de tráfego do target, mecanismo de pesquisa do target, mecanismo de pesquisa, página de destino, página de destino do target, página de destino de referência
-description: Saiba como criar públicos-alvo no Adobe [!DNL Target]  para direcionar visitantes com base no mecanismo de pesquisa ou página de aterrissagem de referência para o site.
+description: Saiba como criar públicos no Adobe [!DNL Target] para direcionar visitantes com base no mecanismo de pesquisa ou página de aterrissagem de referência para o site.
 title: Posso definir visitantes como alvo com base no mecanismo de pesquisa ou no site de referência?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # Fontes de tráfego
 
 Crie públicos-alvo no [!DNL Adobe Target] para direcionar visitantes com base no mecanismo de pesquisa ou página de aterrissagem de referência para o site.

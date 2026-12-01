@@ -3,6 +3,8 @@ keywords: biblioteca de conteúdo; ativos; anotar; copiar; excluir ativo; baixar
 description: Organizar e otimizar suas ofertas de código e imagem na biblioteca de [!UICONTROL Ofertas].
 title: Explorar o gerenciamento de conteúdo na biblioteca [!UICONTROL Ofertas]
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%

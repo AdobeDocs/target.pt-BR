@@ -3,6 +3,8 @@ keywords: teste multivariado;mvt;fatorial completo;mvt ou a/b;multivariado a/b;a
 description: Saiba como usar um [!UICONTROL Teste Multivariado] (MVT) no [!DNL Adobe Target] para comparar combinações de ofertas em elementos em uma página para determinar qual combinação tem o melhor desempenho.
 title: O que é um [!UICONTROL teste multivariado]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 25%

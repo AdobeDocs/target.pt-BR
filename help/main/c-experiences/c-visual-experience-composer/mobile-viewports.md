@@ -3,6 +3,8 @@ keywords: responsivo;visores móveis;janela;dispositivos;dispositivos móveis;we
 description: Os visores móveis ajudam a ver como as atividades do Adobe [!DNL Target] aparecem no Screens de vários tamanhos. Encontre uma lista de tamanhos e resoluções populares de visores de dispositivo.
 title: Como usar visores móveis para experiências responsivas?
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%

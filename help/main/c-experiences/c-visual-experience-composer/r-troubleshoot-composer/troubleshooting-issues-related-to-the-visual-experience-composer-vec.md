@@ -3,6 +3,8 @@ keywords: Direcionamento;visual experience composer;vec;solucionar problemas do 
 description: Saiba como solucionar problemas no [!UICONTROL Visual Experience Composer] (VEC).
 title: Como soluciono problemas relacionados ao [!UICONTROL Visual Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%

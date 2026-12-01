@@ -1,9 +1,11 @@
 ---
 keywords: otimização;personalização;adobe jornada otimizer;ajo;casos de uso;cenários;alteração de conteúdo/teste ab;atributo de perfil;alterar imagem;trocar imagem
 description: Desbloqueie os segredos para ver as alterações eficazes de conteúdo do teste A/B no Adobe Journey Optimizer
-title: Alterações de conteúdo por meio do teste A/B em  [!DNL Adobe Journey Optimizer]
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#beta newtab=true" tooltip="O que são recursos beta no  [!DNL Adobe Target]."
+title: Alterações de conteúdo por meio do teste A/B em [!DNL Adobe Journey Optimizer]
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#beta newtab=true" tooltip="O que são recursos do Beta em [!DNL Adobe Target]."
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # Alterações de conteúdo por meio do teste A/B em [!DNL Adobe Journey Optimizer]
 
 Este caso de uso ajuda a desbloquear os segredos para alterações eficazes no conteúdo do teste A/B no [!DNL Adobe Journey Optimizer].
@@ -145,5 +145,5 @@ Para obter mais informações, consulte [Introdução à nova interface de relat
 
 >[!MORELIKETHIS]
 >
->[Trabalhar com o web designer](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} na *documentação do Journey Optimizer*
+>[Trabalhar com o web designer](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} na documentação do *Journey Optimizer*
 >[Criar uma campanha](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} em *Tutoriais do Journey Optimizer*

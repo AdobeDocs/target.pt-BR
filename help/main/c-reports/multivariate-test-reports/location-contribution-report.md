@@ -3,6 +3,8 @@ keywords: mvt, teste multivariado, relatório de contribuição da localização
 description: Saiba como usar o relatório de Contribuição de localização para atividades de [!UICONTROL Direcionamento de experiência] do Adobe [!DNL Target] que mostram o desempenho de cada elemento e cada oferta.
 title: Como faço para usar o relatório de [!UICONTROL Contribuição de localização] para atividades de [!UICONTROL Teste multivariado]?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%

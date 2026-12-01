@@ -3,10 +3,12 @@ keywords: Adobe Target;Colaborador;IA;habilidades;experimentação;Recommendatio
 title: Habilidades de colega de trabalho para o Adobe Target
 description: Saiba mais sobre as habilidades de colaborador disponíveis para o Adobe Target, incluindo descoberta de atividades, criação de testes, análise, composição de público-alvo e solução de problemas do Recommendations.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%

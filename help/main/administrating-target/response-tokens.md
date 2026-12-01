@@ -1,9 +1,10 @@
 ---
 keywords: tokens de resposta;tokens;plugins;plug-ins;at.js;response;platform web sdk;google analytics
-description: Saiba como usar tokens de resposta no [!DNL Adobe Target]  para obter informações específicas de saída para depuração e integração com ferramentas de terceiros.
+description: Saiba como usar tokens de resposta no [!DNL Adobe Target] para obter informações específicas de saída para depuração e integração com ferramentas de terceiros.
 title: O que são Tokens de resposta e como usá-los?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # Tokens de resposta
 
 Os tokens de resposta permitem enviar automaticamente informações específicas do [!DNL Adobe Target] para a página da Web da sua marca. Essas informações podem incluir detalhes sobre atividade, oferta, experiência, perfil do usuário, informações geográficas e muito mais. Esses detalhes fornecem dados de resposta adicionais para compartilhar com ferramentas internas ou de terceiros ou usar para depuração.

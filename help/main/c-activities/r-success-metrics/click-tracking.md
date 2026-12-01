@@ -3,6 +3,8 @@ keywords: Rastreamento de cliques;rastrear cliques;cliques;AppMeasurement
 description: Saiba como o [!DNL Adobe Target] permite rastrear cliques em qualquer elemento como uma métrica de sucesso.
 title: O que é o rastreamento de cliques?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 51%

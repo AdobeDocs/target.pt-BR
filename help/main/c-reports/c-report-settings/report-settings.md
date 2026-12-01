@@ -3,6 +3,8 @@ keywords: Target, relatórios, configurações de relatório, predefinição, pr
 description: Saiba como definir configurações de relatório no Adobe Target, incluindo métricas, públicos, intervalos de datas e muito mais.
 title: Como Definir Configurações De Relatório?
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 43%

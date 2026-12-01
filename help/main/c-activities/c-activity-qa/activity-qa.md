@@ -3,6 +3,8 @@ keywords: qa;modo qa; atividade qa;qa url;qa urls;visualizar url;visualizar urls
 description: Saiba como usar as URLs de controle de qualidade do Adobe [!DNL Target] para realizar o controle de qualidade das atividades com facilidade utilizando links de visualização que nunca mudam, direcionamento opcional de público-alvo e relatórios de controle de qualidade que permanecem segmentados a partir dos dados de atividade em tempo real.
 title: Como faço para testar as atividades?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%

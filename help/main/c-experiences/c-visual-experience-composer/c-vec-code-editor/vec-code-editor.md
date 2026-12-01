@@ -3,6 +3,8 @@ keywords: seletor de css; código personalizado; editor de código; editor de ex
 description: Saiba como usar o painel Modificações no Adobe [!DNL Target] para exibir modificações de página e adicionar modificações adicionais (Seletor de CSS, Mbox e Código personalizado).
 title: Que modificações posso fazer em minha página?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%

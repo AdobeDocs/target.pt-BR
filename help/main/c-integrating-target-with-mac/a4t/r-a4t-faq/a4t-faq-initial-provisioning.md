@@ -3,6 +3,8 @@ keywords: perguntas frequentes; perguntas frequentes; analytics para target; a4T
 description: Encontre respostas para perguntas frequentes sobre o provisionamento do Analytics para [!DNL Target] (A4T), que permite usar os relatórios do Analytics para atividades [!DNL Target].
 title: Onde posso encontrar informações sobre o provisionamento inicial do A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%

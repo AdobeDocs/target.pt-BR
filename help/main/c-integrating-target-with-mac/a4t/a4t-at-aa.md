@@ -3,6 +3,8 @@ keywords: a4t;A4T;Analytics como origem de relatório do Target;analytics for ta
 description: Saiba como criar atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático] em [!DNL Target] que usam [!DNL Analytics] como fonte de relatórios (A4T).
 title: O A4T suporta atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático]?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 3302f26d-c445-4779-8435-be142d5cea8c
 TQID: 'https://experienceleague.adobe.com/VVbjMp7jYDyslZ8ubn8ntPufLK8nKGI9k3ZGh1DLWWs'
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1511'
 ht-degree: 6%

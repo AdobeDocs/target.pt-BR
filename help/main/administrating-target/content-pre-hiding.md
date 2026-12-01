@@ -4,6 +4,7 @@ description: Saiba como a pré-ocultação de conteúdo reduz a cintilação ao 
 title: Pré-ocultação de conteúdo para experiências personalizadas
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '591'
 ht-degree: 1%

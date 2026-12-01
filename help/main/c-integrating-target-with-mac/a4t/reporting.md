@@ -3,6 +3,8 @@ keywords: analytics para target;a4T;analytics como fonte de relatórios;analytic
 description: Saiba como usar o Analytics for [!DNL Target] (A4T). O A4T fornece acesso aos relatórios do Analytics para [!DNL Target] atividades que usam métricas e segmentos de público-alvo do Analytics.
 title: Como usar relatórios no A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: cab5dc5f-166a-468e-8382-ae734684afdd
 TQID: 'https://experienceleague.adobe.com/oYF9-9IHLmdxfWV-k3FLYd26rkXgOE9CddNTldF9TSY'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1320'
 ht-degree: 40%

@@ -3,6 +3,8 @@ keywords: perguntas frequentes; perguntas frequentes; analytics para target; a4T
 description: Encontre respostas para perguntas frequentes sobre como visualizar relatórios ao usar o Analytics for [!DNL Target] (A4T). O A4T permite usar os relatórios do Analytics para [!DNL Target] atividades.
 title: Encontre respostas para perguntas sobre a exibição de relatórios com o A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: a02eeb34-3975-424b-a046-e51f10ae1823
 TQID: 'https://experienceleague.adobe.com/H1hpX9csogL5grp85Zn1HZleM9GF85W5LU-y-k9MSyc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 26%

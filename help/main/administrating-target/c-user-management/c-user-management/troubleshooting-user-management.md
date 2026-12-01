@@ -4,6 +4,7 @@ description: Solução de problemas de informações sobre o gerenciamento de us
 title: Como posso solucionar problemas com o gerenciamento de usuários?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 4848b811-04f8-4857-8309-f5d3f9086197
 TQID: 'https://experienceleague.adobe.com/EnqgqdxG6QiRrLCzhgq2oErL-PNsHBcXRfMbp094cxI'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 085b75c108111c88655413dfa343979e1e1483ff
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 64%
@@ -34,3 +35,4 @@ Solução de problemas de informações sobre o gerenciamento de usuários no Ad
 ## Convidei um usuário para o Target, mas o nome dele não é exibido na lista Usuários (Administração > Usuários). {#section_13A1A9697BA44537BA569C81CF136160}
 
 Você não verá o novo usuário listado na página [!UICONTROL Usuários] até que o usuário faça logon usando sua conta da Adobe Experience Cloud e, em seguida, faça logon no [!DNL Target Standard/Premium].
+

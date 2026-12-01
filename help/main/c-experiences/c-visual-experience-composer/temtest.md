@@ -3,6 +3,8 @@ keywords: teste de modelo, modelo, mesma experiência em páginas semelhantes, t
 description: Saiba como usar o Visual Experience Composer (VEC) do Adobe [!DNL Target] para incluir a mesma experiência em várias páginas estruturadas de forma semelhante ou que contêm os mesmos elementos de modelo.
 title: Posso incluir a mesma experiência em páginas semelhantes?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 TQID: 'https://experienceleague.adobe.com/zk7U6g7gk7XkpWsEFQbwuCm7xbpIb1lCaZefxjn-39g'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%

@@ -3,6 +3,8 @@ keywords: Experience Cloud, fazer logon, idioma, idioma padrão da interface do 
 description: Saiba como acessar o [!DNL Target] na Adobe Experience Cloud, definir sua organização padrão e alterar o idioma da interface e da documentação do [!DNL Target].
 title: Como faço para acessar o [!DNL Target] na Adobe Experience Cloud?
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%

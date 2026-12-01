@@ -3,6 +3,8 @@ keywords: a/b;a/a;aa;
 description: Saiba o que é um teste A/A, por que você pode querer executar um teste A/A, por quanto tempo você deve executar o teste e como interpretar os resultados.
 title: O que é um teste A/A?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%

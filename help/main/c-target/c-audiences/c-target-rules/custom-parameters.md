@@ -1,8 +1,10 @@
 ---
 keywords: parâmetros personalizados, parâmetros personalizados do target, targetpageparams, parâmetros mbox de direcionamento
-description: Saiba como transmitir parâmetros personalizados para  [!DNL Adobe Target] para uso em públicos-alvo.
+description: Saiba como transmitir parâmetros personalizados para [!DNL Adobe Target] para uso em públicos-alvo.
 title: Posso definir visitantes como alvo com base em parâmetros personalizados?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 39%
-
 ---
-
 # Parâmetros personalizados
 
 Parâmetros personalizados são parâmetros mbox em [!DNL Adobe Target]. Se você passar algum parâmetro de mbox para mboxes, ou usar a função `targetPageParams`, esses parâmetros aparecerão aqui para uso em públicos-alvo.

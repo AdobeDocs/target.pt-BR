@@ -3,6 +3,8 @@ keywords: kit de boas-vindas; kit de boas-vindas do target; introdução; introd
 description: Você criou sua primeira atividade no Adobe Target. O que vem a seguir? Use este artigo para encontrar links para recursos adicionais, tutoriais de treinamento e vídeos de instruções.
 title: Onde posso encontrar recursos adicionais para usar o Target de maneira mais eficaz?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%

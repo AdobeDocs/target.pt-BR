@@ -3,8 +3,10 @@ keywords: calculadora de tamanho de amostra;A/B;Alocação automática;signific�
 description: Use a Calculadora de tamanho de amostra do Adobe Target para estimar a duração do experimento, o volume de tráfego ou o efeito mínimo detectável.
 title: Calculadora de tamanho da amostra
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%

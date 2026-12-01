@@ -3,6 +3,8 @@ keywords: direcionamento, móvel, dispositivos móveis do target, deviceatlas, i
 description: Saiba como criar públicos-alvo no [!DNL Adobe Target] para dispositivos móveis de destino.
 title: Posso definir visitantes como alvo com base nas opções de dispositivos móveis?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%

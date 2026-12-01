@@ -3,6 +3,8 @@ keywords: Direcionamento; eec; visual experience composer; solucionar problemas 
 description: Saiba como solucionar problemas que às vezes ocorrem no [!DNL Adobe Target] [!UICONTROL Enhanced Experience Composer] (EEC) sob determinadas condições.
 title: Como soluciono problemas relacionados ao [!UICONTROL Enhanced Experience Composer]?
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%

@@ -1,8 +1,10 @@
 ---
 keywords: gerenciamento de relacionamento com o cliente;serviço de registro do cliente;crs;crm;mbox3rdpartyid;atributos do cliente;direcionamento;csv;crm;pessoas da adobe experience cloud
-description: Saiba como usar os dados de clientes corporativos de um banco de dados de gerenciamento de relacionamento com o cliente (CRM) para o direcionamento de conteúdo no  [!DNL Adobe Target].
+description: Saiba como usar os dados de clientes corporativos de um banco de dados do gerenciamento de relacionamento com o cliente (CRM) para o direcionamento de conteúdo no [!DNL Adobe Target].
 title: O que são atributos do cliente e como usá-los?
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 29%
-
 ---
-
 # Atributos do cliente
 
 Informações sobre como usar os dados de clientes de empresas dos bancos de dados de Gerenciamento de Relacionamento com o Cliente (CRM) para o direcionamento de conteúdo no [!DNL Adobe Target] usando os Atributos do Cliente no serviço [!DNL Adobe Experience Cloud People].
@@ -52,8 +52,8 @@ Considere as informações a seguir ao trabalhar com os atributos do cliente e o
 * Você precisa atender alguns pré-requisitos para usar o recurso [!UICONTROL Atributos do Cliente] no serviço [!DNL People]. Para obter mais informações, consulte &quot;Pré-requisitos para o upload de atributos do cliente&quot; em [Atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=pt-BR#section_BD38693AFBF34926BA28E964963B4EA0) na *guia de interface e administração da Experience Cloud*.
 * Esteja ciente das limitações relacionadas aos uploads de arquivo, conforme documentado em [arquivos de dados e fontes de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR) na *interface e administração da Experience Cloud* guia. Como prática recomendada:
 
-   * Carregar arquivos grandes únicos (dentro dos [limites especificados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR)). Arquivos grandes únicos são preferidos sobre vários arquivos menores.
-   * Se você precisar dividir o upload em vários arquivos, verifique se os arquivos estão totalmente processados antes de enviar novos arquivos. Certifique-se de que cada arquivo em um lote seja totalmente processado antes de submeter o próximo arquivo no lote.
+  * Carregar arquivos grandes únicos (dentro dos [limites especificados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR)). Arquivos grandes únicos são preferidos sobre vários arquivos menores.
+  * Se você precisar dividir o upload em vários arquivos, verifique se os arquivos estão totalmente processados antes de enviar novos arquivos. Certifique-se de que cada arquivo em um lote seja totalmente processado antes de submeter o próximo arquivo no lote.
 
 * A [!DNL Adobe] não garante que 100% dos dados do atributo do cliente (perfil do visitante) dos bancos de dados do CRM sejam incorporados à [!DNL Experience Cloud] e, portanto, estejam disponíveis para uso de direcionamento em [!DNL Target]. No design atual, há a possibilidade de uma pequena porcentagem de dados (até 0,1% de grandes lotes de produção) não ser integrada.
 * O tempo de vida dos dados de Atributos do cliente importados de [!DNL Experience Cloud] para [!DNL Target] depende do tempo de vida do perfil do visitante, que é de 14 dias por padrão. Para obter mais informações, consulte [Duração do Perfil do Visitante](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD).

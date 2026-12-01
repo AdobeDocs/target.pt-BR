@@ -1,8 +1,10 @@
 ---
 keywords: conteúdo, ativos, administração de conteúdo, ofertas, administração de ativos, inserção do modo de seleção, modo de seleção
-description: Descubra como gerenciar com eficiência as ofertas de código e imagem usando a biblioteca [!UICONTROL Ofertas].
-title: Como gerenciar ofertas de código e imagem?
+description: Saiba como gerenciar ofertas de código e imagem na biblioteca de [!UICONTROL Ofertas] do [!DNL Adobe Target].
+title: Introdução às ofertas
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 TQID: 'https://experienceleague.adobe.com/A8ZLHW-FrWHGPJR7P-mhl2pO6SPoDc--LWpFEjtQzBY'
 product_v2:
@@ -17,83 +19,96 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: '977'
-ht-degree: 7%
+source-wordcount: '813'
+ht-degree: 5%
 ---
-# Introdução às ofertas
+# Introdução às ofertas {#manage-offers}
 
-Descubra como gerenciar com eficiência as ofertas de código e imagem usando a biblioteca [!UICONTROL Ofertas] no [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como gerenciar ofertas de código e imagem na biblioteca [!UICONTROL Ofertas] do [!DNL Adobe Target]: navegar, filtrar e pesquisar ofertas e executar ações rápidas nelas.
+
+>[!ENDSHADEBOX]
 
 Para exibir a biblioteca [!UICONTROL Ofertas], clique na guia **[!UICONTROL Ofertas]** na parte superior da interface do usuário do [!DNL Target].
 
-![Página de ofertas](/help/main/c-experiences/c-manage-content/assets/offers-page-new.png)
+![Página de ofertas](assets/offers-page-new.png)
 
-A biblioteca [!UICONTROL Ofertas] contém ofertas que foram configuradas via [!DNL Target Standard/Premium], [!DNL Target Classic], [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services] (AMS) e APIs. As ofertas criadas em [!DNL Target Classic] ou outras soluções são editáveis [!DNL Target Standard/Premium]. As ofertas criadas por meio da API [!DNL Adobe Target] ou do servidor MCP [!DNL Adobe Target] também podem ser editadas na interface do usuário do [!DNL Target].
+A biblioteca [!UICONTROL Ofertas] contém as ofertas configuradas por meio de [!DNL Target Standard/Premium], [!DNL Target Classic], [!DNL Adobe Experience Manager] (AEM), [!DNL Adobe Mobile Services] (AMS) e APIs. As ofertas criadas em [!DNL Target Classic] ou outras soluções são editáveis [!DNL Target Standard/Premium]. As ofertas criadas por meio da API [!DNL Adobe Target] ou do servidor MCP [!DNL Adobe Target] também podem ser editadas na interface do usuário do [!DNL Target].
 
-A biblioteca [!UICONTROL Ofertas] fornece uma visão geral de todas as ofertas de código e imagem e permite executar várias ações:
+A biblioteca fornece uma visão geral de todas as ofertas de código e imagem, com os seguintes elementos, que são numerados na captura de tela:
 
-| Elemento | Descrição |
-|--- |--- |
-| Painel de navegação esquerdo | Alternar entre exibir [!UICONTROL Ofertas de Código] ou [!UICONTROL Ofertas de Imagem]. |
-| [!UICONTROL Mostrar Pastas] / [!UICONTROL Ocultar Pastas]<P>![Ícone Mostrar Filtros/Ocultar Filtros](/help/main/assets/icons/RailLeft.svg) | Clique no ícone **[!UICONTROL Mostrar Pastas]** ou **[!UICONTROL Ocultar Pastas]** para alternar entre a exibição da estrutura de pastas de ofertas ou a não exibição da estrutura de pastas.<P>Para obter mais informações, consulte [Criar pastas de ofertas](/help/main/c-experiences/c-manage-content/create-content-folder.md). |
-| Ícone [!UICONTROL Mostrar filtros]<P>![Ícone Mostrar Filtros](/help/main/assets/icons/Filter.svg) | Clique no ícone **[!UICONTROL Mostrar filtros]** para filtrar ofertas por [!UICONTROL Tipo], [!UICONTROL Source] e [!UICONTROL AEM Tipo].<P>Para obter mais informações, consulte [Aplicar filtros à lista de Ofertas](#filters) abaixo. |
-| Pesquisar campos | Use os campos **[!UICONTROL Pesquisar em]** para localizar rapidamente uma oferta ou reduzir o número de ofertas exibidas na biblioteca [!UICONTROL Ofertas]. Você pode pesquisar por [!UICONTROL Nome da Oferta], [!UICONTROL Caminhos do AEM] ou [!UICONTROL Marcas do AEM]. As opções de pesquisa são persistentes na sessão. |
-| [!UICONTROL Criar pasta] | Clique em **[!UICONTROL Criar Pasta]** para criar pastas na biblioteca [!UICONTROL Oferta] para conter ofertas de código, ofertas de imagem, bem como outras pastas para criar uma estrutura de subpastas.<P>Para obter mais informações, consulte [Criar pastas de ofertas](/help/main/c-experiences/c-manage-content/create-content-folder.md). |
-| [!UICONTROL [!UICONTROL Criar oferta]] | Clique em **[!UICONTROL Criar oferta]** para criar uma oferta.<P>Para obter mais informações sobre como criar os vários tipos de oferta, consulte: <ul><li>Oferta HTML</li><li>[Oferta JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md)</li><li>[Oferta de redirecionamento](/help/main/c-experiences/c-manage-content/offer-redirect.md)</li><li>[Oferta remota](/help/main/c-experiences/c-manage-content/about-remote-offers.md)</li></ul> |
-| Caixas de seleção de operações em massa<P>![Ícone de Operações em Massa](/help/main/assets/icons/Rectangle.svg) | Clique nas caixas de seleção [!UICONTROL Operações em Massa] para executar operações em massa em todas as ofertas ou ofertas selecionadas.<P>Para obter uma lista de ações disponíveis (dependendo das suas permissões e do status da oferta), consulte [Executar ações rápidas](#quick-actions) abaixo. |
-| [!UICONTROL Nome] | O nome de cada oferta.<P>Clique no ícone de **[!UICONTROL Informações Rápidas]** ( ![ícone de Informações Rápidas](/help/main/assets/icons/InfoOutline.svg) ) ao lado de cada nome de oferta para exibir mais informações sobre essa oferta em um cartão pop-up, incluindo a ID da oferta, o tipo, a data em que a oferta foi modificada pela última vez, por quem e muito mais.<p>Clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) ao lado de cada nome de oferta para abrir um menu que permite executar ações rápidas em uma atividade. As seguintes ações estão disponíveis (dependendo das suas permissões e do status da oferta): [!UICONTROL Editar], [!UICONTROL Copiar], [!UICONTROL Excluir] e [!UICONTROL Mover]. Para obter mais informações sobre cada ação, consulte [Executar ações rápidas](#quick-actions) abaixo.<P>Clique no cabeçalho da tabela para classificar a lista alfabeticamente em ordem crescente ou decrescente por nome. |
-| [!UICONTROL Tipo] | O tipo de oferta: [!UICONTROL Ofertas da HTML], [[!UICONTROL Ofertas de Redirecionamento]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Ofertas Remotas]](/help/main/c-experiences/c-manage-content/about-remote-offers.md) e [[!UICONTROL Ofertas JSON]](/help/main/c-experiences/c-manage-content/create-json-offer.md). |
-| [!UICONTROL Source] | Mostra onde a oferta foi criada: [!DNL Adobe Target], [!DNL Adobe Target Classic] e [!DNL Adobe Experience Manager]. |
-| [!UICONTROL Última atualização] | Exibe a data e a hora em que a oferta foi modificada pela última vez e por quem.<P>Clique no cabeçalho da tabela para classificar a lista em ordem crescente ou decrescente por data. |
+1. **Painel de navegação à esquerda**: alterna entre a exibição de [!UICONTROL Ofertas de código] e [!UICONTROL Ofertas de imagem].
+1. **[!UICONTROL Ícone Mostrar Pastas] / [!UICONTROL Ocultar Pastas]** ( ![ícone Mostrar Filtros/Ocultar Filtros](/help/main/assets/icons/RailLeft.svg) ): alterna a exibição da estrutura de pastas de ofertas. Para obter mais informações, consulte [Criar pastas de ofertas](/help/main/c-experiences/c-manage-content/create-content-folder.md).
+1. Ícone **[!UICONTROL Mostrar filtros]** ( ![Ícone Mostrar filtros](/help/main/assets/icons/Filter.svg) ): Ofertas de filtros de [!UICONTROL Tipo], [!UICONTROL Source] e [!UICONTROL AEM Tipo]. Para obter mais informações, consulte [Filtrar a biblioteca de ofertas](#filters).
+1. **Campos de pesquisa**: os campos **[!UICONTROL Pesquisar em]** localizam uma oferta rapidamente ou reduzem o número de ofertas exibidas na biblioteca. A pesquisa abrange [!UICONTROL Nome da Oferta], [!UICONTROL Caminhos do AEM] e [!UICONTROL Marcas do AEM]. As opções de pesquisa são persistentes na sessão.
+1. **[!UICONTROL Criar Pasta]**: cria pastas para conter ofertas de código, ofertas de imagem e outras pastas, o que cria uma estrutura de subpastas. Para obter mais informações, consulte [Criar pastas de ofertas](/help/main/c-experiences/c-manage-content/create-content-folder.md).
+1. **[!UICONTROL Criar oferta]**: cria uma oferta. Para obter mais informações sobre cada tipo de oferta, consulte:
 
-## Aplicar filtros à biblioteca de ofertas {#filters}
+   * Oferta em HTML
+   * [Oferta JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md)
+   * [Redirecionar oferta](/help/main/c-experiences/c-manage-content/offer-redirect.md)
+   * [Oferta remota](/help/main/c-experiences/c-manage-content/about-remote-offers.md)
 
-Clique no ícone **[!UICONTROL Mostrar filtros]** ( ![ícone Mostrar Filtros na página Ofertas](/help/main/assets/icons/Filter.svg)) para filtrar ofertas por [!UICONTROL Tipo], [!UICONTROL Source] e [!UICONTROL AEM Type].
+1. **Caixas de seleção de operações em massa** ( ![Ícone de operações em massa](/help/main/assets/icons/Rectangle.svg) ): selecione todas as ofertas ou ofertas específicas para executar operações em massa nelas. As ações disponíveis dependem das permissões e do status da oferta. Para obter mais informações, consulte [Executar ações rápidas](#quick-actions).
+1. **[!UICONTROL Nome]**: o nome de cada oferta. Clique no cabeçalho da tabela para classificar a lista alfabeticamente em ordem crescente ou decrescente por nome. Dois ícones ficam ao lado de cada nome:
 
-O ícone **[!UICONTROL Mostrar filtros]** permite filtrar ofertas pelas seguintes categorias:
+   * O ícone **[!UICONTROL Informações Rápidas]** ( ![ícone Informações Rápidas](/help/main/assets/icons/InfoOutline.svg) ) exibe mais informações sobre a oferta em um cartão pop-up.
+   * O ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) abre um menu de ações rápidas: [!UICONTROL Editar], [!UICONTROL Copiar], [!UICONTROL Excluir] e [!UICONTROL Mover], dependendo das permissões e do status da oferta.
+
+   Para obter mais informações, consulte [Executar ações rápidas](#quick-actions).
+
+1. **[!UICONTROL Tipo]**: o tipo de oferta: [!UICONTROL Ofertas da HTML], [[!UICONTROL Ofertas de Redirecionamento]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Ofertas Remotas]](/help/main/c-experiences/c-manage-content/about-remote-offers.md) e [[!UICONTROL Ofertas JSON]](/help/main/c-experiences/c-manage-content/create-json-offer.md).
+1. **[!UICONTROL Source]**: o local onde a oferta foi criada: [!DNL Adobe Target], [!DNL Adobe Target Classic] ou [!DNL Adobe Experience Manager].
+1. **[!UICONTROL Última atualização]**: a data e a hora da última modificação da oferta e a pessoa que a fez. Clique no cabeçalho da tabela para classificar a lista em ordem crescente ou decrescente por data.
+
+## Filtrar a biblioteca de ofertas {#filters}
+
+O ícone **[!UICONTROL Mostrar filtros]** ( ![Ícone Mostrar filtros na página Ofertas](/help/main/assets/icons/Filter.svg) ) filtra as ofertas das seguintes categorias:
 
 * **[!UICONTROL Tipo]**: [!UICONTROL Oferta do HTML], [[!UICONTROL Oferta de Redirecionamento]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Oferta Remota]](/help/main/c-experiences/c-manage-content/about-remote-offers.md) e [[!UICONTROL Oferta JSON]](/help/main/c-experiences/c-manage-content/create-json-offer.md).
-
 * **[!UICONTROL Source]**: [!DNL Adobe Target], [!DNL Adobe Target Classic] e [!DNL Adobe Experience Manager].
-
-* **Tipo de AEM**: [Fragmentos de conteúdo](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md) e [Fragmentos de experiência](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md). Para obter mais informações sobre os diferentes tipos de fragmento, consulte a [visão geral dos Fragmentos de experiência e Fragmentos de conteúdo do AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
+* **Tipo de AEM**: [Fragmentos de conteúdo](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md) e [Fragmentos de experiência](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md). Para obter mais informações sobre os tipos de fragmento, consulte a [visão geral dos Fragmentos de experiência e Fragmentos de conteúdo do AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
 
 Os filtros são persistentes na sessão.
 
 ## Executar ações rápidas {#quick-actions}
 
-Você pode executar as seguintes ações rápidas clicando no ícone apropriado:
+As ações rápidas estão disponíveis por meio dos ícones ao lado de cada oferta.
 
-### Informações rápidas
+### Informações rápidas {#section_6B059DD121434E6292CAB393507D010E}
 
-Clique no ícone de **[!UICONTROL Informações Rápidas]** ( ![ícone de Informações Rápidas](/help/main/assets/icons/InfoOutline.svg) ) ao lado de cada nome de oferta para exibir mais informações sobre essa oferta em um cartão pop-up, incluindo a ID da oferta, o tipo, a data em que a oferta foi modificada pela última vez, por quem e muito mais. As opções disponíveis dependem do tipo de oferta: [!UICONTROL HTML Offer], [[!UICONTROL JSON Offer]](/help/main/c-experiences/c-manage-content/create-json-offer.md), [[!UICONTROL Redirect Offer]](/help/main/c-experiences/c-manage-content/offer-redirect.md), [[!UICONTROL Remote Offer]](/help/main/c-experiences/c-manage-content/about-remote-offers.md).
+O ícone de **[!UICONTROL Informações Rápidas]** ( ![ícone de Informações Rápidas](/help/main/assets/icons/InfoOutline.svg) ) ao lado de um nome de oferta exibe a definição da oferta em um cartão pop-up, sem abrir a oferta. O cartão mostra as seguintes informações, e as opções disponíveis dependem do tipo de oferta ([!UICONTROL Oferta do HTML], [[!UICONTROL Oferta JSON]](/help/main/c-experiences/c-manage-content/create-json-offer.md), [[!UICONTROL Oferta de Redirecionamento]](/help/main/c-experiences/c-manage-content/offer-redirect.md) ou [[!UICONTROL Oferta Remota]](/help/main/c-experiences/c-manage-content/about-remote-offers.md)):
+
+* [!UICONTROL Nome]
+* [!UICONTROL ID da oferta]
+* [!UICONTROL Tipo]
+* [!UICONTROL Última modificação]
+
+O link [!UICONTROL Exibir Detalhes Completos] do cartão exibe os atributos de uma oferta de código e as atividades que fazem referência a ela, incluindo as [!UICONTROL Atividades Ativas] e [!UICONTROL Atividades Inativas]. Essas informações ajudam a evitar um impacto em outras atividades quando uma oferta é editada. Isso não se aplica a ofertas de imagem.
 
 ### Mais ações
 
-As ações disponíveis para [!UICONTROL Ofertas de código] e [!UICONTROL Ofertas de imagem] são ligeiramente diferentes. As seguintes seções contêm mais informações:
+As ações disponíveis para [!UICONTROL Ofertas de código] e [!UICONTROL Ofertas de imagem] são ligeiramente diferentes.
 
 #### Opções da [!UICONTROL Oferta de código]
 
-Clique no ícone **[!UICONTROL Mais ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) ao lado de cada nome de oferta para abrir um menu que permite executar ações rápidas em uma atividade.
-
-As seguintes ações estão disponíveis (dependendo das suas permissões e do status da oferta):
+O ícone **[!UICONTROL Mais ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) ao lado de um nome de oferta abre um menu de ações rápidas. As seguintes ações estão disponíveis, dependendo das permissões e do status da oferta:
 
 * [!UICONTROL Editar]
 * [!UICONTROL Copiar]
 * [!UICONTROL Excluir]
-* [!UICONTROL Mover] (Por exemplo, para mover um ou mais itens para uma pasta, clique em **[!UICONTROL Mover]** ao lado do item desejado, clique na pasta desejada e em **[!UICONTROL Mover]**.)
+* [!UICONTROL Mover]: para mover um ou mais itens para uma pasta, clique em **[!UICONTROL Mover]** ao lado do item, clique na pasta e em **[!UICONTROL Mover]**.
 
-Dependendo das suas permissões, talvez você não veja ícones para todas as opções. Por exemplo, um usuário com permissões de [!UICONTROL Observador] não tem direitos para usar a opção [!UICONTROL Copiar].
+As permissões determinam quais opções são exibidas. Por exemplo, um usuário com permissões de [!UICONTROL Observador] não tem direitos para usar a opção [!UICONTROL Copiar].
 
-Para obter informações detalhadas sobre as tarefas que você pode executar em ofertas e pastas, consulte [Trabalhar com conteúdo na biblioteca de Ativos](/help/main/c-experiences/c-manage-content/assets-working.md).
+Para obter informações detalhadas sobre as tarefas disponíveis para ofertas e pastas, consulte [Trabalhar com conteúdo na biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 #### Opções da [!UICONTROL Oferta de imagem]
 
-Execute tarefas adicionais passando o cursor do mouse sobre a oferta ou a pasta da imagem desejada na guia [!UICONTROL Ofertas de imagem] e clicando no ícone desejado.
-
-As opções incluem:
+Na guia [!UICONTROL Ofertas de imagem], passe o mouse sobre a oferta de imagem ou a pasta e clique no ícone da tarefa. As opções disponíveis são as seguintes:
 
 * [!UICONTROL Selecionar]
 * [!UICONTROL Download]
@@ -103,21 +118,8 @@ As opções incluem:
 * [!UICONTROL Anotar]
 * [!UICONTROL Copiar]
 
-Para obter informações detalhadas sobre as tarefas que você pode executar em ofertas e pastas, consulte [Trabalhar com conteúdo na biblioteca de Ativos](/help/main/c-experiences/c-manage-content/assets-working.md).
+Para obter informações detalhadas sobre as tarefas disponíveis para ofertas e pastas, consulte [Trabalhar com conteúdo na biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 >[!NOTE]
 >
 >As ofertas de imagem não fazem parte do modelo [Permissões de Usuário Corporativo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
-
-## Exibição de definições de oferta {#section_6B059DD121434E6292CAB393507D010E}
-
-Para exibir os detalhes da definição de oferta em um cartão pop-up na biblioteca [!UICONTROL Ofertas] sem abrir a oferta, clique no ( ![ícone Informações Rápidas](/help/main/assets/icons/InfoOutline.svg) ).
-
-As informações a seguir estão disponíveis:
-
-* [!UICONTROL Nome]
-* [!UICONTROL ID da oferta]
-* [!UICONTROL Tipo]
-* [!UICONTROL Última modificação]
-
-Clique no link [!UICONTROL Exibir detalhes completos] para exibir os atributos e as atividades da oferta que fazem referência a uma oferta de código no cartão pop-up de definição de cada oferta. Esta funcionalidade não se aplica às ofertas de imagem. Dessa forma, é possível evitar um impacto nas outras atividades ao editar as ofertas. As informações incluem detalhes de [!UICONTROL Atividades online] e [!UICONTROL Atividades inativas].

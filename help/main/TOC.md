@@ -3,10 +3,10 @@ user-guide-title: Guia do profissional de negócios do Adobe Target
 breadcrumb-title: Guia do Target
 user-guide-description: Descubra como personalizar as experiências dos clientes em sites, aplicativos e redes sociais para aumentar a receita.
 feature-set: Target
-source-git-commit: d917e1b4f0d3c70eccd6c5fa1df5f799093f1f41
+source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
 workflow-type: tm+mt
-source-wordcount: '1335'
-ht-degree: 71%
+source-wordcount: '1338'
+ht-degree: 70%
 ---
 
 # Guia do profissional de negócios do Adobe Target {#using}
@@ -256,7 +256,7 @@ ht-degree: 71%
   + Ofertas {#offers}
     + [Introdução às ofertas](c-experiences/c-manage-content/manage-content.md)
     + [Criar uma pasta de ofertas](c-experiences/c-manage-content/create-content-folder.md)
-    + [Upload de conteúdo](c-experiences/c-manage-content/assets-upload.md)
+    + [Fazer upload ou excluir ofertas de imagem](c-experiences/c-manage-content/assets-upload.md)
     + [Criar Ofertas de redirecionamento](c-experiences/c-manage-content/offer-redirect.md)
     + [Criar ofertas remotas](c-experiences/c-manage-content/about-remote-offers.md)
     + [Criar ofertas JSON](c-experiences/c-manage-content/create-json-offer.md)

@@ -3,6 +3,8 @@ keywords: servidor de rastreamento de análises;A4T;Adobe Experience Cloud Debug
 description: Saiba como especificar um servidor de rastreamento do Analytics para atividades que usam o Analytics for [!DNL Target] (A4T) se você estiver usando uma versão mais antiga da at.js.
 title: Como usar um servidor de rastreamento do Analytics?
 feature: Analytics for Target (A4T)
+role: User, Developer
+level: Intermediate
 exl-id: 8066d6a6-661e-428b-9d5c-18537a80fb43
 TQID: 'https://experienceleague.adobe.com/mJM5kZPQfnWodzwQ3qDKxu1e1Oq2Y53fA2LpSB4SVSc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%

@@ -3,6 +3,8 @@ keywords: design de recomendações, modelo, criar design, entrega, saída
 description: Saiba como usar designs no Adobe [!DNL Target] Recommendations para definir como as recomendações são exibidas em uma página (1X4, 1X6, 2X2, etc).
 title: Introdução a designs
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%

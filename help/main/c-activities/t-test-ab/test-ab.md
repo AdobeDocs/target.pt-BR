@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;comparar experiências;direcionamento;comparar conteúdo
 description: Explore as atividades do Teste A/B em [!DNL Target] - [!UICONTROL Manual], [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático].
 title: Descubra as atividades de teste A/B disponíveis em [!DNL Target].
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%

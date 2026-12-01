@@ -3,6 +3,8 @@ keywords: A4T;Adobe Analytics;Atividade baseada no Analytics;Conjunto de relató
 description: Siga as etapas necessárias para implementar o Analytics para [!DNL Target] (A4T) nas soluções do Adobe [!DNL Target] e da Adobe Analytics.
 title: Como implementar o Analytics para [!DNL Target] (A4T)?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: b5269b9e-01ef-449a-bb03-3dcc2cd68af7
 TQID: 'https://experienceleague.adobe.com/1e51ngQ1R8qogTPpEQ-mNo601s7zq2DGgKi62VhnfYA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1195'
 ht-degree: 17%

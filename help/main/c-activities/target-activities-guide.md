@@ -3,6 +3,8 @@ keywords: guia de atividades;atividades;atividade;tipos de atividade;ações de 
 description: Baixe um PDF interativo que descreve os diferentes tipos de atividades no [!DNL Adobe Target].
 title: Quais Tipos de Atividade Estão Disponíveis em [!DNL Target]?
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%

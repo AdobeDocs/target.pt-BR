@@ -3,6 +3,8 @@ keywords: Recomendações;oferta;visualização;iniciar;status;critérios;algori
 description: Saiba como visualizar sua atividade do Adobe [!DNL Target] Recommendations para garantir que os resultados estejam disponíveis antes de iniciar a atividade.
 title: Como visualizar e iniciar uma atividade do Recommendations?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%

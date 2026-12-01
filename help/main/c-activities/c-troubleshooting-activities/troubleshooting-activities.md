@@ -3,6 +3,8 @@ keywords: solução de problemas destino;solução de problemas destino;conteúd
 description: Encontre sugestões para a solução de problemas se a atividade do Adobe [!DNL Target] não aparecer no seu site.
 title: Como posso solucionar problemas de atividades?
 feature: Activities
+role: User, Developer
+level: Beginner, Intermediate
 exl-id: 6aa0486a-9ca3-4545-ae06-9b02e586d777
 TQID: 'https://experienceleague.adobe.com/L-011t7q6c3aICs0ZrM01m9pZByH86FKGiLG1A7Rl2s'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9621044454d3e1b47c06cac2ad5d08cba8e482c0
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%

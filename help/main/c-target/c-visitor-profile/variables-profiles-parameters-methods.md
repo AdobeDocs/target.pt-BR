@@ -1,8 +1,10 @@
 ---
 keywords: variáveis, perfis, parâmetros, perfis internos, métodos, variáveis de url, perfis geográficos, perfis de terceiros, variáveis da mbox, variáveis de campanha, atributos do cliente
 description: Veja uma lista de vários perfis, variáveis e parâmetros úteis em scripts de perfil no Adobe Target.
-title: Quais Perfis, Variáveis e Parâmetros São Usados no  [!DNL Target]?
+title: Quais Perfis, Variáveis e Parâmetros São Usados em [!DNL Target]?
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # Glossário de variáveis e perfis
 
 Essa página relaciona perfis, variáveis e parâmetros úteis em scripts de perfil.

@@ -3,6 +3,8 @@ keywords: url da atividade;url;url diferente
 description: Descubra como definir a [!UICONTROL URL da atividade] em uma atividade A/B, de Direcionamento de experiência ou de Teste multivariado para definir páginas de teste e garantir um design de teste preciso.
 title: Qual é o URL da atividade em uma atividade A/B, de Direcionamento de experiência ou de Teste multivariado?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%

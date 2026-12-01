@@ -3,6 +3,8 @@ keywords: configurações;priority
 description: Saiba como o [!DNL Adobe Target] determina qual atividade (ou quais atividades) mostrar em uma página de forma diferente, dependendo da interface do [!DNL Target] e da função de criação de atividade que você está usando.
 title: Como o [!DNL Target] atribui prioridade a atividades diferentes?
 feature: Activities
+role: User
+level: Intermediate, Experienced
 exl-id: c32f1699-e564-40dd-8ff1-7c75a672c6ef
 TQID: 'https://experienceleague.adobe.com/KSkJ1CDkd4hgwnLQ1RKn8l8r2MDIO-6flcHcdN0c0oQ'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%

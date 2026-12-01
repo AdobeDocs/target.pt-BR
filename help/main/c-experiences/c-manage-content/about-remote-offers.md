@@ -3,6 +3,8 @@ keywords: oferta remota;conteúdo em cache;conteúdo dinâmico;tipo de url
 description: Descubra como aproveitar as ofertas remotas no [!DNL Target] para hospedar conteúdo externo de um CMS ou outros sistemas.
 title: Como criar ofertas remotas?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%

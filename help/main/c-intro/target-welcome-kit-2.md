@@ -3,6 +3,8 @@ keywords: kit de boas-vindas; kit de boas-vindas do target; introdução; introd
 description: Obtenha uma visão geral do Adobe Target. Saiba mais sobre atividades, canais, implementação, integrações disponíveis e muito mais.
 title: Onde posso encontrar uma introdução de alto nível ao Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%

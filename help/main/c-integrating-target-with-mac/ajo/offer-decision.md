@@ -1,10 +1,12 @@
 ---
 keywords: opções do visual experience composer;opções do experience composer;opções de experiência;decisão de oferta;offer decisioning;ajo;otimizador de jornadas
-description: Saiba como adicionar uma decisão de oferta criada no  [!DNL Adobe Journey Optimizer]  a uma atividade.
+description: Saiba como adicionar a uma atividade uma decisão de oferta criada em [!DNL Adobe Journey Optimizer].
 title: Como Usar As Decisões De Oferta?
 feature: Integrations
+role: User
+level: Intermediate
 exl-id: cec46d5c-bb5e-4cc9-8785-370f158d3f8e
-badge: label="Herdados" type="Informative"
+badge: label="Legado" type="Informative"
 TQID: https://experienceleague.adobe.com/xEae4As4rNbPv-an3Iu8PCMzxftSAmN4iu0PEq6VDFQ
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7ececdaa52eb07e65f62723a09961f1471921e1a
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1018
-ht-degree: 3%
-
+source-wordcount: '1019'
+ht-degree: 4%
 ---
-
 # Usar decisões de oferta
 
 Use o [!DNL Adobe Target] com [!DNL Adobe Journey Optimizer] decisões de oferta para determinar e entregar a próxima melhor oferta para seus visitantes na Web e em dispositivos móveis.

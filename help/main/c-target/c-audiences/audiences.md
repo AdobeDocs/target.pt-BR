@@ -3,6 +3,8 @@ keywords: público-alvo, regras de público-alvo, criar público-alvo, criação
 description: Saiba como usar públicos no [!DNL Adobe Target].
 title: Como usar a lista de públicos-alvo?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 7af7f101-f550-4fdc-bcd9-90e4107b0415
 TQID: https://experienceleague.adobe.com/nILXQc8jdwte7CL1S0v7NDmyeh72N8yeI-gwBP2wz8g
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '847'
 ht-degree: 27%

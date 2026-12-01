@@ -1,8 +1,10 @@
 ---
 keywords: Real-time Customer Data Platform;rtcdp;personalização;públicos-alvos da aep;públicos-alvos da adobe experience platform;atributos de perfil
-description: Saiba como usar a integração  [!DNL Target]/[!DNL Real-Time Customer Data Platform]  (RTCDP) para fornecer dados mais avançados do cliente e personalização mais impactante.
-title: Como integrar o  [!DNL Target]  com a  [!DNL Real-Time Customer Data Platform]?
+description: Saiba como usar a integração do [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) para fornecer dados mais avançados do cliente e personalização mais impactante.
+title: Como integrar o [!DNL Target] ao [!DNL Real-Time Customer Data Platform]?
 feature: Integrations
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 1c066b62-91a2-4b8c-807a-3cc56fca7778
 TQID: https://experienceleague.adobe.com/0Zw98ulFxHFH-PdV8tmocpOXYCKR2ciKtqFKwD44iiM
 product_v2:
@@ -31,13 +33,11 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6d72a6d0a1de27d8cd0286c799e61028d6419761
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1239
-ht-degree: 67%
-
+source-wordcount: '1240'
+ht-degree: 65%
 ---
-
 # Integrar com a [!DNL Real-Time Customer Data Platform]
 
 Integrada na [!DNL Adobe Experience Platform], a [!DNL Real-Time Customer Data Platform] (RTCDP) ajuda as empresas a unir dados conhecidos e anônimos de várias fontes corporativas. A RTCDP permite criar perfis de clientes que podem ser usados para fornecer experiências personalizadas em todos os canais e dispositivos em tempo real.
@@ -100,7 +100,7 @@ Ao conectar o [!DNL Target] à [!DNL Real-Time Customer Data Platform], os clien
 
 Essa integração desbloqueia os principais casos de uso da Real-Time CDP:
 
-* Personalização de mesma página/próxima ocorrência
+* Personalização de mesma página/próximo hit
 * Personalização de usuários novos/desconhecidos
 
 ## Compartilhar atributos de perfil da Real-Time CDP com o [!DNL Target] {#rtcdp-profile-attributes}
@@ -147,9 +147,9 @@ Para obter mais informações, consulte os seguintes tópicos:
 
 Os vídeos e publicações do blog a seguir fornecem mais informações sobre a personalização aprimorada com o Target e a RTCDP:
 
-### Vídeo: personalização de próxima ocorrência com a Real-Time CDP e o [!DNL Adobe Target]{#RTCDP}
+### Vídeo: personalização de próximo hit com a Real-Time CDP e o [!DNL Adobe Target]{#RTCDP}
 
-Saiba como personalizar na próxima ocorrência com a [!DNL Real-Time Customer Data Platform] e o [!DNL Adobe Target]. O destino do [!DNL Adobe Target] na [!DNL Real-Time CDP] permite usar segmentos da [!DNL Experience Platform] no [!DNL Adobe Target] para a personalização de mesma página e personalização de próxima página com suporte de governança e privacidade.
+Saiba como personalizar no próximo hit com a [!DNL Real-Time Customer Data Platform] e o [!DNL Adobe Target]. O destino do [!DNL Adobe Target] na [!DNL Real-Time CDP] permite usar segmentos da [!DNL Experience Platform] no [!DNL Adobe Target] para a personalização de mesma página e personalização de próxima página com suporte de governança e privacidade.
 
 Para obter mais informações, consulte [Personalização de próxima ocorrência com Real-Time CDP e Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=pt-BR){target=_blank} no guia *Tutoriais da plataforma*.
 

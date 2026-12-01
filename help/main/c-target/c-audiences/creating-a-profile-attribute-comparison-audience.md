@@ -3,6 +3,8 @@ keywords: público-alvo, propensão, atributo de perfil, comparar, comparação,
 description: Saiba como definir um público-alvo para comparar dois atributos de perfil.
 title: Posso comparar dois atributos de perfil para uso em públicos-alvo?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 444
+source-wordcount: '444'
 ht-degree: 55%
-
 ---
-
 # Criar um público-alvo de comparação do atributo de perfil
 
 Defina um público-alvo em [!DNL Adobe Target] para comparar dois atributos de perfil da sua [Biblioteca de público-alvo](/help/main/c-target/c-audiences/audiences.md) ou em um [público-alvo somente de atividade](/help/main/c-target/creating-activity-only-audience.md). O uso de operadores, como maior que, menor que ou igual a, define um público-alvo para comparar dinamicamente os valores de dois atributos de perfil diferentes.

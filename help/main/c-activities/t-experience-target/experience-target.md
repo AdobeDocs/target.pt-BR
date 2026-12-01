@@ -3,6 +3,8 @@ keywords: Direcionamento, direcionamento da experiência, xt, página inicial, c
 description: Saiba como usar as atividades de [!UICONTROL Direcionamento de experiência] (XT) no [!DNL Adobe Target] para fornecer conteúdo a um público específico com base em um conjunto de regras e critérios definidos pelo profissional de marketing.
 title: O que é uma atividade de [!UICONTROL Direcionamento de experiência] (XT)?
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%

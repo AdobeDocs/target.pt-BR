@@ -3,6 +3,8 @@ keywords: Direcionamento; experiência; adicionar experiência; adicionar experi
 description: Use o [!UICONTROL Visual Experience Composer] (VEC) para adicionar experiências às atividades.
 title: Como adicionar experiências em uma atividade A/B?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%

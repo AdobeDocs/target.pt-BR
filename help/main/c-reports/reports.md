@@ -3,6 +3,8 @@ keywords: relatórios;bloquear endereço ip;bloquear visitante do endereço ip;b
 description: Otimize suas atividades dominando os recursos de relatórios do [!DNL Adobe Target] para aprimorar a tomada de decisões e aumentar o ROI.
 title: Como visualizar relatórios?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%

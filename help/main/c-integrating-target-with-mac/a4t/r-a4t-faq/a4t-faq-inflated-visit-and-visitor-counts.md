@@ -3,6 +3,8 @@ keywords: perguntas frequentes; perguntas frequentes; analytics para target; a4T
 description: Encontre respostas para perguntas sobre contagens inflacionadas de visitas e visitantes ao usar o Analytics for [!DNL Target] (A4T). Saiba como minimizar "dados parciais".
 title: Onde posso encontrar perguntas frequentes sobre contagens aumentadas de visitas e visitantes com o A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: e936b1f6-dc72-4ab2-9bb5-169d1710edbe
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '211'
 ht-degree: 69%

@@ -3,6 +3,8 @@ keywords: ajo;adobe jornada otimizer;adobe jornada otimizer destino integração
 description: Integrar [!DNL Adobe Target Recommendations] com [!DNL Adobe Journey Optimizer].
 title: Como faço para usar o [!DNL Target Recommendations] nas jornadas do cliente usando o [!DNL Adobe Journey Optimizer]?
 feature: Integrations
+role: User
+level: Intermediate
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#beta newtab=true" tooltip="O que são recursos do Beta em [!DNL Adobe Target]."
 hide: true
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%

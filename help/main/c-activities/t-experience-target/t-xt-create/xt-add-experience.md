@@ -3,6 +3,8 @@ keywords: criar experiência, experiência criar, prioridade, público-alvo, exp
 description: Saiba como usar o [!DNL Adobe Target] [!UICONTROL Visual Experience Composer] (VEC) para criar e editar experiências em sua página da atividade [!UICONTROL Direcionamento de experiência] (XT).
 title: Como criar experiências em uma atividade de [!UICONTROL Direcionamento de experiência]?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: ec3fcd93-5557-4f69-8f9c-4d00569188ad
 TQID: 'https://experienceleague.adobe.com/neRp-1hK4qnksT5dJA-A3HD-ShbbpuL2bjkB4He8qPQ'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%

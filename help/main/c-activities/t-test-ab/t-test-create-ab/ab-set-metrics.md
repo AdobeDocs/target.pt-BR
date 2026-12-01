@@ -3,6 +3,8 @@ keywords: A/B; métricas de atividade; métricas; definir métricas; métrica de
 description: Descubra como definir métricas em uma atividade A/B, de Direcionamento de experiência ou de Teste multivariado para determinar o sucesso da visita, incluindo [!UICONTROL Conversão], [!UICONTROL Receita] e [!UICONTROL Envolvimento].
 title: Como definir métricas de meta em uma atividade A/B?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 9e9e8787-c0cd-4aab-bd2d-0e9591e0a07d
 TQID: 'https://experienceleague.adobe.com/WE27AidwrwYLn-ZlnpxKNfOG2jT07iPYztdrovRl0Qk'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%

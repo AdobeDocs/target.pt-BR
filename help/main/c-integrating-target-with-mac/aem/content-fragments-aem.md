@@ -3,6 +3,8 @@ keywords: experiência;json;aem;gerenciador de experiência da adobe;exportar pa
 description: Saiba como usar [!DNL Adobe Experience Manager] [!UICONTROL Fragmentos de conteúdo] em [!DNL Adobe Target] atividades.
 title: Como Usar Os [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragmentos De Conteúdo]?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -91,7 +93,7 @@ Você pode consumir [!UICONTROL Fragmentos de conteúdo] em [!DNL Target] ativid
 
 **Para consumir [!UICONTROL Fragmentos de conteúdo] usando o [!UICONTROL Experience Composer baseado em formulário]:**
 
-1. No [!DNL Target], ao criar ou editar uma experiência no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), selecione o local da página onde deseja inserir o conteúdo do [!DNL AEM] e, em seguida, selecione **[!UICONTROL Alterar fragmento de conteúdo]** para exibir a lista [!UICONTROL Escolher um fragmento de conteúdo].
+1. No [!DNL Target], ao criar ou editar uma experiência no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), selecione o local da página onde deseja inserir o conteúdo do [!DNL AEM] e, em seguida, selecione **[!UICONTROL Alterar fragmento de conteúdo]** para exibir a lista [!UICONTROL Escolher um fragmento de conteúdo].
 
    ![imagem content_fragment_list](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 

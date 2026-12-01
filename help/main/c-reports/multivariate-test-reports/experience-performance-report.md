@@ -3,6 +3,8 @@ keywords: teste multivariado, mvt, relatório de desempenho da experiência
 description: Saiba como usar o relatório de Desempenho da experiência para atividades de Direcionamento de experiência do Adobe [!DNL Target] que mostram como ocorre cada experiência da atividade.
 title: Como usar o relatório de desempenho da experiência para testes multivariados?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 83ca691c-4392-42f5-9251-f374bf28cc4b
 TQID: 'https://experienceleague.adobe.com/H9FsCRlv9l2tdooTn2KWjTRP84XR6lthSJZd59KtBbg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%

@@ -1,8 +1,10 @@
 ---
 keywords: afinidade, afinidade de categorias
-description: Saiba mais sobre a afinidade de categorias no  [!DNL Adobe Target]  que captura automaticamente as categorias visitadas por um usuário e calcula a afinidade de categoria do usuário para que possa ser direcionado e segmentado.
+description: Saiba mais sobre a afinidade de categorias no [!DNL Adobe Target] que captura automaticamente as categorias visitadas por um usuário e calcula a afinidade de categoria do usuário para que possa ser direcionado e segmentado.
 title: O Que É Afinidade De Categorias?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # Afinidade de categorias
 
 O recurso de afinidade de categorias no [!DNL Adobe Target] captura automaticamente as categorias no site que um usuário visita e calcula a afinidade de cada categoria do usuário para que possa ser direcionado e segmentado. A afinidade de categorias ajuda a garantir que o conteúdo seja direcionado para visitantes com maior probabilidade de agir de acordo com essas informações.

@@ -3,6 +3,8 @@ keywords: customer jornada analytics;customer jornada analytics for target;fonte
 description: Use os relatórios do [!DNL Target] em [!DNL Adobe Customer Journey Analytics] para criar atividades baseadas em [!DNL Customer Journey Analytics] métricas de conversão e segmentos de público-alvo e use os relatórios do [!DNL Customer Journey Analytics] para examinar os resultados.
 title: O que é o relatório de [!DNL Target] em [!DNL Adobe Customer Journey Analytics]?
 feature: Integrations
+role: User, Admin
+level: Intermediate, Experienced
 exl-id: 67b20bf6-ffbe-4220-9455-cb3886bb9227
 TQID: https://experienceleague.adobe.com/bEwtqdwOsXyDbBUdxZKMl3I3LLTgxdxURvXjrfco-WI
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea519da13a7a2e5dad0ea5303980347489b824df
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1935'
 ht-degree: 20%
