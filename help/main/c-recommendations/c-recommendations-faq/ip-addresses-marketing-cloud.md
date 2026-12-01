@@ -2,7 +2,7 @@
 keywords: Endereço IP; endereços IP; lista de permissões; lista de permissões; firewall; recs; feed; servidores; adobe experience cloud; recomendações
 description: Exiba uma lista de endereços IP usados nos servidores de processamento de feed do Recommendations do [!DNL Target] para ajudá-lo a configurar seu firewall para permitir endereços IP originados de servidores da Adobe.
 title: Quais são os endereços IP usados pelos servidores de processamento de feed do Recomendações?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: Admin
 level: Intermediate

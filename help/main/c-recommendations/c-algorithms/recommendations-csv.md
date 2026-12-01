@@ -2,7 +2,7 @@
 keywords: criar critérios personalizados;algoritmos;critérios;critérios de recomendações;csv;ftp;sftp;carregar csv
 description: Saiba como carregar um arquivo CSV para personalizar recomendações no Adobe [!DNL Target] Recommendations.
 title: Upload dos critérios personalizados
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Experienced

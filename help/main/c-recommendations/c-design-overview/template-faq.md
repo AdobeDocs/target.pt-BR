@@ -2,7 +2,7 @@
 keywords: recomendações;perguntas frequentes;faq
 description: Perguntas frequentes e suas respostas sobre [!DNL Target Recommendations] designs.
 title: Perguntas e respostas sobre design
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
