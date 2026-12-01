@@ -5,7 +5,6 @@ title: Servidor MCP Adobe Target — casos de uso e apresentações
 description: Explore casos de uso comuns e apresentações de prompt passo a passo para o servidor MCP do Adobe Target.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '896'
+source-wordcount: '895'
 ht-degree: 0%
 ---
 # Servidor MCP [!DNL Adobe Target] — casos de uso e apresentações {#target-mcp-use-cases}
@@ -144,3 +143,5 @@ O assistente de IA usa a ferramenta `update_activity_schedule` para aplicar as n
 * [Referência de ferramentas do servidor MCP](target-mcp-tools-reference.md)
 * [Documentação do protocolo de contexto do modelo](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [Referência da API de administração [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-use-cases.md}}

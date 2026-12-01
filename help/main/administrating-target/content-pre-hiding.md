@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # Pré-ocultação de conteúdo para experiências personalizadas
@@ -33,7 +33,7 @@ Veja como funciona a pré-ocultação de conteúdo, desde o padrão da conta at�
 
 1. [!DNL Target] cria um conjunto de regras a partir de [!UICONTROL atividades do Visual Experience Composer] e [!UICONTROL do Enhanced Experience Composer] ativas. O conjunto de regras lista os seletores e regiões que o delivery pode alterar.
 
-   Observe que as atividades do [!UICONTROL Criador baseado em formulário] não são suportadas.
+   As atividades do [!UICONTROL Criador baseado em formulário], o código personalizado e as experiências de redirecionamento não são suportados.
 
 1. A biblioteca busca esse conjunto de regras da CDN do Adobe e pré-oculta os elementos correspondentes apenas enquanto o conteúdo personalizado ainda está carregando.
 
@@ -86,3 +86,5 @@ Ao criar ou editar uma atividade:
 Depois de salvar e à medida que as atividades entram em vigor ou são desativadas, o conjunto de regras é atualizado para que a pré-ocultação permaneça alinhada com o que está realmente entregando, sem edições no código da página para cada inicialização.
 
 No lado do visitante, a biblioteca recupera esse conjunto de regras da CDN da Adobe em cada carregamento de página e pré-oculta os elementos correspondentes somente quando necessário, até que o conteúdo personalizado esteja pronto.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}
