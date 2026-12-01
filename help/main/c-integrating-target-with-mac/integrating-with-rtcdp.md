@@ -54,7 +54,7 @@ Para obter mais informações sobre o RTCDP, consulte [visão geral do Real-Time
 
 >[!NOTE]
 >
->Esta página foca na integração [!DNL Target]/RTCDP. A partir de agosto de 2026, o destino **[!UICONTROL Adobe Target]** subjacente no catálogo de destinos do Experience Platform também estará disponível para organizações com [!DNL Adobe Journey Optimizer] que não têm Real-Time CDP. Para obter detalhes sobre quais recursos estão disponíveis para cada tipo de direito, consulte [Direito](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}.
+>Esta página foca na integração [!DNL Target]/RTCDP. A partir de agosto de 2026, o destino **[!UICONTROL Adobe Target]** subjacente no catálogo de destinos do Experience Platform também estará disponível para organizações com [!DNL Adobe Journey Optimizer] que não têm Real-Time CDP. Para obter detalhes sobre quais recursos estão disponíveis para cada tipo de direito, consulte [Direito](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=pt-BR#entitlement){target=_blank}.
 
 Os principais recursos incluem:
 

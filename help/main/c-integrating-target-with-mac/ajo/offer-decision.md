@@ -45,7 +45,7 @@ O [!DNL Adobe Target] com [!DNL Adobe Journey Optimizer] decisões de oferta det
 
 As decisões de oferta criadas em [!DNL Adobe Journey Optimizer] podem ser adicionadas às atividades [!DNL Target] (teste A/B manual **[!UICONTROL 3&rbrace; ou**&#x200B;[!UICONTROL &#x200B; Direcionamento de experiência &#x200B;]&#x200B;**) usando o**&#x200B;[!UICONTROL &#x200B; Visual Experience Composer &#x200B;]&#x200B;**(VEC) ou o**&#x200B;[!UICONTROL &#x200B; Form-Based Composer &#x200B;]&#x200B;**), para testar e entregar ofertas personalizadas aos visitantes nos canais de entrada alimentados pelo [!DNL Target].]**
 
-Para obter mais informações sobre [!DNL Adobe Journey Optimizer] e decisões de oferta, consulte [Introdução ao Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html) e [Sobre o Gerenciamento de Decisões](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=pt-BR).
+Para obter mais informações sobre [!DNL Adobe Journey Optimizer] e decisões de oferta, consulte [Introdução ao Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=pt-BR) e [Sobre o Gerenciamento de Decisões](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=pt-BR).
 
 ## Requisitos {#requirements}
 
@@ -98,7 +98,7 @@ Para testar e entregar ofertas personalizadas, adicione uma decisão de oferta a
 
 1. No painel **[!UICONTROL Adicionar decisão de oferta]** no lado direito do VEC, selecione a sandbox desejada e clique em **[!UICONTROL Selecionar decisão de oferta]**.
 
-   Uma [sandbox](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank} em [!DNL Adobe Experience Platform] particiona uma instância em ambientes virtuais. Por exemplo, um ambiente de produção e um ambiente de preparo podem existir. Um [posicionamento](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank} em [!DNL Adobe Journey Optimizer] ajuda a garantir que o conteúdo de oferta correto seja exibido no local correto.
+   Uma [sandbox](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=pt-BR){target=_blank} em [!DNL Adobe Experience Platform] particiona uma instância em ambientes virtuais. Por exemplo, um ambiente de produção e um ambiente de preparo podem existir. Um [posicionamento](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=pt-BR){target=_blank} em [!DNL Adobe Journey Optimizer] ajuda a garantir que o conteúdo de oferta correto seja exibido no local correto.
 
    ![Listas suspensas de Sandbox e Posicionamentos na caixa de diálogo Adicionar Decisão de Oferta](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 

@@ -64,7 +64,7 @@ Exiba o servidor de rastreamento em uma página em que a atividade é entregue, 
 
 1. Na página em que a atividade foi criada, abra o [!DNL Adobe Experience Platform Debugger].
 
-   Se o depurador não estiver instalado, consulte [visão geral do Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
+   Se o depurador não estiver instalado, consulte [visão geral do Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=pt-BR).
 
 1. Clique em **[!UICONTROL Analytics]** no menu de navegação esquerdo. O servidor de rastreamento [!DNL Analytics] foi encontrado na seção **[!UICONTROL Nome do host]** do depurador.
 

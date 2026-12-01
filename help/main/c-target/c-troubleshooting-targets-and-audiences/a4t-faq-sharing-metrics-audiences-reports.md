@@ -43,7 +43,7 @@ Esta página responde perguntas frequentes sobre compartilhamento de métricas, 
 
 Geralmente, uma visualização de um teste é criada para diferentes grupos de usuários para facilitar a análise dos resultados do teste. Em [!DNL Analytics], um marcador pode ser criado para salvar o modo de exibição atual de um relatório, incluindo métricas, intervalos de datas, segmentos e outros dados.
 
-Para obter mais informações, consulte [Gerenciador de marcadores](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
+Para obter mais informações, consulte [Gerenciador de marcadores](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=pt-BR).
 
 +++
 
@@ -51,6 +51,6 @@ Para obter mais informações, consulte [Gerenciador de marcadores](https://expe
 
 Quando métricas e segmentos especiais são usados com um teste, considere criar um grupo de usuários para a equipe de otimização. Compartilhe essas métricas e segmentos com o grupo em vez de membros individuais, para garantir que todos os membros tenham acesso aos segmentos e às métricas. Apenas administradores podem compartilhar com grupos.
 
-Para obter mais informações, consulte [Compartilhando segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) e [Compartilhando métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
+Para obter mais informações, consulte [Compartilhando segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=pt-BR) e [Compartilhando métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=pt-BR).
 
 +++

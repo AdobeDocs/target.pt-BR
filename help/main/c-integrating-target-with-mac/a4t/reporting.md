@@ -112,7 +112,7 @@ As etapas a seguir usam o recurso de exportação de dados [!DNL Analytics] para
 
 1. Clique em **[!UICONTROL Ferramentas]** > **[!UICONTROL Data Warehouse]**.
 
-1. Na guia **[!UICONTROL Solicitação de Data Warehouse]**, preencha os campos. Para obter mais informações sobre cada campo, consulte &quot;Descrições do Data Warehouse&quot; em [Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html).
+1. Na guia **[!UICONTROL Solicitação de Data Warehouse]**, preencha os campos. Para obter mais informações sobre cada campo, consulte &quot;Descrições do Data Warehouse&quot; em [Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html?lang=pt-BR).
 
    +++ campos de solicitação do Data Warehouse
 
@@ -151,7 +151,7 @@ As etapas a seguir usam o recurso de exportação de dados [!DNL Analytics] para
 
 Para obter mais informações sobre [!DNL Data Warehouse], consulte os seguintes links na documentação de ajuda do [!DNL Analytics]:
 
-* [Criar uma solicitação do Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html)
-* [Práticas recomendadas do Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html)
+* [Criar uma solicitação do Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html?lang=pt-BR)
+* [Práticas recomendadas do Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html?lang=pt-BR)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-reporting.md}}
