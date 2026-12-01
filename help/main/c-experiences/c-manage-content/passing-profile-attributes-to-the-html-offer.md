@@ -3,6 +3,8 @@ keywords: dados dinâmicos; ativos; dados; ofertas; ofertas personalizadas; ofer
 description: Saiba como transmitir dados dinâmicos para Ofertas no [!DNL Adobe Target].
 title: Como transfiro dados dinâmicos em ofertas?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%

@@ -1,8 +1,10 @@
 ---
 keywords: perfil do visitante, perfil do visitante do target
-description: Saiba como criar públicos-alvo no  [!DNL Adobe Target]  para direcionar visitantes que atendem a parâmetros de perfil específicos, como visitantes novos ou recorrentes, afinidade de categorias e muito mais.
+description: Saiba como criar públicos-alvo no [!DNL Adobe Target] para direcionar visitantes que atendem a parâmetros de perfil específicos, como visitantes novos ou recorrentes, afinidade de categorias e muito mais.
 title: Posso Direcionar Visitantes Que Atendem A Parâmetros De Perfil Específicos?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # Perfil do visitante
 
 Crie públicos-alvo no [!DNL Adobe Target] para direcionar visitantes que atendem a parâmetros de perfil específicos.
@@ -59,4 +59,4 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

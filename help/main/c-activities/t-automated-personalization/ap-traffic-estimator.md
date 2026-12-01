@@ -2,8 +2,10 @@
 keywords: avaliador de tráfego;personalização automatizada;ap;estimar tráfego;traffic estimor;automated personalization;ap;estimate traffic
 description: Use o [!UICONTROL Avaliador de Tráfego] para avaliar se você tem tráfego suficiente para uma atividade do [!UICONTROL Automated Personalization] ser bem-sucedida.
 title: Quanto tráfego é necessário para uma atividade de [!UICONTROL Automated Personalization] bem-sucedida?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%

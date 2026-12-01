@@ -3,6 +3,8 @@ keywords: treinamento;certificação;target;cursos online;cursos;aula;aulas
 description: Encontre aulas e certificações do Adobe [!DNL Target] oferecidas pelos Serviços de Treinamento da Adobe.
 title: Onde posso encontrar aulas de treinamento e certificação?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 72c4ed91-2d27-4f58-aaf9-3470b2fa7b65
 TQID: 'https://experienceleague.adobe.com/zRETFTsjEf-GvFMPUrIZI3ICGRO1v1KSOBVTXDHk2GI'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '94'
 ht-degree: 89%

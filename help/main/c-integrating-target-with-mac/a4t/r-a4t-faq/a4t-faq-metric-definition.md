@@ -3,6 +3,8 @@ keywords: perguntas frequentes; perguntas frequentes; analytics para target; a4T
 description: Encontre respostas para perguntas sobre definições de métrica e uso do Analytics para [!DNL Target] (A4T). O A4T permite usar os relatórios do Analytics com as atividades [!DNL Target] do Adobe.
 title: Onde posso encontrar informações sobre definições de métricas com o A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 97442622-ba6d-46f8-bfac-72638875d889
 TQID: 'https://experienceleague.adobe.com/CLUm25T-5PCOzdXVL94kCgvqM-OL3dZzWXkG1qmN8IE'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '369'
 ht-degree: 34%

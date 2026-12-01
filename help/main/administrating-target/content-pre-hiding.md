@@ -4,6 +4,7 @@ description: Saiba como a pré-ocultação de conteúdo reduz a cintilação ao 
 title: Pré-ocultação de conteúdo para experiências personalizadas
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '591'
 ht-degree: 1%
@@ -56,7 +57,7 @@ A pré-ocultação de conteúdo fica desativada para sua instância até que voc
 
 1. Clique em **[!UICONTROL Salvar]**. Isso aplicará as configurações de gerenciamento de cintilação à sua instância.
 
-1. Depois de habilitado, clique em **[!UICONTROL Baixar]** e adicione o arquivo à página `<head>` para que ele seja carregado antes de [!DNL at.js] ou [!DNL Web SDK]. Para obter instruções completas de implementação, consulte [Pré-ocultação de conteúdo do SDK](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/client-side/prehide-sdk).
+1. Depois de habilitado, clique em **[!UICONTROL Baixar]** e adicione o arquivo à página `<head>` para que ele seja carregado antes de [!DNL at.js] ou [!DNL Web SDK]. Para obter instruções completas de implementação, consulte [Pré-ocultação de conteúdo do SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk).
 
    ![](assets/content-pre-hiding-2.png)
 

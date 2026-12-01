@@ -4,6 +4,7 @@ description: Saiba como usar ambientes no Adobe [!DNL Target] para organizar seu
 title: O que são ambientes e como usá-los?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -72,7 +73,7 @@ Para definir o ambiente padrão para relatório:
 >
 >[!DNL Recommendations]Os usuários do devem recriar sua base de dados comportamental e a base de dados de produtos se os hosts alternarem os grupos de host.
 >
->Se você especificar um [ambiente padrão em uma [!DNL Adobe Experience Platform] sequência de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=pt-BR#target){target=_blank}, esta configuração substituirá a configuração em [!DNL Target].
+>Se você especificar um [ambiente padrão em uma [!DNL Adobe Experience Platform] sequência de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, esta configuração substituirá a configuração em [!DNL Target].
 
 ## Alterar o nome de um ambiente {#section_9F5F94285F8E495E9CE69810CE94CA08}
 

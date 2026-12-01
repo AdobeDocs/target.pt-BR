@@ -3,6 +3,8 @@ keywords: Criar A/B;teste A/B;atividade A/B;nova atividade a/b;criar a/b
 description: Use o [!UICONTROL Visual Experience Composer] (VEC) para criar atividades de Teste A/B diretamente em uma página habilitada para [!DNL Target].
 title: Como criar um teste A/B?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 10%
@@ -143,7 +145,7 @@ O diagrama do fluxo guia você pela atribuição de um público-alvo e sua porce
    | Método | O que faz |
    |---|---|
    | **[!UICONTROL Manual (Padrão)]** | Especifique a porcentagem de participantes que deseja visualizar cada experiência. Você pode dividir os percentuais igualmente entre todas as experiências ou especificar percentuais maiores ou menores para cada experiência. O total de experiências deve ser igual a 100%. |
-   | **[!UICONTROL Alocar automaticamente para a melhor experiência]** | A maioria dos participantes da atividade é direcionada automaticamente para experiências de maior desempenho. Alguns visitantes são alocados em todas experiências, para manter a exploração de experiências e reconhecer alterações em tendências de desempenho. Para obter mais informações, consulte [**[!UICONTROL Visão geral da Alocação automática &#x200B;]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview). |
+   | **[!UICONTROL Alocar automaticamente para a melhor experiência]** | A maioria dos participantes da atividade é direcionada automaticamente para experiências de maior desempenho. Alguns visitantes são alocados em todas experiências, para manter a exploração de experiências e reconhecer alterações em tendências de desempenho. Para obter mais informações, consulte [**[!UICONTROL Visão geral da Alocação automática ]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview). |
    | **[!UICONTROL Direcionamento automático para experiências personalizadas]** | O [!DNL Target] usa aprendizagem de máquina avançada para personalizar conteúdo e gerar conversões identificando várias experiências de alto desempenho definidas pelo profissional de marketing e depois apresentando a experiência mais personalizada para os visitantes com base no perfil individual do cliente e no comportamento de visitantes anteriores com perfil similares. Para obter mais informações, consulte [visão geral do Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
 
    +++

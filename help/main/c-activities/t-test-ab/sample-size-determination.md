@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;tamanho da amostra;calculadora de tamanho da amostra;alo
 description: Saiba por quanto tempo executar um teste A/B. Um teste A/B bem-sucedido no [!DNL Adobe Target] requer visitantes suficientes (tamanho da amostra) para melhorar sua taxa de conversão.
 title: Por quanto tempo devo executar um teste A/B?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 42%

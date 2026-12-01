@@ -4,6 +4,7 @@ description: Use [!DNL Target], [!DNL Adobe Analytics] ou [!DNL Adobe Customer J
 title: Como configurar relatórios no [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%

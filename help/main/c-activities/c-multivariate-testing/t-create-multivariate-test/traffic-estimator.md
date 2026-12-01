@@ -3,6 +3,8 @@ keywords: estimativa de tráfego;avaliador de tráfego;estimativa;tráfego;confi
 description: Saiba como usar o Avaliador de tráfego que permite saber se você tem tráfego suficiente para sua atividade de [!DNL Adobe Target] [!UICONTROL Teste multivariado] ser bem-sucedida.
 title: Quanto tráfego é necessário para uma atividade de [!UICONTROL Teste multivariado] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 2b32f4a7-b9b4-40bf-a17b-88225bc88787
 TQID: 'https://experienceleague.adobe.com/XHBXV7Jtvp87ve4NTd-016E2dFkHTbPu-8-nY8GE-VM'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%
@@ -35,7 +37,7 @@ O **[!UICONTROL Avaliador de Tráfego]** prevê o tamanho de amostra necessário
 
 * **95% de confiança.** Essa estatística significa que a chance de relatar um falso positivo se não houver aumento real é de 5% (100% - nível de confiança).
 * **80% de potência estatística.** Essa estatística significa que o teste tem uma probabilidade de 80% de detectar um aumento real de 25% ou mais.
-* **Aumento mínimo confiável detectável de &lbrace;25%.** [!DNL Target] calcula a quantidade de tráfego necessária para ter 80% de chance de detectar um aumento real de 25% ou mais.
+* **Aumento mínimo confiável detectável de {25%.** [!DNL Target] calcula a quantidade de tráfego necessária para ter 80% de chance de detectar um aumento real de 25% ou mais.
 
 O teste usa a correção de Bonferroni para corrigir para várias comparações. Esse método é conhecido por ser conservador, pois é balanceado pela aplicação de uma elevação mínima detectável confiável grande.
 

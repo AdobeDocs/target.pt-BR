@@ -3,6 +3,8 @@ keywords: Target Standard;perguntas frequentes;perguntas frequentes;gabarito;gab
 description: Veja uma lista de perguntas frequentes sobre o uso dos recursos do [!DNL Target], além de informações e links para obter mais informações.
 title: Onde posso encontrar respostas a minhas perguntas sobre otimização e personalização?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 47%
@@ -94,7 +96,7 @@ Conecte-se com outros profissionais do [!DNL Target] no [Fórum da comunidade do
 **A quais navegadores [!DNL Target] oferece suporte?**
 
 +++Ver detalhes
-Leia a matriz de [Navegadores suportados](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=pt-BR){target=_blank} para obter mais detalhes. Observe que há dois aspectos: o suporte à interface do [!DNL Target Standard/Premium] e o suporte a navegadores para usuários finais em desktops/dispositivos.
+Leia a matriz de [Navegadores suportados](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} para obter mais detalhes. Observe que há dois aspectos: o suporte à interface do [!DNL Target Standard/Premium] e o suporte a navegadores para usuários finais em desktops/dispositivos.
 
 Há suporte para [!DNL Safari] para a interface [!DNL Target]. Você pode criar atividades baseadas em formulário no [!DNL Safari] e usar todas as funcionalidades, exceto o [!UICONTROL Visual Experience Composer] (VEC) e o [!UICONTROL Enhanced Experience Composer] (EEC), que não são compatíveis com o [!DNL Safari]. Para editar experiências no VEC ou no EEC, use [!DNL Google Chrome].
 
@@ -215,7 +217,7 @@ Use nosso [poderoso recurso de Modo de QA](/help/main/c-activities/c-activity-qa
 **Como posso usar o poder de decisão do [!DNL Target] para receber uma experiência/oferta que possa ser usada em aplicativos de página única (SPAs) ou integrações no lado do servidor?**
 
 +++Ver detalhes
-Use o poder das [atividades baseadas em formulário](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) com [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) para atender à sua meta.
+Use o poder das [atividades baseadas em formulário](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) com [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) para atender à sua meta.
 
 +++
 
@@ -274,7 +276,7 @@ Use os controles de alocação de porcentagem disponíveis na [Etapa 2 do fluxo 
 Veja os seguintes aspectos do produto:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=pt-BR)
+* [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Públicos-alvo](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -309,7 +311,7 @@ Experimente carregar a página com o [Enhanced Experience Composer](/help/main/c
 +++Ver detalhes
 Experimente as [informações de solução de problemas](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) descritas em nossa página de ajuda. Entre em contato com o [Suporte da Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) se nenhuma dessas abordagens funcionar.
 
-Também temos a [abordagem baseada em formulários](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) que pode desbloquear você.
+Também temos a [abordagem baseada em formulários](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) que pode desbloquear você.
 
 Leia também quando e por que o [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) pode ser útil. Talvez seja necessário entrar em contato com o departamento de TI para [incluir na lista de permissões também os servidores proxy da Adobe](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices).
 
@@ -371,7 +373,7 @@ Use os recursos [!UICONTROL Escrever] e [!UICONTROL Navegar] para navegar até a
 **Eu sou um antigo usuário [!DNL Target Classic]. Posso utilizar minhas mboxes para certos casos de uso?**
 
 +++Ver detalhes
-Use [a abordagem baseada em formulário](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) para criar atividades.
+Use [a abordagem baseada em formulário](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) para criar atividades.
 
 +++
 
@@ -409,7 +411,7 @@ Use nosso [depurador](/help/main/c-activities/c-troubleshooting-activities/conte
 **Posso usar o poder de decisão do [!UICONTROL Target] para receber uma experiência/oferta que possa ser usada em aplicativos de página única (SPAs) ou integrações no lado do servidor?**
 
 +++Ver detalhes
-Use o poder das [atividades baseadas em formulário](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) com [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) para atender à sua meta.
+Use o poder das [atividades baseadas em formulário](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) com [ofertas JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) para atender à sua meta.
 
 +++
 
@@ -421,7 +423,7 @@ Use o poder das [atividades baseadas em formulário](/help/main/c-experiences/fo
 Veja os seguintes aspectos do produto:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
-* [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=pt-BR)
+* [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Públicos-alvo](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++

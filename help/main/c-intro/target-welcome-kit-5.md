@@ -3,6 +3,8 @@ keywords: kit de boas-vindas;kit de boas-vindas do target;introdução;introduç
 description: Onde posso encontrar ideias e inspiração para minhas atividades de teste e personalização usando o Adobe Target.
 title: Onde posso encontrar inspiração para meus esforços de teste e personalização?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%

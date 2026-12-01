@@ -3,6 +3,8 @@ keywords: vec;visual experience composer; vec;iframe;extensão;navegador;pergunt
 description: Descubra por que alguns sites podem não abrir de forma confiável no [!UICONTROL Visual Experience Composer] (VEC). A extensão de navegador [!UICONTROL Auxiliar de edição visual] permite carregar sites de maneira confiável no VEC.
 title: Como usar a extensão [!UICONTROL Auxiliar de edição visual]?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -70,7 +72,7 @@ A extensão soluciona esses problemas de carregamento de site, para os quais os 
 
 A instalação da extensão no [!DNL Chrome] permite carregar sites de maneira confiável no VEC, incluindo sites que bloqueiam iframes ou que ainda não têm o at.js implementado.
 
-1. Vá para a extensão de navegador [[!DNL Adobe Experience Cloud] **[!UICONTROL Auxiliar de Edição Visual &#x200B;]**&#x200B;na Chrome Web Store](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
+1. Vá para a extensão de navegador [[!DNL Adobe Experience Cloud] **[!UICONTROL Auxiliar de Edição Visual ]**na Chrome Web Store](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
 1. Clique em **[!UICONTROL Adicionar ao Chrome]** > **[!UICONTROL Adicionar Extensão]**.
 1. Abra o VEC no [!DNL Target].
 1. No VEC ou no Modo de controle de qualidade, clique no ícone da extensão de navegador **[!UICONTROL Auxiliar de edição visual]** ( ![ícone Auxiliar de edição visual](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/visual-editing-helper.png) ) na barra de ferramentas do [!DNL Chrome].

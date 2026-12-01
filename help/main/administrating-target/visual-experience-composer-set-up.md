@@ -4,6 +4,7 @@ description: Saiba como configurar o Visual Experience Composer (VEC) do Adobe [
 title: Como configurar o Visual Experience Composer (VEC)?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: cf6c9ece-6745-477e-81ac-a3e9a9fddb09
 TQID: https://experienceleague.adobe.com/E1ck4-aG4txqaFLs3t3-8bN-BQIoY8stRASTRJfhZMY
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 32%
@@ -141,4 +142,4 @@ Este vídeo inclui informações sobre as preferências da conta.
 
 * Descreva as configurações da conta disponíveis em [!DNL Target Standard]
 
->[!VIDEO](https://video.tv.adobe.com/v/3507629?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)

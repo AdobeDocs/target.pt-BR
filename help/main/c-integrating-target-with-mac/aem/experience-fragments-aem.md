@@ -3,6 +3,8 @@ keywords: experience;aem;adobe experience manager;exportar para adobe target;fra
 description: Saiba como usar [!DNL Adobe Experience Manager] [!UICONTROL Fragmentos de experiência] em [!DNL Adobe Target] atividades.
 title: Como Usar Os [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragmentos De Experiência]?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 400d0cde-e435-4cac-9bf0-64a6cad98995
 TQID: https://experienceleague.adobe.com/-W1ELJx0ajes6BPEVIiS8q6ebmRLTTgIrxvGMUEWEaM
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1449'
 ht-degree: 32%
@@ -74,8 +76,8 @@ Para usar [!DNL AEM] [!UICONTROL Fragmentos de experiência] em [!DNL Target], e
 
 Para obter mais informações, consulte:
 
-* **AEM as a Cloud Service**: [Integração com o Adobe Target](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} no guia do *Experience Manager as a Cloud Service*.
-* **Adobe Developer**: [Integração com o Adobe Target usando o Adobe I/O](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html?lang=pt-BR){target=_blank} na documentação do *Guia de Administração do Usuário*.
+* **AEM as a Cloud Service**: [Integração com o Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} no guia do *Experience Manager as a Cloud Service*.
+* **Adobe Developer**: [Integração com o Adobe Target usando o Adobe I/O](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} na documentação do *Guia de Administração do Usuário*.
 * **[!DNL AEM]6.5**: [Ativação do Adobe Analytics e do Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=pt_BR){target=_blank} na documentação do *Adobe Experience Manager 6.5*.
 * **[!DNL AEM]6.4**: [Ativação do Adobe Analytics e do Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/previous-updates/aem-previous-versions.html?lang=pt_BR){target=_blank} na documentação do *Adobe Experience Manager 6.4*.
 
@@ -100,7 +102,7 @@ Para obter mais informações, consulte:
 
 Dependendo da versão do [!DNL AEM], consulte os seguintes links para obter instruções passo a passo:
 
-* **AEM as a Cloud Service**: [Exportação de [!UICONTROL Fragmentos de experiência] para o Adobe Target](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} no guia do *Experience Manager as a Cloud Service*.
+* **AEM as a Cloud Service**: [Exportação de [!UICONTROL Fragmentos de experiência] para o Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} no guia do *Experience Manager as a Cloud Service*.
 * **[!DNL AEM]6.5**: [Exportação de um fragmento de experiência para o Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/experience-fragments-target.html?lang=pt-BR){target=_blank} na documentação do *Adobe Experience Manager 6.5*.
 * **[!DNL AEM]6.4**: [Exportação de um fragmento de experiência para o Target](https://experienceleague.adobe.com/docs/experience-manager-64/administering/integration/experience-fragments-target.html?lang=pt_BR){target=_blank} na documentação do *Adobe Experience Manager 6.4*.
 
@@ -158,7 +160,7 @@ Você pode consumir [!UICONTROL Fragmentos de experiência] em [!DNL Target] ati
 
 **Para consumir [!UICONTROL Fragmentos de experiência] usando o [!UICONTROL Experience Composer baseado em formulário]:**
 
-1. No [!DNL Target], ao criar ou editar uma experiência no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), selecione o local da página onde deseja inserir o conteúdo do [!DNL AEM], clique no ícone **[!UICONTROL Mais Detalhes]** ( ![ícone Mais Detalhes](/help/main/assets/icons/MoreSmall.svg) ) e selecione **[!UICONTROL Alterar Fragmento de Experiência]** para exibir a caixa de diálogo [!UICONTROL Alterar Fragmento de Experiência].
+1. No [!DNL Target], ao criar ou editar uma experiência no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), selecione o local da página onde deseja inserir o conteúdo do [!DNL AEM], clique no ícone **[!UICONTROL Mais Detalhes]** ( ![ícone Mais Detalhes](/help/main/assets/icons/MoreSmall.svg) ) e selecione **[!UICONTROL Alterar Fragmento de Experiência]** para exibir a caixa de diálogo [!UICONTROL Alterar Fragmento de Experiência].
 
    ![imagem experience_fragment_list](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
@@ -186,7 +188,7 @@ Para obter mais informações, consulte a seguinte publicação do blog: [AEM 6.
 
 O vídeo a seguir mostra como configurar e usar [!UICONTROL Fragmentos de experiência]:
 
->[!VIDEO](https://video.tv.adobe.com/v/34848?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/22383)
 
 >[!NOTE]
 >

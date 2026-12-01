@@ -3,6 +3,8 @@ keywords: Direcionamento, público-alvo, geração de relatórios, métrica de s
 description: Saiba como escolher uma métrica de sucesso no [!DNL Adobe Target] que qualifique o usuário para o público-alvo do relatório.
 title: Posso aplicar um relatório de público-alvo a uma métrica de sucesso?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 6b2f6669-6178-4da4-850d-8b1ce796a50d
 TQID: 'https://experienceleague.adobe.com/n3iyCzlY5oDOrCEqvo6nO51PvknlySPCMasQZ0JfIEM'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%

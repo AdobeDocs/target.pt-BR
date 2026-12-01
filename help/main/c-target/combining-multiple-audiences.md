@@ -3,6 +3,8 @@ keywords: público-alvo, regras de público-alvo, combinar públicos-alvo, exclu
 description: Saiba como combinar vários públicos-alvo (incluindo públicos-alvo da Adobe Experience Cloud e [!DNL Target]) rapidamente para criar públicos-alvo ad hoc.
 title: Posso combinar vários públicos para criar um novo público-alvo?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 55%
@@ -27,7 +29,7 @@ Combine vários públicos-alvo (incluindo [!DNL Adobe Experience Cloud], [!DNL A
 
 >[!NOTE]
 >
->A origem [!DNL Adobe Experience Platform] está disponível para todos os clientes [!DNL Target] que usam o [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=pt-BR){target=_blank}. Os públicos-alvo disponíveis no [!DNL Adobe Experience Platform] podem ser usados como estão ou combinados com públicos-alvo existentes, conforme explicado neste tópico.
+>A origem [!DNL Adobe Experience Platform] está disponível para todos os clientes [!DNL Target] que usam o [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank}. Os públicos-alvo disponíveis no [!DNL Adobe Experience Platform] podem ser usados como estão ou combinados com públicos-alvo existentes, conforme explicado neste tópico.
 >
 >Para obter mais informações, consulte [Usar públicos do Adobe Experience Platform](/help/main/c-target/c-audiences/audiences.md#aep).
 

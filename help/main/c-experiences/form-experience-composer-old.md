@@ -3,6 +3,8 @@ keywords: criador de experiências baseado em forma; criador baseado em forma; r
 description: Saiba como usar o Experience Composer baseado em formulário do Adobe [!DNL Target] para criação de experiência não visual. Use este compositor quando o VEC não estiver disponível ou não for prático.
 title: Como usar o Experience Composer baseado em formulário?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 39%
@@ -130,4 +132,4 @@ Este vídeo oferece uma demonstração do compositor baseado em formulário.
 * Entenda quando usar o Experience Composer baseado em formulário ou o Visual Experience Composer
 * Use refinamentos para direcionar um local
 
->[!VIDEO](https://video.tv.adobe.com/v/3507884?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

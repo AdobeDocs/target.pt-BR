@@ -3,6 +3,8 @@ keywords: multivariado;visualização;experiências;multivariate;mvt;preview;exp
 description: Saiba como visualizar cada experiência em uma atividade de [!UICONTROL Teste multivariado] (MVT) no [!DNL Adobe Target] usando o [!UICONTROL Visual Experience Composer] (VEC).
 title: Como posso visualizar experiências para um [!UICONTROL Teste multivariado] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%

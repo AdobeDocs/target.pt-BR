@@ -4,6 +4,7 @@ description: Encontre APIs do Adobe [!DNL Target], incluindo as APIs de Administ
 title: Onde posso encontrar a documentação da API e do SDK do [!DNL Target]?
 feature: APIs/SDKs
 role: Developer
+level: Intermediate
 exl-id: 2a0232cc-9a6a-42f4-afb6-4b3e2b13939c
 TQID: 'https://experienceleague.adobe.com/rMCbMps-rUEzRuGXFTejWKnFhWqH11t7YQE3JYlqje4'
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '186'
 ht-degree: 3%
@@ -53,4 +54,4 @@ O Portal do desenvolvedor inclui informações sobre os seguintes tipos de imple
 * APIs de relatórios.
 * APIs de recomendação.
 
-Para obter mais informações, consulte [Visão geral da API do Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=pt-BR){target=_blank} no [Guia do Desenvolvedor do Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=pt-BR){target=_blank}.
+Para obter mais informações, consulte [Visão geral da API do Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank} no [Guia do Desenvolvedor do Adobe Target](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=en){target=_blank}.

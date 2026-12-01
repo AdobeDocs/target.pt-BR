@@ -3,6 +3,8 @@ keywords: Direcionamento;públicos-alvo
 description: Saiba como usar os públicos-alvo no [!DNL Adobe Target] para direcionar conteúdo e experiências diferentes para públicos-alvo específicos para otimizar seus esforços de marketing na Web.
 title: Como posso usar [!UICONTROL Públicos-alvo] para direcionar conteúdo diferente para segmentos específicos?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 5c52ddf1-11e1-4b99-9f74-1af03190136a
 TQID: https://experienceleague.adobe.com/SWnY6R7U3OXq9cVN5CHruKswSDX-z6fX51QSmBIfWDw
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
@@ -46,4 +48,4 @@ Este vídeo inclui informações sobre a configuração do direcionamento e dos 
 * Selecione seu método de alocação de tráfego
 * Aloque o tráfego entre diferentes experiências
 
->[!VIDEO](https://video.tv.adobe.com/v/3507593?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)

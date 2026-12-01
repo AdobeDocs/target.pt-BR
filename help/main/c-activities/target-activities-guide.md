@@ -3,6 +3,8 @@ keywords: guia de atividades;atividades;atividade;tipos de atividade;ações de 
 description: Baixe um PDF interativo que descreve os diferentes tipos de atividades no [!DNL Adobe Target].
 title: Quais Tipos de Atividade Estão Disponíveis em [!DNL Target]?
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -47,7 +49,7 @@ Baixe um PDF interativo que descreve os diferentes tipos de atividades no [!DNL 
 >
 >Para ter a melhor experiência e compartilhar com outras pessoas, baixe o [PDF interativo Guia de atividades do Adobe Target](/help/main/assets/activities_guide_82817.pdf).
 >
->Este artigo não contém informações sobre [**[!UICONTROL Atividades do Recommendations &#x200B;]**](/help/main/c-recommendations/recommendations.md). No entanto, você pode incluir recomendações nas atividades de&#x200B;**[!UICONTROL &#x200B; Teste A/B &#x200B;]**,**[!UICONTROL &#x200B; Alocação automática &#x200B;]**,**[!UICONTROL &#x200B; Direcionamento automático &#x200B;]**&#x200B;e&#x200B;**[!UICONTROL &#x200B; Direcionamento de experiência &#x200B;]**(XT). Para obter mais informações, consulte [Recomendações como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium).
+>Este artigo não contém informações sobre [**[!UICONTROL Atividades do Recommendations ]**](/help/main/c-recommendations/recommendations.md). No entanto, você pode incluir recomendações nas atividades de**[!UICONTROL  Teste A/B ]**,**[!UICONTROL  Alocação automática ]**,**[!UICONTROL  Direcionamento automático ]**e**[!UICONTROL  Direcionamento de experiência ]**(XT). Para obter mais informações, consulte [Recomendações como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium).
 
 ## O que ele faz? {#section_4ECAACC68723402EB3649033190E1BBC}
 

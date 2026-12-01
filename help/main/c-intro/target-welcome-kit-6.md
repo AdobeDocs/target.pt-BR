@@ -3,6 +3,8 @@ keywords: kit de boas-vindas;kit de boas-vindas do target;introdução;introduç
 description: Aprenda com os erros de outras pessoas para que você não cometa os mesmos ao usar o Adobe [!DNL Target] como parte de sua estratégia de teste e personalização.
 title: Quais são os erros comuns ao usar o [!DNL Target] e como posso evitá-los?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%

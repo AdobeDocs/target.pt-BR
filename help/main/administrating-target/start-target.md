@@ -4,6 +4,7 @@ description: Execute as primeiras tarefas que os administradores do Adobe Target
 title: Onde Começar A Administrar O [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -42,7 +43,7 @@ Conclua estas etapas depois de receber um convite para ingressar em [!DNL Adobe 
 
 Um administrador do sistema no [!DNL Adobe Admin Console] deve adicioná-lo como usuário no [!DNL Target], convidando-o para entrar. O administrador também deve adicionar você a um ou mais perfis de produto com função específica (grupos de usuários). Ambas as tarefas foram concluídas no [Adobe Admin Console](https://adminconsole.adobe.com).
 
-Para obter uma orientação passo a passo, consulte [Saiba como gerenciar usuários e perfis de produto](https://helpx.adobe.com/br/enterprise/using/users.html) na documentação do Adobe Enterprise.
+Para obter uma orientação passo a passo, consulte [Saiba como gerenciar usuários e perfis de produto](https://helpx.adobe.com/enterprise/using/users.html) na documentação do Adobe Enterprise.
 
 Depois que o administrador concluir essas etapas, você receberá um email de convite.
 

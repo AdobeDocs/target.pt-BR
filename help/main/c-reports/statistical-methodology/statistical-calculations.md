@@ -3,6 +3,8 @@ keywords: relatórios;metodologia estatística;cálculos estatísticos;estatíst
 description: Saiba mais sobre os cálculos estatísticos usados nas atividades manuais [!UICONTROL Teste A/B] em [!DNL Adobe Target].
 title: Como posso saber mais sobre os cálculos estatísticos usados nas atividades de [!UICONTROL Teste A/B]?
 feature: Reports
+role: User
+level: Experienced
 exl-id: 5f7377b9-0567-4b6f-8968-4696b2088d0a
 TQID: 'https://experienceleague.adobe.com/LEFFg6KjhxYM0jMRGOPcHwLzZ07SOBh-Faf3JK3Pfn4'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e62cab5f2a4ac7d18bdb6847784a06b37513624a
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1506'
 ht-degree: 1%

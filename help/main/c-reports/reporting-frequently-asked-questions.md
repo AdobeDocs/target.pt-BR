@@ -3,6 +3,8 @@ keywords: solução de problemas;discrepâncias de métricas;FAQ;relatórios;nov
 description: Explore uma lista de perguntas frequentes e respostas sobre os relatórios do Adobe [!DNL Target].
 title: Onde posso encontrar respostas para perguntas sobre os relatórios do [!DNL Target]?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1392'
 ht-degree: 23%

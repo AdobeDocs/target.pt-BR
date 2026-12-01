@@ -3,8 +3,10 @@ keywords: Insights de IA;oportunidades;visão geral da atividade;AI insights;Exp
 description: Saiba como usar insights gerados por IA e oportunidades de otimização do Experimentation Accelerator na Visão geral da atividade do Adobe Target.
 title: Insights de IA na visão geral da atividade
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%

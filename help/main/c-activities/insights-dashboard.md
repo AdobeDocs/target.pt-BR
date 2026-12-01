@@ -3,6 +3,8 @@ keywords: atividades;atividade;painel de insights
 description: O [!UICONTROL Painel do Adobe Target] oferece uma visão geral de alto nível de como sua organização usa o [!DNL Target] ao longo do tempo, com fácil adoção, volume de atividades e uso de experimentação.
 title: Painel do Adobe Target Insights
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%

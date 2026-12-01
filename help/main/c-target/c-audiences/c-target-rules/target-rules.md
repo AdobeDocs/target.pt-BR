@@ -3,6 +3,8 @@ keywords: Direcionamento, categoria de metas, condições de meta, audience mana
 description: Saiba como usar categorias (como Navegador, Geografia, Rede, Sistema operacional, Perfil do visitante) para direcionar conteúdo.
 title: Quais são as categorias para públicos-alvo?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 37d6435d-4139-47c5-a871-6595e089d052
 TQID: https://experienceleague.adobe.com/gdwPSImsbXfvaX2Z4bL9-hGyLwo0b0q-At0fokUfYN8
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -46,4 +48,4 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

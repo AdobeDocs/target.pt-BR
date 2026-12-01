@@ -1,8 +1,10 @@
 ---
 keywords: conteúdo;atualizar conteúdo;ativos;carregar conteúdo;carregar ativo;excluir conteúdo
-description: Saiba como fazer upload ou excluir imagens usadas como ofertas de imagem.
-title: Como fazer upload ou excluir conteúdo da biblioteca de [!UICONTROL Ofertas]?
+description: Saiba como carregar imagens para usar como ofertas de imagem e como excluir ofertas de imagem ou pastas na biblioteca [!UICONTROL Ofertas de imagem].
+title: Fazer upload ou excluir ofertas de imagem
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 TQID: 'https://experienceleague.adobe.com/3bsdqJBJekyAbxUUe1bbWEcxRFzYWMcVKLlQ4Lqe4Ns'
 product_v2:
@@ -17,26 +19,38 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '257'
 ht-degree: 0%
 ---
-# Fazer upload ou excluir ofertas de imagem
+# Fazer upload ou excluir ofertas de imagem {#upload-image-offers}
 
-Você pode carregar imagens para a biblioteca [!UICONTROL Ofertas de imagem] no [!DNL Adobe Target] para usar como ofertas de imagem em atividades. Também é possível excluir ofertas de imagens quando elas não são mais necessárias nas atividades.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como carregar imagens para a biblioteca [!UICONTROL Ofertas de imagem] do [!DNL Adobe Target] para usá-las como ofertas de imagem em atividades, e como excluir ofertas de imagem ou pastas que não são mais necessárias.
+
+>[!ENDSHADEBOX]
+
+As imagens carregadas para a biblioteca [!UICONTROL Ofertas de imagem] se tornam ofertas de imagem, que as atividades podem usar. Ofertas de imagem de que as atividades não precisam mais podem ser excluídas.
 
 ## Adicionar ofertas de imagem à lista
 
+Fazer upload de uma imagem a adiciona à biblioteca como uma oferta de imagem. Para fazer upload de uma imagem:
+
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de imagem]**.
 1. Clique em **[!UICONTROL Criar]** > **[!UICONTROL Arquivos]**.
-1. Procure e selecione o item que deseja adicionar e clique em **[!UICONTROL Abrir]**.
-1. Edite o nome do arquivo do item, se necessário, e clique em **[!UICONTROL Carregar]**.
+1. Navegue até a imagem a ser adicionada, selecione-a e clique em **[!UICONTROL Abrir]**.
+1. Se necessário, edite o nome do arquivo da imagem e clique em **[!UICONTROL Carregar]**.
 
 ## Excluir ofertas ou pastas de imagem
 
-1. (Condicional) Para alternar entre a [!UICONTROL Exibição de Cartão] e a [!UICONTROL Exibição de Lista], clique no ícone [!UICONTROL Exibição de Cartão] ( ![ícone de exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou [!UICONTROL Exibição de Lista] ( ![ícone de Exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca de conteúdo.
+A exclusão remove uma oferta de imagem ou uma pasta da biblioteca. Para excluir uma oferta de imagem ou uma pasta:
 
-1. Na [!UICONTROL Exibição de Cartão], passe o mouse sobre a oferta ou a pasta de imagem desejada, clique no ícone **[!UICONTROL Selecionar]** ( ![Ícone Selecionar](/help/main/assets/icons/CheckmarkCircleOutline.svg) ) e no ícone **[!UICONTROL Excluir]** ( ![Ícone Excluir](/help/main/assets/icons/DeleteOutline.svg) ).
+1. (Condicional) Para alternar entre a [!UICONTROL Exibição de Cartão] e a [!UICONTROL Exibição de Lista], clique no ícone [!UICONTROL Exibição de Cartão] ( ![ícone Exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone [!UICONTROL Exibição de Lista] ( ![ícone Exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca de conteúdo.
+1. Selecione a oferta ou pasta de imagem:
 
-1. Na [!UICONTROL Exibição de Lista], clique na imagem em miniatura no lado esquerdo da lista para selecionar a oferta de imagem ou pasta desejada, em seguida, clique no ícone **[!UICONTROL Excluir]** ( ![Ícone Excluir](/help/main/assets/icons/DeleteOutline.svg) ).
+   * Na [!UICONTROL Exibição de Cartão], passe o mouse sobre a oferta ou pasta de imagem e clique no ícone **[!UICONTROL Selecionar]** ( ![Ícone Selecionar](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * Na [!UICONTROL Exibição de Lista], clique na miniatura no lado esquerdo da lista.
+
+1. Clique no ícone **[!UICONTROL Excluir]** ( ![Ícone Excluir](/help/main/assets/icons/DeleteOutline.svg) ).

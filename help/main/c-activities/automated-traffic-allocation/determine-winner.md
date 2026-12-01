@@ -3,6 +3,8 @@ keywords: alocação automática de tráfego;direcionamento;vencedor;garantia es
 description: Descubra como interpretar os resultados da atividade A/B de [!UICONTROL Alocação automática], com foco em indicadores-chave como aumento e confiança.
 title: Como Interpreto Os Relatórios De [!UICONTROL Alocação Automática]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%

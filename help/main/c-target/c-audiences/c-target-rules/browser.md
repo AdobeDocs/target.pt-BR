@@ -1,8 +1,10 @@
 ---
 keywords: opções do navegador, tipo, tipo do navegador, idioma do navegador, idioma, versão, versão do navegador
-description: Saiba como criar públicos-alvo no [!DNL Adobe Target]  para direcionar usuários que utilizam um determinado navegador ou determinadas opções de navegador quando visitam sua página.
+description: Saiba como criar públicos-alvo no [!DNL Adobe Target] para direcionar os usuários que utilizam um determinado navegador ou determinadas opções de navegador quando visitam sua página.
 title: Posso definir visitantes como alvo com base no tipo de navegador?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL Navegador]
 
 Você pode direcionar os usuários que utilizam um determinado navegador ou determinadas opções de navegador quando visitam sua página.
@@ -48,28 +48,28 @@ Há duas formas de direcionar navegadores:
 
 * **Público-alvo previamente criado:** use o público-alvo previamente criado se quiser direcionar somente visitantes que usam um navegador específico para visitar seu site. Por exemplo, se você estiver oferecendo uma extensão [!DNL Chrome], direcionaria apenas [!DNL Chrome] usuários.
 
-   1. Ao configurar sua atividade, selecione o navegador na lista suspensa.
+  1. Ao configurar sua atividade, selecione o navegador na lista suspensa.
 
-      Essa opção direciona a atividade somente a visitantes que usam um navegador especificado.
+     Essa opção direciona a atividade somente a visitantes que usam um navegador especificado.
 
-      ![Usuários do Chrome do Target](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Usuários do Chrome do Target](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **Regra de Público-Alvo de Navegador Personalizado:** Um público-alvo personalizado permite que você direcione vários navegadores ou configure regras ou exclusões para navegadores, versões de navegadores ou idiomas específicos. Essa funcionalidade oferece flexibilidade significativa no direcionamento de uma atividade com base em atributos de navegador.
 
-   1. Na interface [!DNL Target], clique em **[!UICONTROL Públicos-alvo]** > **[!UICONTROL Criar público]**.
-   1. Nomeie o público-alvo e adicione uma descrição opcional.
-   1. Arraste e solte o **[!UICONTROL Navegador]** no Construtor de público-alvo.
+  1. Na interface [!DNL Target], clique em **[!UICONTROL Públicos-alvo]** > **[!UICONTROL Criar público]**.
+  1. Nomeie o público-alvo e adicione uma descrição opcional.
+  1. Arraste e solte o **[!UICONTROL Navegador]** no Construtor de público-alvo.
 
-      ![Regras > Navegador](assets/target_browser.png)
+     ![Regras > Navegador](assets/target_browser.png)
 
-   1. Clique em **[!UICONTROL Selecionar]** e selecione uma destas opções:
+  1. Clique em **[!UICONTROL Selecionar]** e selecione uma destas opções:
 
-      * **Tipo:** direcione ou exclua um determinado navegador. Consulte [Tipo](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
-      * **Idioma:** Direcione ou exclua determinados navegadores configurados para usar idiomas específicos. Consulte [Idioma](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
-      * **Versão:** direcione ou exclua determinadas versões de um navegador. Consulte [Versão](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
+     * **Tipo:** direcione ou exclua um determinado navegador. Consulte [Tipo](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
+     * **Idioma:** Direcione ou exclua determinados navegadores configurados para usar idiomas específicos. Consulte [Idioma](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
+     * **Versão:** direcione ou exclua determinadas versões de um navegador. Consulte [Versão](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
 
-   1. (Opcional) Configure regras adicionais para o público-alvo.
-   1. Clique em **[!UICONTROL Concluído]**.
+  1. (Opcional) Configure regras adicionais para o público-alvo.
+  1. Clique em **[!UICONTROL Concluído]**.
 
   O exemplo a seguir mostra um público-alvo que inclui [!DNL Microsoft Edge] usuários nas versões 91 ou 92:
 
@@ -143,7 +143,7 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 ## Atualizações para [!DNL iPad] e [!DNL iPhone] nos atributos de público-alvo [!UICONTROL Navegador] (30 de abril de 2024) {#updates}
 

@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;erros;armadilhas;erro;armadilha;significância;vencedor;
 description: Saiba como evitar as armadilhas e erros mais comuns que as empresas cometem ao realizar testes A/B no [!DNL Adobe Target] e outras soluções de teste.
 title: Como evitar erros comuns em testes A/B?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%

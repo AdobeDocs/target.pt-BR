@@ -3,6 +3,8 @@ keywords: pontuação de captura;pontuação
 description: Saiba mais sobre a métrica de envolvimento de Pontuação de captura no Adobe [!DNL Target] que calcula uma pontuação agregada com base no valor atribuído às páginas visitadas no site.
 title: Qual é a métrica Pontuação de captura?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%

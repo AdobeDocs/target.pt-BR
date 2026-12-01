@@ -3,6 +3,8 @@ keywords: log de alterações da atividade;log de alterações
 description: Acesse o log de alterações de uma atividade no Adobe [!DNL Target] para exibir um registro de quem alterou suas atividades e quando as alterações ocorreram.
 title: Como posso ver um log de alterações de atividades?
 feature: Activities
+role: User, Developer
+level: Beginner
 exl-id: 72a901c1-4fba-4044-b72b-393cab56b936
 TQID: 'https://experienceleague.adobe.com/YmadzVwbj4Hy1bk3Q7a0hp9oZ7-lSgl12ImQaEsiDwU'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '220'
 ht-degree: 10%

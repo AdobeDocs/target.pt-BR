@@ -3,6 +3,8 @@ keywords: qa, lado do servidor, lado do servidor, visualização, visualização
 description: Saiba como usar as URLs de controle de qualidade do Adobe [!DNL Target] com entrega do lado do servidor para realizar o controle de qualidade das atividades com facilidade utilizando links de visualização que nunca mudam, direcionamento opcional de público-alvo e relatórios de controle de qualidade que permanecem segmentados a partir dos dados de atividade em tempo real.
 title: Usar o Posso executar o controle de qualidade de atividade com entrega do lado do servidor?
 feature: Activities
+role: Developer
+level: Experienced
 exl-id: eb6965be-92a6-452d-ac01-7ae1533239cc
 TQID: 'https://experienceleague.adobe.com/zZJmFqpXtAigTiEWMZhRqXBJqvG3ANLussSPE3-NoDA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%

@@ -3,6 +3,8 @@ keywords: opções do visual experience composer;opções do visual experience c
 description: Explore as opções disponíveis no [!DNL Adobe Target] [!UICONTROL Visual Experience Composer] (VEC).
 title: Como usar as opções do [!UICONTROL Visual Experience Composer] (VEC)?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 50993d6c-5025-488a-8b33-9ed7c142de6e
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '3014'
 ht-degree: 55%
@@ -182,7 +184,7 @@ Pontos azuis no painel principal e ao lado de cada opção nos vários painéis 
   * [!UICONTROL Desfoque]
   * [!UICONTROL Opacidade]
   * [!UICONTROL Inverter]
-    *[!UICONTROL &#x200B; Hue-rotate]
+    *[!UICONTROL  Hue-rotate]
   * [!UICONTROL Saturar]
 
 * **[!UICONTROL Editor de CSS]**
@@ -221,7 +223,7 @@ As opções disponíveis são as seguintes:
 
 ### [!UICONTROL Decisão de oferta]
 
-Adicione uma [oferta criada em [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=pt-BR){target=_blank} para apresentar a melhor oferta e experiência aos seus clientes usando o Offer Decisioning.
+Adicione uma [oferta criada em [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank} para apresentar a melhor oferta e experiência aos seus clientes usando o Offer Decisioning.
 
 **Observação:** esta opção está disponível somente durante a edição ou a criação das [atividades manuais de [!UICONTROL Teste A/B]](/help/main/c-activities/t-test-ab/test-ab.md#types) ou [[!UICONTROL Direcionamento de experiência]](/help/main/c-activities/t-experience-target/experience-target.md) (XT). Essa opção não está disponível para outros tipos de atividade.
 
@@ -253,7 +255,7 @@ As opções disponíveis são as seguintes:
 
 ### [!UICONTROL Decisão de oferta]
 
-Adicione uma [oferta criada em [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=pt-BR){target=_blank} para apresentar a melhor oferta e experiência aos seus clientes usando o Offer Decisioning.
+Adicione uma [oferta criada em [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank} para apresentar a melhor oferta e experiência aos seus clientes usando o Offer Decisioning.
 
 **Observação:** esta opção está disponível somente durante a edição ou a criação das [atividades manuais de [!UICONTROL Teste A/B]](/help/main/c-activities/t-test-ab/test-ab.md#types) ou [[!UICONTROL Direcionamento de experiência]](/help/main/c-activities/t-experience-target/experience-target.md) (XT). Essa opção não está disponível para outros tipos de atividade.
 
@@ -285,7 +287,7 @@ As opções disponíveis são as seguintes:
 
 ### [!UICONTROL Decisão de oferta]
 
-Adicione uma [oferta criada em [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html?lang=pt-BR){target=_blank} para apresentar a melhor oferta e experiência aos seus clientes usando o Offer Decisioning.
+Adicione uma [oferta criada em [!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioniong/get-started/starting-offer-decisioning.html){target=_blank} para apresentar a melhor oferta e experiência aos seus clientes usando o Offer Decisioning.
 
 **Observação:** esta opção está disponível somente durante a edição ou a criação das [atividades manuais de [!UICONTROL Teste A/B]](/help/main/c-activities/t-test-ab/test-ab.md#types) ou [[!UICONTROL Direcionamento de experiência]](/help/main/c-activities/t-experience-target/experience-target.md) (XT). Essa opção não está disponível para outros tipos de atividade.
 
@@ -375,7 +377,7 @@ Desfaça as alterações feitas em suas atividades durante uma sessão de altera
 
 ## Considerações {#considerations}
 
-* Se uma oferta inclui conteúdo HTML, consulte “Como o at.js renderiza ofertas com conteúdo HTML” em [Como o at.js funciona](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=pt-BR){target=_blank}, para obter mais informações.
+* Se uma oferta inclui conteúdo HTML, consulte “Como o at.js renderiza ofertas com conteúdo HTML” em [Como o at.js funciona](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}, para obter mais informações.
 
 ## Suporte a elemento personalizado {#custom}
 
