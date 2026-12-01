@@ -40,7 +40,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 15%
@@ -96,3 +96,5 @@ Este vídeo explica os tipos de atividade disponíveis no [!DNL Target]. **[!UIC
 * Descreva o fluxo de trabalho guiado em três etapas que se aplica a todos os tipos de atividade
 
 >[!VIDEO](https://video.tv.adobe.com/v/31290?captions=por_br)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization.md}}

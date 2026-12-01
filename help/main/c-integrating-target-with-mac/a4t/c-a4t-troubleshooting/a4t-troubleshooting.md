@@ -1,7 +1,7 @@
 ---
 keywords: servidor de rastreamento de análises;A4T;segmentos de análise;conjuntos de relatórios;dados incorretos;órfão;sdid;VisitorAPI.js;mboxMCSDID;fictício;não especificado
 description: Confira problemas comuns que os clientes encontraram ao usar o Analytics for [!DNL Target] (A4T).
-title: Como solucionar problemas da integração do Analytics e do [!DNL Target] (A4T)
+title: Solução de problemas da integração do Analytics e do [!DNL Target] (A4T)
 feature: Analytics for Target (A4T)
 role: Admin, Developer
 level: Intermediate, Experienced
@@ -27,96 +27,129 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '972'
-ht-degree: 78%
+source-wordcount: '1016'
+ht-degree: 24%
 ---
-# Solução de problemas da integração do Analytics e do [!DNL Target] (A4T)
+# Solução de problemas da integração do Analytics e do [!DNL Target] (A4T) {#troubleshoot-a4t}
 
-Este tópico aborda alguns problemas comuns encontrados durante o uso do [!DNL Adobe Analytics] como a fonte de geração de relatórios do [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## As atividades não mostram dados no Analytics, mas são listadas como &quot;não especificadas&quot;. {#unspecified}
+**Nesta página:** Saiba como resolver problemas comuns que ocorrem quando [!DNL Adobe Analytics] é usado como fonte de relatórios para [!DNL Adobe Target] (A4T).
 
-Há vários motivos pelos quais dados exibidos como “não especificados” podem ocorrer:
+>[!ENDSHADEBOX]
 
-* A classificação em [!DNL Target] não foi totalmente processada.
+Esta página descreve problemas comuns encontrados no A4T, com a causa das verificações a serem executadas para cada um. Cada problema abaixo começa com uma resposta curta. Expanda um problema para obter detalhes.
 
-  A classificação geralmente leva entre 24 e 72 horas para relatórios após a primeira gravação.
 
-* O conjunto de relatórios não contém nenhum dado, mas [!DNL Target] tentou classificar os hits. O [!DNL Target] não pode classificar os dados até que o primeiro hit ocorra.
++++ As atividades são listadas como &quot;não especificadas&quot; no Analytics
 
-  Verifique se o conjunto de relatórios teve pelo menos um hit.
+**A classificação não está concluída, o conjunto de relatórios ainda não tem ocorrências ou houve falha na chamada de classificação.**
 
-* Houve falha na chamada de classificação do [!DNL Target] para o [!DNL Analytics].
+Vários motivos podem fazer com que os dados sejam exibidos como &quot;não especificados&quot;:
 
-  [Entre em contato com o Atendimento ao cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para obter assistência.
+* A classificação em [!DNL Target] não foi totalmente processada. A classificação geralmente leva entre 24 e 72 horas após a primeira gravação.
+* O conjunto de relatórios não contém nenhum dado, mas [!DNL Target] tentou classificar os hits. O [!DNL Target] não pode classificar os dados até que o primeiro hit ocorra. Verifique se o conjunto de relatórios teve pelo menos um hit.
+* Houve falha na chamada de classificação do [!DNL Target] para o [!DNL Analytics]. [Entre em contato com o Atendimento ao cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para obter assistência.
 
-Se você detalhar a linha “não especificado” pela dimensão “Analytics for Target” e ela não consistir em IDs de atividade, significa que tudo está classificado corretamente. Se as ids de atividade estiverem listadas lá, elas servirão como indicação para um problema de classificação.
+Se a linha &quot;não especificado&quot; for dividida pela dimensão **[!UICONTROL Analytics for Target]** e não listar IDs de atividade, tudo será classificado corretamente. Se as IDs de atividade estiverem listadas, um problema de classificação será indicado.
 
 >[!NOTE]
 >
->Às vezes, os dados são exibidos corretamente nos relatórios, mas depois são revertidos para &quot;não especificados&quot; porque foi adicionada uma nova atividade que não concluiu a classificação. Lembre-se de que a classificação geralmente leva entre 24 e 72 horas para relatórios após a primeira gravação.
+>Às vezes, os dados são exibidos corretamente nos relatórios, mas depois são revertidos para &quot;não especificados&quot; porque foi adicionada uma nova atividade que não concluiu a classificação. A classificação geralmente leva entre 24 e 72 horas após a primeira gravação.
 >
 >Nenhum dado é perdido quando listado como &quot;não especificado&quot;. Os dados são adequadamente atribuídos à atividade ou experiência apropriada após a execução da classificação.
 
-## Os relatórios de atividade do A4T incluem uma linha com muitos eventos “não especificados”. {#added_unspecified_events}
++++
 
-Pode haver uma linha de eventos &quot;[!UICONTROL Não especificado]&quot; no relatório dependendo da métrica usada para exibir seus dados.
++++ Uma linha &quot;Não especificado&quot; com muitos eventos nos relatórios de atividade do A4T
 
-Normalmente, esta linha é exibida se você escolher uma métrica comum no relatório que não é específico de [!DNL Target] (por exemplo, [!UICONTROL Exibições de página], [!UICONTROL Visitas], [!UICONTROL Visitantes únicos] e assim por diante). Neste caso, a linha [!UICONTROL &quot;Não especificado&quot;] inclui todas as [!UICONTROL Exibições de Página], [!UICONTROL Visitas] e [!UICONTROL Visitantes Únicos] que não estão associadas a [!DNL Target] atividades.
+**Isso é esperado com métricas que não são específicas de [!DNL Target].**
 
-Essa linha não terá nenhuma informação associada a [!DNL Target] (por exemplo, sem visitantes, visitas ou impressões). Para obter mais informações, consulte [“Não especificados”, “Nenhum”, “Outros” e “Desconhecidos” nos relatórios](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=pt-BR) nas *notas técnicas do Analytics*.
+Uma linha de eventos &quot;[!UICONTROL Não especificado]&quot; pode ser mostrada em um relatório, dependendo da métrica usada para exibir os dados.
 
-Se você escolher uma métrica específica para [!DNL Target] no relatório, que [!UICONTROL &#x200B; &quot;Não especificado&quot;] linha não é exibida. A única maneira de evitar que isso aconteça no relatório é definir uma chamada do [!DNL Target] em cada solicitação enviada dessa página, o que não é comum ou necessário.
+Normalmente, esta linha é exibida quando uma métrica comum que não é específica de [!DNL Target] é escolhida no relatório (por exemplo, **[!UICONTROL Exibições de página]**, **[!UICONTROL Visitas]** ou **[!UICONTROL Visitantes únicos]**). Nesse caso, a linha &quot;[!UICONTROL Não especificado]&quot; inclui todas as exibições de página, visitas e visitantes únicos que não estão associados às atividades [!DNL Target].
 
-## O aumento estimado na métrica da receita não está mostrando os dados corretos. {#section_35D766E5E4D347C39E15D08AA883FBB0}
+Essa linha não tem nenhuma informação associada a [!DNL Target] (por exemplo, nenhum visitante, visita ou impressão). Para obter mais informações, consulte [“Não especificados”, “Nenhum”, “Outros” e “Desconhecidos” nos relatórios](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=pt-BR) nas *notas técnicas do Analytics*.
 
-Os detalhes de incentivo e confiança não estão disponíveis no Analytics. No entanto, eles estão disponíveis nos relatórios do Target.
+Quando uma métrica específica [!DNL Target] é escolhida no relatório, a linha &quot;[!UICONTROL Não especificado]&quot; não é exibida. A única maneira de evitar a linha no relatório completamente é definir uma chamada do [!DNL Target] em cada solicitação enviada dessa página, o que não é comum ou necessário.
 
-## As atividades não aparecem nos relatórios do Analytics. {#section_F7001EB4670F4B3497CC7DA60BBDA6D5}
++++
 
-As atividades do A4T exigem que um servidor de rastreamento de análise seja especificado. Consulte [Usar um servidor de rastreamento de análise](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#task_72077BA7E93C4A65A715A18F32228823) para verificar se seu servidor de rastreamento de análise está configurado corretamente.
++++ O aumento estimado na métrica da receita não está mostrando os dados corretos
+
+**O incentivo e a confiança estão disponíveis somente em [!DNL Target] relatórios.**
+
+Os detalhes do aumento e da confiança não estão disponíveis em [!DNL Analytics]. No entanto, eles estão disponíveis nos relatórios [!DNL Target].
+
++++
+
++++ As atividades não aparecem nos relatórios do Analytics
+
+**Um servidor de rastreamento [!DNL Analytics] deve ser especificado.**
+
+As atividades do A4T requerem a especificação de um servidor de rastreamento [!DNL Analytics]. Consulte [Usar um servidor de rastreamento do Analytics](/help/main/c-integrating-target-with-mac/a4t/analytics-tracking-server.md#analytics-tracking-server) para verificar se o servidor de rastreamento está configurado corretamente.
 
 >[!NOTE]
 >
->Você não precisa especificar um servidor de rastreamento durante a criação da atividade se estiver usando a at.js versão 0.9.1 (ou posterior). A biblioteca at.js envia automaticamente os valores do servidor de rastreamento ao [!DNL Target]. Durante a criação da atividade, é possível deixar o campo [!UICONTROL Servidor de rastreamento] em branco na página [!UICONTROL Metas e configurações].
+>Um servidor de rastreamento não precisa ser especificado durante a criação da atividade com a at.js versão 0.9.1 (ou posterior). A biblioteca at.js envia automaticamente os valores do servidor de rastreamento ao [!DNL Target]. Portanto, o campo **[!UICONTROL Servidor de Rastreamento]** na página **[!UICONTROL Metas e Configurações]** pode ser deixado em branco durante a criação da atividade.
 
-## Meus segmentos do Analytics não aparecem no Target. {#section_DEE87F1557834F448E99381D3D02EEEF}
++++
 
-Verifique se você tem as permissões certas antes de começar a criar atividades do A4T:
++++ Segmentos do Analytics não aparecem no Target
 
-* Você deve fazer parte do grupo de acesso a serviços da Web no Adobe Analytics para usar o Analytics como a fonte de geração de relatórios para o Target
-* Você deve ser um membro de um ou mais grupos da Experience Cloud com acesso ao Analytics e Target.
-* Verifique se o Analytics e Target são exibidos na seção Marketing Apps da navegação à esquerda.
+**Verifique as permissões e o acesso a [!DNL Analytics] e [!DNL Target].**
 
-## Taxas de rejeição, rejeições e métricas de saída aparecem como positivas nos relatórios. {#section_B5C3D56EF0344407AE67ABEB93037F5A}
+Verifique se as seguintes permissões estão em vigor antes da criação das atividades do A4T:
+
+* Associação no grupo de Acesso aos Serviços da Web em [!DNL Adobe Analytics], para poder usar [!DNL Analytics] como fonte de relatórios para [!DNL Target].
+* Associação em um ou mais grupos [!DNL Experience Cloud] com acesso a [!DNL Analytics] e [!DNL Target].
+* [!DNL Analytics] e [!DNL Target] aparecem na seção Marketing Apps da navegação à esquerda.
+
+Para obter mais informações, consulte [Permissões para A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md).
+
++++
+
++++ Taxas de rejeição, rejeições e métricas de saída aparecem como positivas nos relatórios
+
+**Este é um problema conhecido. O aumento é mostrado como se as métricas fossem positivas.**
 
 Essas métricas que aparecem como positivas nos relatórios são um problema conhecido.
 
-Apesar de essas métricas serem negativas, o incentivo é mostrado como se elas fossem positivas nos relatórios do Target. Por exemplo, mesmo que você queira uma taxa de rejeição mais baixa, a taxa de rejeição mais alta é mostrada como vencedora com o maior incentivo. Considere essas métricas de métricas semelhantes, bem como sua preferência por diminuir ou aumentar os números, ao tomar decisões baseadas nos relatórios.
+Embora essas métricas sejam negativas, o aumento é mostrado como se fossem positivas nos relatórios [!DNL Target]. Por exemplo, mesmo que uma taxa de rejeição mais baixa seja o objetivo, uma taxa de rejeição mais alta será mostrada como o vencedor com o maior aumento. Ao tomar decisões com base nos relatórios, esteja ciente dessas métricas e de outras semelhantes, e se é preferível aumentar ou diminuir o valor.
 
-## O conjunto de relatórios de que preciso não é exibido. {#section_BD8F956E41D6475B98B7BF0C74CC387C}
++++
 
-A lista de conjuntos de relatórios que aparece no [!DNL Target Standard/Premium] é a lista de conjuntos de relatórios que foram configurados para o [!DNL Analytics] como a fonte de geração de relatórios do [!DNL Target] (A4T). Talvez você não veja todos os conjuntos de relatórios que possui.
++++ O conjunto de relatórios necessário não é exibido
 
-Se você estiver usando várias fontes de relatórios, os conjuntos de relatórios deverão estar presentes na fonte de relatórios padrão definida no [!DNL Target] também. Se os conjuntos de relatórios não estiverem na fonte de relatórios padrão, eles não serão exibidos.
+**Somente conjuntos de relatórios configurados para A4T estão listados.**
 
-Se você ainda não vir o conjunto de relatórios que está procurando, contate o [Atendimento ao Cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para ativá-lo.
+A lista de conjuntos de relatórios que aparece no [!DNL Target Standard/Premium] é a lista de conjuntos de relatórios que foram configurados para o [!DNL Analytics] como a fonte de geração de relatórios do [!DNL Target] (A4T). Nem todo conjunto de relatórios disponível é necessariamente listado.
 
-## Não vejo tantos dados nos relatórios quanto esperado. {#section_75002584FA63456D8D9086172925DD8D}
+Quando várias fontes de relatórios são usadas, os conjuntos de relatórios também devem estar presentes na fonte de relatórios padrão definida em [!DNL Target]. Se os conjuntos de relatórios não estiverem na fonte de relatórios padrão, eles não serão exibidos.
 
-Revise sua implementação, especialmente em páginas nas quais seus visitantes se qualificam para experiências e garanta que as IDs de dados complementares correspondam às chamadas do [!DNL Target] e do [!DNL Analytics].
+Se o conjunto de relatórios ainda não estiver listado, contate o [Atendimento ao Cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para ativá-lo.
+
++++
+
++++ Menos dados nos relatórios que o esperado
+
+**As IDs de dados complementares devem corresponder nas chamadas [!DNL Target] e [!DNL Analytics].**
+
+Revise a implementação, especialmente em páginas nas quais os visitantes se qualificam para experiências, e certifique-se de que as IDs de dados complementares correspondam às chamadas de [!DNL Target] e [!DNL Analytics].
 
 * **at.js 1.x**: na chamada do [!DNL Target], a ID complementar está contida no parâmetro `mboxMCSDID`. Na chamada do [!DNL Analytics], a ID complementar está contida no parâmetro `sdid`.
 * **at.js 2.x**: na chamada do [!DNL Target], a ID complementar é retornada no cabeçalho HTTP como o valor de `experienceCloud.analytics.supplementalDataId`. Na chamada do [!DNL Analytics], a ID complementar está contida no parâmetro `sdid`.
 
-A maneira mais fácil de examinar a ID complementar é usando o Adobe Experience Platform Debugger.
-
-Se você não tiver instalado o depurador, consulte [Introdução ao Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html?lang=pt-BR).
+A ID complementar é examinada mais facilmente com o [!DNL Adobe Experience Platform Debugger]. Se o depurador não estiver instalado, consulte [Introdução ao Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html?lang=pt-BR).
 
 ![Depurador](/help/main/c-integrating-target-with-mac/a4t/assets/debugger.png)
 
 Se não houver uma ID de dados complementar na chamada do [!DNL Target], confirme se o arquivo [!DNL VisitorAPI.js] foi carregado antes de [!DNL at.js]. Se não houver uma ID de dados complementar na chamada do [!DNL Analytics], confirme se a chamada do [!DNL Target] é acionada antes da chamada do [!DNL Analytics].
 
-Para obter mais informações, consulte [Implementação do Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A) ou entre em contato com o [Atendimento ao cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+Para obter mais informações, consulte [Implementação do Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#a4t-implementation) ou entre em contato com o [Atendimento ao cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
++++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -206,3 +206,5 @@ A [!DNL Adobe] não recomenda usar a opção **[!UICONTROL Redefinir Dados de Re
 **[!UICONTROL As atividades do Automated Personalization]** são avaliadas uma vez por sessão. Se houver sessões ativas que se qualificaram para uma experiência específica e novas ofertas tiverem sido adicionadas a ela desde então, os visitantes verão o novo conteúdo junto com as ofertas mostradas anteriormente. Esses visitantes se qualificaram anteriormente para essas experiências, para que ainda vejam essas experiências durante a sessão. Para avaliar a atividade em cada visita de página, altere para o tipo de atividade **[!UICONTROL Direcionamento de experiência]** (XT).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

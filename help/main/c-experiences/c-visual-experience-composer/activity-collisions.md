@@ -18,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -55,3 +55,5 @@ A lista também mostra o status e a prioridade de cada possível colisão, junta
 * Se uma atividade não estiver ativa no momento, não poderá ocorrer uma colisão. Uma colisão só é possível se a atividade inativa se tornar ativa.
 * Se a colisão potencial for entre duas atividades ativas com a mesma prioridade e o mesmo público-alvo, ocorre uma colisão. A prioridade ou o status podem ser alterados para evitar a colisão.
 * Se os públicos forem diferentes, ainda haverá uma possível colisão, pois um visitante específico pode pertencer a vários públicos.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

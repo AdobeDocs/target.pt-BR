@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -221,3 +221,5 @@ A tabela a seguir lista os vários tipos de atividades e indica se o modo **[!UI
 | [!UICONTROL Direcionamento de experiência] (XT) | Sim | Sim | Sim |
 | [!UICONTROL Teste multivariado] (MVT) | Sim | Sim | Sim |
 | [!UICONTROL Recomendações] | Sim | Sim | Sim |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

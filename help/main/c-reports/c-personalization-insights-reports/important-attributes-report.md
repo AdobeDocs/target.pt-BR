@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1949'
 ht-degree: 55%
@@ -175,3 +175,5 @@ Pode ser útil saber como o modelo fornece o tráfego. Cada pessoa é servida co
 O problema a seguir está sendo investigado pela equipe de engenharia [!DNL Target].
 
 * Os nomes de segmento do [!DNL Adobe Experience Platform] não são exibidos no relatório de [!UICONTROL Atributos importantes] para as atividades de [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Direcionamento automático] (AT). (TOP-3813)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-important-attributes-report.md}}

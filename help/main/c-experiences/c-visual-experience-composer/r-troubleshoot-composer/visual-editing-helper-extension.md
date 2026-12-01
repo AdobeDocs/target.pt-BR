@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -109,3 +109,5 @@ A extensão é ativada somente quando o site é carregado dentro de um iFrame em
 Quando um site é carregado dentro de um iFrame em [!DNL Adobe] produtos ([!DNL Target], [!DNL AJO]), a extensão injeta código que é fornecido com a extensão no site e baixa arquivos auxiliares da CDN [!DNL Adobe] para habilitar a criação visual.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '2351'
 ht-degree: 56%
@@ -196,3 +196,5 @@ No momento, os [!UICONTROL Insights de personalização] estão disponíveis ape
 **Há alguma lógica na ordem de exibição dos atributos em um cartão de segmento?**
 
 Não, a ordem dos cartões é baseada apenas em uma classificação descrita acima. A ordem dos atributos em um cartão não se baseia em nenhuma lógica.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-automated-segments-report.md}}

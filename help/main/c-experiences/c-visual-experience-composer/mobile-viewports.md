@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -166,3 +166,5 @@ O vídeo de demonstração a seguir inclui informações sobre o uso do Visual E
 Este vídeo inclui informações sobre como configurar visores móveis, a partir de 4:40, no vídeo.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507629?captions=por_br)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

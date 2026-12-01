@@ -51,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -140,7 +140,7 @@ as integrações podem ser valiosas para fornecer acesso aos dados de visitantes
 
 | Integração | Detalhes |
 | --- | --- |
-| Adobe Experience Cloud | O [!DNL Target] tem recursos incorporados com outras soluções da [!DNL Adobe Experience Cloud] para personalizar experiências em escala. Aproveite os recursos do [!DNL Target] juntamente com o [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), o [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), o [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), o [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) e o [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) (AEM). |
+| Adobe Experience Cloud | O [!DNL Target] tem recursos incorporados com outras soluções da [!DNL Adobe Experience Cloud] para personalizar experiências em escala. Aproveite os recursos do [!DNL Target] juntamente com o [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), o [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), o [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), o [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) e o [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) (AEM). |
 | APIs do Target (Premium) | O [!UICONTROL Target] oferece mais de 40 APIs que você pode usar para integrar o Adobe Target com sistemas primários, secundários e de terceiros. [Saiba mais](/help/main/api/api-overview.md). |
 
 ## Lembre-se
@@ -167,3 +167,5 @@ Considere as ideias a seguir antes de passarmos para o próximo capítulo: &quot
 * Supor que sabemos por que algo está funcionando ou não. Supor que não precisamos testar algo. Por exemplo, sempre listamos os quartos de hotel na ordem do preço mais alto ao mais baixo como padrão.
 * Você está agindo com base em suposições? Não precisamos testar isso, verificamos a análise. (Sim, mas pode haver mais informações envolvidas do que a análise revela.)
 * Ou você tem uma mentalidade de otimização? Nós testamos tudo.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

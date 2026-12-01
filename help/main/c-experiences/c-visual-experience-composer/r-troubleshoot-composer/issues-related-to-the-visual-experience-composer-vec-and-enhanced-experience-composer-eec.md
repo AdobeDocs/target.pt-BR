@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1218'
 ht-degree: 13%
@@ -162,3 +162,5 @@ Se esse problema ocorrer:
    * Para texto em itálico, altere os elementos `<em>` para `<i>`.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md}}

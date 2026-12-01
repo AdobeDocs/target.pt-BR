@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
@@ -67,3 +67,5 @@ Siga estas práticas recomendadas ao carregar dados para os algoritmos de person
 * Revise quais dados [!DNL Target] coletam automaticamente ([Coleta de Dados para Algoritmos Personalization de Destino](/help/main/c-activities/t-automated-personalization/ap-data.md)) para que você não envie informações duplicadas. Por exemplo, [!DNL Target] usa endereços IP para determinar os códigos postais de visitantes. Não é necessário transmitir essas informações como uma variável separada.
 * Não transmita vários valores no mesmo atributo ou variável. Se várias variáveis forem concatenadas, os algoritmos de personalização [!DNL Target] tratarão cada cadeia de caracteres como um valor único, o que reduz o valor das informações para personalização.
 * Use uma convenção de nomenclatura memorável e significativa para tornar seus [Relatórios do Personalization Insights](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) mais compreensíveis.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -245,3 +245,5 @@ Como outro exemplo, um retailer online pode recomendar itens em visitas subseque
 Uma afinidade fraca do site pode fornecer os melhores resultados para clientes com coleções de produtos e comportamentos de site diversos.
 
 Esta lógica pode ser usada com as seguintes chaves de recomendação: **[!UICONTROL Item Atual]**, **[!UICONTROL Último Item Comprado]**, **[!UICONTROL Último Item Visualizado]**, **[!UICONTROL Item Mais Visualizado]**.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

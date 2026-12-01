@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -167,3 +167,5 @@ Use a nova [extensão Auxiliar de Edição Visual](/help/main/c-experiences/c-vi
 Verifique se algum arquivo CSS afeta a visibilidade enquanto a página é carregada no editor. Por exemplo, a propriedade `overflow: hidden` no corpo da página pode causar problemas de rolagem ou acionar eventos de clique que interferem no menu de criação.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -116,3 +116,5 @@ Depois que o carregamento da página é cancelado, é possível alternar entre e
 Para interromper o carregamento da página, clique em **[!UICONTROL Cancelar o Carregamento]** enquanto a página estiver carregando. A página permanece descarregada para essa atividade durante a sessão de edição atual, a menos que seja recarregada.
 
 Clique em **[!UICONTROL Recarregar]** para retomar o gerenciamento de experiências na atividade atual ou adicionar novas modificações.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

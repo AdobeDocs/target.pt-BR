@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -77,3 +77,5 @@ A prática recomendada é atribuir valores na solicitação [!DNL Target]. Esse 
 Você pode combinar os dois métodos, mas isso pode resultar em uma pontuação maior do que a esperada. Por exemplo, você atribui um valor de 10 a cada três solicitações [!DNL Target] e nenhuma pontuação a uma quarta solicitação, em seguida, passa o parâmetro de URL `?mboxPageValue=5`. A pontuação da página é 50: 30 para as três solicitações com valores atribuídos, mais 20 para o parâmetro de URL (5 para cada uma das quatro solicitações na página).
 
 Você também pode enviar valores negativos em páginas específicas que custam dinheiro ou não são boas para os visitantes visualizarem. Valores negativos também afetam a pontuação geral. Essa técnica pode ser usada em uma página que os visitantes acessam por meio de um anúncio, para que você saiba quanto foi o CPC. Ele também pode ser usado em uma página de suporte ou contato, onde os visitantes podem chamar ou solicitar assistência.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

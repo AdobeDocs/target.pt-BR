@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1168'
 ht-degree: 12%
@@ -175,3 +175,5 @@ Na página **[!UICONTROL Metas e configurações]**, você informa a [!DNL Targe
 1. Clique em **[!UICONTROL Salvar e fechar]** ou **[!UICONTROL Salvar]**.
 
 Após criar a atividade, a guia **[!UICONTROL Visão geral]** mostra informações sobre a atividade, incluindo um diagrama da atividade.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-create-auto-target.md}}

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '881'
 ht-degree: 57%
@@ -153,3 +153,5 @@ As seções a seguir contêm informações para ajudar você a usar um público-
 ### Usar o público-alvo da afinidade de categorias em uma atividade {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 Você pode usar públicos-alvo de afinidade de categorias em qualquer atividade. Durante o fluxo de trabalho guiado de três etapas, na etapa [!UICONTROL Target], escolha o público-alvo desejado.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

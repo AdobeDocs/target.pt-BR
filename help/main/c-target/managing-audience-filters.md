@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 59%
@@ -62,3 +62,5 @@ As seções a seguir fornecem mais informações sobre a configuração e o rela
 | Combine vários públicos-alvo, se necessário. | [Combinar vários públicos-alvos](/help/main/c-target/combining-multiple-audiences.md) |
 | Aplique os públicos-alvo na página Metas e configurações da atividade. | Teste A/B: [Metas e Configurações](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Direcionamento de Experiência: [Metas e Configurações](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Teste Multivariado: [Metas e Configurações](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Recomendações: [Configurações de atividade do Recommendations](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Configurações de atividade: [Configurações de Atividade](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
 | Visualize relatórios com informações sobre seus filtros de público-alvo. | [Configurações do relatório](/help/main/c-reports/c-report-settings/report-settings.md) |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

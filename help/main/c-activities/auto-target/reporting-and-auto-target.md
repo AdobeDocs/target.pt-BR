@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%
@@ -50,3 +50,5 @@ O [!DNL Adobe Target] fornece três relatórios para interpretar os resultados d
 | [Relatório de atributos importantes](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) | O relatório **[!UICONTROL Atributos importantes]** mostra como, em atividades diferentes, atributos distintos são mais (ou menos) importantes para a forma como o modelo decide personalizar. Ela mostra os principais atributos que influenciam o modelo e sua importância relativa. |
 
 Para obter informações gerais sobre relatórios, consulte [Relatórios](/help/main/c-reports/reports.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

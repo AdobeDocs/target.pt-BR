@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -97,3 +97,5 @@ Por exemplo, uma atividade tem uma métrica de conversão (C1) e uma métrica ad
 * Se você alterou algum conteúdo, gere novamente os links do URL da experiência e compartilhe os novos links com seus colegas de equipe.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-trouble.md}}

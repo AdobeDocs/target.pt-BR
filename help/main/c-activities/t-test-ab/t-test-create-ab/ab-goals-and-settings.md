@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -229,3 +229,5 @@ Esta configuração é exibida somente quando **[!UICONTROL Bayesiano]** é sele
 ## Outros metadados {#section_2E8917BEFB954480A4206B9E9E917F80}
 
 A seção **[!UICONTROL Outros metadados]** da página **[!UICONTROL Metas e configurações]** permite especificar qualquer informação sobre a sua atividade que seja útil para manter disponível para você mesmo ou para outros membros da equipe.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

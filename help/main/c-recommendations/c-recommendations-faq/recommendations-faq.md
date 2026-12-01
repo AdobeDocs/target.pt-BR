@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -357,3 +357,5 @@ A seguir, os problemas conhecidos com [!UICONTROL atividades do Recommendations]
 * As entidades expiradas expiram corretamente após 60 dias sem receber nenhuma atualização por meio de um feed ou da API. No entanto, as entidades expiradas não são removidas do índice **[!UICONTROL Pesquisa de catálogo]** após a expiração. As entidades excluídas por meio de um feed ou da API também não são removidas do índice **[!UICONTROL Pesquisa de catálogo]**. (IRI-857)
 * As ofertas do [!DNL Recommendations] nas atividades A/B e direcionamento de experiência não mostram uma visualização visual da bandeja do [!DNL Recommendations]. (TGT-33426)
 * O status do feed de Critérios personalizados exibido na visualização da lista de critérios (cartão) é atualizado a cada dez minutos e pode estar desatualizado em mais de dez minutos em raras circunstâncias. O status exibido na visualização de edição de Critérios personalizados é buscado em tempo real e está sempre atualizado. (TGT-35896, TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

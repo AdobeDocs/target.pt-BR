@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -57,3 +57,5 @@ Esteja ciente das seguintes informações ao trabalhar com várias métricas nos
    Você pode expandir apenas uma métrica/coluna por vez. Clique na seta novamente para recolher as colunas.
 
 1. (Condicional) Ao visualizar o relatório na [!UICONTROL Exibição em gráfico], você pode selecionar métricas individuais para exibir na lista suspensa.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

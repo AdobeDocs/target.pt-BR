@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -46,3 +46,5 @@ Se você selecionar vários critérios, o tráfego será dividido igualmente ent
    * **Compatível:** mostra apenas os critérios pelos quais a página selecionada passa os dados solicitados. Nem todos os critérios serão executados corretamente em cada página. A página e a mbox precisam passar pela `entity.id` ou `entity.categoryId` para as recomendações do item atual/categoria atual para serem compatíveis. Em geral, é melhor mostrar apenas critérios compatíveis. No entanto, se você desejar que critérios incompatíveis estejam disponíveis para a atividade, desmarque a caixa de seleção **[!UICONTROL Compatível]**. Esta opção pode ser desabilitada ou habilitada nas configurações: **[!UICONTROL Recomendações]** > **[!UICONTROL Configurações]**.
 
 1. Clique em **[!UICONTROL Avançar]** para exibir a caixa de diálogo [Selecionar Design](/help/main/c-recommendations/c-design-overview/design-overview.md).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-algo-select-rec.md}}

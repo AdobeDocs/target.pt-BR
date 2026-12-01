@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1027'
 ht-degree: 27%
@@ -128,3 +128,5 @@ Para obter mais informações, consulte [Uso dos Relatórios do Personalization 
 * Parte 1: [Tirando o mistério da mágica do Personalization movido por IA](https://theblog.adobe.com/taking-mystery-magic-ai-driven-personalization-part-1/)
 * Parte 2: [Uma prévia da cortina de IA para o Personalization no Adobe Target](https://theblog.adobe.com/a-peek-behind-the-curtain-of-ai-for-personalization-in-adobe-target/)
 * Parte 3: [MAGIX — a solução para o problema da caixa preta do Personalization orientado por IA](https://theblog.adobe.com/magix-the-solution-to-the-black-box-issue-of-ai-driven-personalization/)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-personalization-insights-reports.md}}

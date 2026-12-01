@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 19%
@@ -155,3 +155,5 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Definir categorias de públicos-alvo
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-site-pages.md}}

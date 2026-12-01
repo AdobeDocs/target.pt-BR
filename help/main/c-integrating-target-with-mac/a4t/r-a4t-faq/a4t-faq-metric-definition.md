@@ -1,7 +1,7 @@
 ---
 keywords: perguntas frequentes; perguntas frequentes; analytics para target; a4T; métrica; definições de métricas
-description: Encontre respostas para perguntas sobre definições de métrica e uso do Analytics para [!DNL Target] (A4T). O A4T permite usar os relatórios do Analytics com as atividades [!DNL Target] do Adobe.
-title: Onde posso encontrar informações sobre definições de métricas com o A4T?
+description: Encontre respostas para perguntas sobre definições de métrica e uso do Analytics para [!DNL Target] (A4T). O A4T habilita os relatórios do Analytics para [!DNL Target] atividades.
+title: Definições de métricas - Perguntas frequentes sobre o A4T
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -18,45 +18,49 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '369'
-ht-degree: 34%
+source-wordcount: '361'
+ht-degree: 10%
 ---
-# Definições de métricas - Perguntas frequentes sobre o A4T
+# Definições de métricas - Perguntas frequentes sobre o A4T {#a4t-faq-metric-definition}
 
-Este tópico contém respostas para as perguntas mais frequentes sobre definições de métrica e uso do [!DNL Adobe Analytics] como origem de geração de relatórios para [!DNL Adobe Target] (A4T).
+>[!BEGINSHADEBOX]
 
-## Qual é a expiração para a associação de atividades? Quanto tempo depois que os visitantes entram na atividade, suas ações são contadas na atividade se não a virem novamente? {#section_41B4958F33534E4B96DEE0C981227A79}
+**Nesta página:** saiba mais sobre as respostas às perguntas frequentes sobre definições de métrica quando [!DNL Analytics] é usado como fonte de relatórios para [!DNL Target] (A4T).
 
-+++Resposta
-A expiração padrão para a atividade é de 90 dias após a última interação do visitante com a atividade. Esta configuração pode ser ajustada pelo ClientCare, se necessário. Essa configuração é global para todas as atividades, no entanto, não deve ser ajustada para um caso.
+>[!ENDSHADEBOX]
+
+Esta página responde perguntas frequentes sobre definições de métrica quando [!DNL Adobe Analytics] é usado como fonte de relatórios para [!DNL Adobe Target] (A4T).
+
++++ Expiração da associação da atividade
+
+A expiração padrão da atividade é de 90 dias após a última interação de um visitante com a atividade. As ações de um visitante são contadas na atividade até então, mesmo que o visitante não veja a atividade novamente. Essa configuração pode ser ajustada pelo Atendimento ao cliente, se necessário. Essa configuração é global para todas as atividades, no entanto, não deve ser ajustada para um caso.
 
 +++
 
-## Ao configurar minhas métricas de meta, por que não posso acessar as opções de Configurações avançadas? {#adv-settings}
++++ Configurações avançadas não acessíveis para métricas de meta
 
-+++Resposta
-As opções de [!UICONTROL Configurações Avançadas] não estão disponíveis para atividades que usam [!DNL Analytics] como fonte de relatórios (A4T).
+As opções de **[!UICONTROL Configurações Avançadas]** não estão disponíveis para atividades que usam [!DNL Analytics] como fonte de relatórios (A4T).
 
-Para atividades que usam o A4T, a métrica de meta sempre usa as configurações &quot;[!UICONTROL Incrementar contagem e manter usuário na atividade]&quot; e &quot;[!UICONTROL Em todas as impressões]&quot;. Estas configurações são *não* configuráveis.
+Para atividades que usam o A4T, a métrica de meta sempre usa as configurações **[!UICONTROL Aumentar Contagem e Manter Usuário na Atividade]** e **[!UICONTROL Em Todas as Impressões]**. Estas configurações são *não* configuráveis.
 
-Para atividades que não sejam do A4T, você pode usar as [opções de Configurações Avançadas](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) para gerenciar a maneira como mede o sucesso. As opções incluem adicionar dependências, escolher se deseja manter o usuário na atividade ou removê-lo e se deseja contar a métrica uma vez por participante ou em cada impressão. Você acessa as opções de [!UICONTROL Configurações avançadas] em uma atividade que não seja do A4T clicando nas reticências verticais > [!UICONTROL Configurações avançadas], conforme mostrado abaixo:
+Para atividades que não são do A4T, as [opções de Configurações Avançadas](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B) gerenciam a forma como o sucesso é medido. As opções incluem adicionar dependências, escolher se deseja manter o usuário na atividade ou removê-lo e se deseja contar a métrica uma vez por participante ou em cada impressão. As opções **[!UICONTROL Configurações Avançadas]** são acessadas em uma atividade que não seja do A4T clicando nas reticências verticais > **[!UICONTROL Configurações Avançadas]**, conforme mostrado abaixo:
 
 ![Configurações avançadas](/help/main/c-activities/r-success-metrics/assets/advanced-settings.png)
 
 +++
 
-## O que são métricas calculadas e como elas substituem a mbox do SiteCatalyst:Event que usei para usar? {#section_D59F4719E6B94758A2187427C17F8EF3}
++++ Métricas calculadas e a mbox do SiteCatalyst:Event
 
-+++Resposta
-As métricas calculadas permitem criar métricas personalizadas que são derivadas de segmentos ou cálculos matemáticos. Anteriormente, quando você pode ter usado a `SiteCatlayst:Event` mbox onde `evar27=shoes` e o evento seria `purchase`, agora você criaria um segmento onde `evar27=shoes` e, em seguida, criaria uma métrica calculada onde o evento é `purchase` com o segmento aplicado. Essas métricas podem ser criadas a qualquer momento, mesmo depois que a atividade estiver em andamento. Elas podem ser usadas em qualquer relatório do Analytics.
+As métricas calculadas criam métricas personalizadas que são derivadas de segmentos ou cálculos matemáticos. Anteriormente, a mbox `SiteCatalyst:Event` era usada, onde `evar27=shoes` e o evento era `purchase`. Agora, um segmento é criado onde `evar27=shoes` e, em seguida, uma métrica calculada é criada onde o evento é `purchase`, com o segmento aplicado. Essas métricas podem ser criadas a qualquer momento, mesmo depois que a atividade estiver em andamento. Eles podem ser usados em qualquer relatório no [!DNL Analytics].
+
++++
+
++++ Atribuição de conversões a várias campanhas
+
+Sim, o A4T atribui conversões a várias campanhas quando a configuração &quot;Alocação completa&quot; é usada.
 
 +++
 
-## O A4T atribui conversões a várias campanhas? {#section_7F15C727206440CD86B3A8CE77087DF9}
-
-+++Resposta
-Sim, usando a configuração &quot;Alocação completa&quot;.
-
-+++
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-metric-definition.md}}

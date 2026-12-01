@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -56,3 +56,5 @@ As atividades de [!DNL Adobe Target] **[!UICONTROL Automated Personalization]** 
    * Para excluir uma experiência, clique no ícone **[!UICONTROL Mais Ações]** (![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg)) ao lado da experiência e clique em **[!UICONTROL Excluir]**.
    * Para excluir várias experiências, marque as caixas de seleção das experiências e clique em **[!UICONTROL Excluir]**.
    * Para incluir várias experiências que foram excluídas, marque as caixas de seleção das experiências e clique em **[!UICONTROL Incluir]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

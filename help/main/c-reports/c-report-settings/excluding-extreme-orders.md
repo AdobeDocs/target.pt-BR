@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 53%
@@ -44,3 +44,5 @@ Quando um valor é marcado como extremo, seu valor de pedido é substituído com
 
 1. Deslize o botão **[!UICONTROL Excluir valores extremos]** para a posição &quot;ligado&quot; ou &quot;desligado&quot;, conforme desejado.
 1. Clique em **[!UICONTROL Salvar]**.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

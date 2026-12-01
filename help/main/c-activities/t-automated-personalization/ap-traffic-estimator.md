@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -89,3 +89,5 @@ Enquanto você cria uma atividade do **[!UICONTROL Automated Personalization]**,
    Se o tráfego for suficiente, o ícone **[!UICONTROL Tráfego]** mostrará uma marca de seleção verde. Se não for suficiente, o ícone mostrará um rótulo de aviso vermelho.
 
    ![Avaliador de tráfego mostrando mensagem de tráfego suficiente](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

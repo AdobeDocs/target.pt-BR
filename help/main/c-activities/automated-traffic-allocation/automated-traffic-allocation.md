@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 16%
@@ -309,3 +309,5 @@ Este vídeo monstra como criar um teste A/B usando o fluxo de trabalho orientado
 * Aloque o tráfego usando uma divisão manual ou automática
 
 >[!VIDEO](https://video.tv.adobe.com/v/31295?captions=por_br)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

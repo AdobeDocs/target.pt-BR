@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%
@@ -98,3 +98,5 @@ Considere as seguintes ideias antes de passarmos para o próximo capítulo: &quo
 * Nível de confiança mínima dos resultados: Execute uma atividade de teste até que os resultados atinjam um mínimo de 90% de confiança.
 * Conversão mínima por experiência: Execute uma atividade de teste até que haja pelo menos 500 conversões por experiência.
 * Consistência nos resultados: Confirme se os resultados são consistentes e estáveis ao visualizá-los na exibição de gráfico no [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

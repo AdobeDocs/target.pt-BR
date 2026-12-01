@@ -1,7 +1,7 @@
 ---
 keywords: segmentos;públicos;aam;audience manager;adobe audience manager;integrar;integração
 description: Saiba como usar a integração Target/Audience Manager para enviar segmentos do Audience Manager (AAM) para o Adobe Target.
-title: Como integrar o [!DNL Target] ao Adobe Audience Manager (AAM)?
+title: Integração do Target ao Adobe Audience Manager (AAM)
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -22,18 +22,23 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '77'
+source-wordcount: '87'
 ht-degree: 0%
 ---
-# Integrar [!DNL Target] a [!DNL Adobe Audience Manager] (AAM)
+# Integrar [!DNL Target] a [!DNL Adobe Audience Manager] (AAM) {#audience-manager-target-integration}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como a integração do [!DNL Target]/[!DNL Audience Manager] envia segmentos do [!DNL Audience Manager] para o [!DNL Target] e assista ao vídeo sobre a integração.
+
+>[!ENDSHADEBOX]
 
 A integração [!DNL Target]/[!DNL Audience Manager] permite enviar [!DNL Audience Manager] segmentos para [!DNL Target].
 
-Para obter mais informações, consulte [Integrar [!DNL Audience Manager] com [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=pt-BR) no *[!DNL Audience Manager]Guia do Usuário*.
+Para obter mais informações, consulte [Integrar [!DNL Audience Manager] com [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=pt-BR).
 
-## Vídeo: integrar [!DNL Target] a [!DNL Adobe Audience Manager] (3:06)
+## Vídeo: integrar [!DNL Target] a [!DNL Adobe Audience Manager] (3:06) {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/35151)
-

@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -51,3 +51,5 @@ Uma atividade normalmente contém mais de uma experiência. Por exemplo, os visi
 | [Visual Experience Composer (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | O VEC é um dos principais recursos do [!DNL Adobe Target]. É um editor que permite aos profissionais de marketing e designers criarem e alterarem o conteúdo usando uma interface visual. Muitas opções de design podem ser feitas sem a edição direta do código. O HTML e o JavaScript também podem ser editados, usando as opções de edição disponíveis no compositor. |
 | [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md) | O Experience Composer baseado em formulário oferece a criação de experiências não visuais. Ele permite que testes A/B do [!DNL Target Standard], direcionamento de experiência, Automated Personalization e atividades do [!DNL Recommendations] sejam entregues em emails, quiosques e outros locais que não funcionam com o Visual Experience Composer. |
 | [Aplicativo de página única (SPA) no Visual Experience Composer (VEC)](/help/main/c-experiences/spa-visual-experience-composer.md) | O VEC for SPAs permite que os profissionais de marketing criem testes e personalizem conteúdo em SPAs de maneira independente, sem dependências de desenvolvimento contínuas. Ela pode ser usada para criar atividades de Teste A/B e Direcionamento de experiência (XT) em estruturas populares, como o React e o Angular. |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

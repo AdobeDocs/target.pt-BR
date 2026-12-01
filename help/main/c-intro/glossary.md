@@ -54,7 +54,7 @@ topic_v2:
     internal-label: Web experience
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2528'
 ht-degree: 95%
@@ -418,3 +418,5 @@ No Target Standard, uma interface WYSIWYG que permite criar e testar facilmente 
 **experiência vencedora**
 
 A experiência com melhor desempenho em um teste.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-glossary.md}}

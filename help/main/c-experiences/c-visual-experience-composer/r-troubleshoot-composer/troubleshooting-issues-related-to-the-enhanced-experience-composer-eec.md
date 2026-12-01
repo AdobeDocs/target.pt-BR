@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -196,3 +196,5 @@ Para verificar a versão TLS de um site no Firefox (outros navegadores têm etap
 Verifique se os endereços IP de proxy não estão bloqueados no ambiente. Os endereços estão listados em [Incluir na lista de permissões os endereços IP do proxy EEC](#eec-ip-addresses).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

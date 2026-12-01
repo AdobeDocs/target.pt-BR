@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2420'
 ht-degree: 8%
@@ -449,3 +449,5 @@ Embora o modo **[!UICONTROL Procurar]** esteja disponível para rastreamento de 
 Por exemplo: vídeo, tags de áudio, código incorporado, iFrames e quadros.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-experience-composer-best-practices.md}}

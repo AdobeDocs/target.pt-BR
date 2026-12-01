@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '702'
 ht-degree: 21%
@@ -90,3 +90,5 @@ Para obter mais informações, consulte [Relatório de atributos importantes](/h
 >[!NOTE]
 >
 >O número de impressões registradas no relatório [!UICONTROL Nível de oferta] pode não ser um múltiplo inteiro exato do número de visitas registradas no relatório [!UICONTROL Nível de atividade]. Isso se deve a pequenas discrepâncias que ocorrem na captura do tráfego de dados de relatórios pela Internet (a taxa de discrepância típica é inferior a 5%). Assim, o número de impressões não será um múltiplo exato quando o número de locais disponíveis na atividade for alterado após a ativação da atividade.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-reports-ap.md}}

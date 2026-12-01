@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%
@@ -94,3 +94,5 @@ Você pode copiar uma experiência em um teste A/B para fazer pequenas alteraç�
 ## Excluir uma experiência {#delete-experience}
 
 No painel **[!UICONTROL Experiências]**, clique no ícone **[!UICONTROL Mais]** ( ![ícone Mais](/help/main/assets/icons/MoreSmall.svg) ) ao lado da experiência, clique em **[!UICONTROL Excluir]** e em **[!UICONTROL Excluir]** para confirmar a ação.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

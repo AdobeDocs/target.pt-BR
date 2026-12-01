@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2164'
 ht-degree: 7%
@@ -141,3 +141,5 @@ A tabela a seguir mostra regras compatíveis e regras que podem não ser compat�
 | valor - está entre - 90% e 110% do item atual - valor | clearancePrice - está entre - 90% e 110% do item atual - margem |
 | margem - está entre - 90% e 110% do item atual - margem | storeInventory - é igual a - item atual - inventário |
 | inventário - igual a - item atual - inventário |  |
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-dynamic-and-static-inclusion-rules.md}}

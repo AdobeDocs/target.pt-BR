@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -96,3 +96,5 @@ Se isso não for desejado, você poderá criar um novo público-alvo que seja ex
 Com uma atividade de experiência única **[!UICONTROL Direcionamento de experiência]**, os visitantes permanecem em uma experiência mesmo que deixem de se qualificar para o público-alvo que os colocou nessa experiência. Se isso não for desejado, você poderá criar outra experiência direcionada para o público-alvo inverso (por exemplo, &quot;Não dos Estados Unidos&quot;, em vez de &quot;Estados Unidos&quot;). Como outra opção, você pode criar uma atividade de **[!UICONTROL Teste A/B]** direcionada ao seu público-alvo desejado com 100% de alocação de tráfego, como mostrado no exemplo a seguir:
 
 ![Prioridade de uma experiência](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

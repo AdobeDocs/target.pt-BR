@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 3%
@@ -103,3 +103,5 @@ O relatório **[!UICONTROL Nível de oferta]** mostra como as ofertas de uma ati
    ![Grupos de ofertas: controle e direcionado](/help/main/c-reports/assets/offer-groups.png)
 
 Para obter informações sobre como usar os relatórios do **[!UICONTROL Automated Personalization]** (incluindo o relatório do **[!UICONTROL Nível de Oferta]**), consulte os [relatórios de Resumo do Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

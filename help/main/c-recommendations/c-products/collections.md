@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -105,3 +105,5 @@ Uma coleção é selecionada para cada experiência de uma atividade [!DNL Recom
 1. Após selecionar um critério e um design, selecione a coleção desejada na página **[!UICONTROL Opções]**.
 
 1. (Condicional) Para alterar a coleção de uma atividade existente, clique em um local de recomendações nas páginas **[!UICONTROL Experiências]**, clique em **[!UICONTROL Alterar coleção]** e selecione a coleção desejada.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: oferta de redirecionamento;criar oferta de redirecionamento;adicionar oferta html;Passar todos os parâmetros de URL no redirecionamento
-description: Saiba como criar ofertas de redirecionamento para orientar os navegadores para novas páginas com facilidade.
-title: Como Criar Ofertas De Redirecionamento?
+description: Saiba como criar ofertas de redirecionamento que enviam visitantes para uma página diferente e como aplicá-las em atividades.
+title: Criar Ofertas de redirecionamento
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -27,108 +27,126 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1191'
-ht-degree: 24%
+source-wordcount: '1076'
+ht-degree: 1%
 ---
-# Criar Ofertas de redirecionamento
+# Criar Ofertas de redirecionamento {#create-redirect-offers}
 
-Saiba como criar ofertas de redirecionamento para orientar os navegadores para novas páginas com facilidade.
+>[!BEGINSHADEBOX]
 
-Você pode ter duas páginas completamente diferentes para testar, em vez de mudar apenas partes do conteúdo dentro de uma página. Nesse caso, o teste A/B compara a página A versus a página B. Configure uma atividade [!UICONTROL Teste A/B] com duas experiências: uma apontando para a página A padrão e a outra redirecionando para a página B. A oferta é configurada para redirecionar o visitante para uma página diferente.
+**Nesta página:** saiba como criar ofertas de redirecionamento que enviam visitantes para uma página diferente e como aplicá-las em atividades.
+
+>[!ENDSHADEBOX]
+
+>[!IMPORTANT]
+>
+>Consulte o consultor de implementação antes de iniciar testes que usam ofertas de redirecionamento.
+
+Uma oferta de redirecionamento envia visitantes para uma página diferente em vez de alterar partes do conteúdo em uma página. Ela se adapta à comparação de duas páginas completamente diferentes, em que um teste A/B compara a página A com a página B. A atividade [!UICONTROL Teste A/B] tem duas experiências: uma aponta para a página A padrão e a outra usa uma oferta de redirecionamento para enviar o visitante para a página B.
+
+A oferta de redirecionamento executa o código JavaScript que redireciona o navegador. O código usa o método `window.location.replace();`, de modo que a página a partir da qual o visitante é redirecionado não é armazenada no histórico do navegador. Portanto, os visitantes ainda podem usar o botão Voltar do navegador. Para passar o valor do referenciador da landing page, use uma oferta do HTML em vez de uma oferta de redirecionamento.
 
 >[!NOTE]
 >
-> * As ofertas de redirecionamento podem ser criadas na página [!UICONTROL Ofertas] > [!UICONTROL Ofertas de código] ou no [Experience Composer baseado no Forms](/help/main/c-experiences/form-experience-composer.md). Não é possível criar ou aplicar ofertas de redirecionamento no [!UICONTROL Visual Experience Composer] (VEC). O conteúdo é inserido nos locais de solicitação [!DNL Target], portanto, esses locais provavelmente não são apropriados para uma solicitação global [!DNL Target].
+>* As ofertas de redirecionamento podem ser criadas na página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** ou no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md). Eles não podem ser criados ou aplicados no [!UICONTROL Visual Experience Composer] (VEC), pois o conteúdo está inserido nos locais de solicitação [!DNL Target], que provavelmente não são apropriados para uma solicitação global [!DNL Target].
 >
->* Não é possível usar ofertas de redirecionamento em mboxes AJAX (`mboxUpdate`).
+>* Ofertas de redirecionamento não podem ser usadas em mboxes AJAX (`mboxUpdate`).
 >
->* Para ofertas de redirecionamento em atividades que usam o [[!UICONTROL Analytics como fonte de relatórios]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), sua implementação deve atender a certos requisitos mínimos. Além disso, há informações importantes que você precisa saber. Consulte [Ofertas de redirecionamento - Perguntas frequentes sobre o A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#concept_21BF213F10E1414A9DCD4A98AF207905).
+>* As ofertas de redirecionamento nas atividades que usam o [**[!UICONTROL Analytics como fonte de relatórios]**](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) exigem uma implementação que atenda aos requisitos mínimos, e outras informações importantes se aplicam. Consulte [Ofertas de redirecionamento - Perguntas frequentes sobre o A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
 >
->* Para obter informações sobre como configurar uma experiência com redirecionamento, consulte [Redirecionar para um URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
+>* Para configurar uma experiência com redirecionamento, consulte [Redirecionar para uma URL](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url).
 
-A oferta de redirecionamento executa um código JavaScript para redirecionar o navegador. Ela usa o método `window.location.replace();`, para que a página que o visitante é redirecionado não fique armazenada no histórico do navegador. Esse processo permite que os visitantes usem o botão Voltar em seus navegadores.
+
+## URL de redirecionamento e opções {#redirect-url-and-options}
+
+O URL e as opções de uma oferta de redirecionamento definem para onde os visitantes são enviados e quais informações são passadas para a página de destino. Ambos os procedimentos de criação nesta página os usam.
+
+O URL de redirecionamento deve ser um URL absoluto.
 
 >[!NOTE]
 >
->Se quiser passar o valor referenciador da landing page, use uma oferta do HTML em vez de uma oferta de redirecionamento.
+>Uma oferta de redirecionamento causa um loop infinito se o URL de redirecionamento também qualificar o visitante para a mesma atividade. Para evitar o loop, adicione um parâmetro de consulta à URL de redirecionamento (por exemplo, `?redirect=true`) e verifique no público-alvo da atividade ou na regra de modelo se esse parâmetro não está presente. O visitante não se requalifica para a atividade após o redirecionamento.
 
-## Criar uma oferta de redirecionamento a partir da página [!UICONTROL Ofertas de código]
+As seguintes opções personalizam uma oferta de redirecionamento:
+
+* **[!UICONTROL Incluir todos os parâmetros de URL]:** Propaga todos os parâmetros de URL presentes na página anterior para a página redirecionada.
+
+  Por exemplo, o redirecionamento de uma página masculina para uma página de categoria masculina pode manter os parâmetros dinâmicos do URL, que rastreia se os visitantes chegaram ao site por email, banner publicitário, pesquisa de anúncio ou organicamente. Com esta opção habilitada, a oferta de redirecionamento na página `https://www.mycompany.com/mens.html?emailId=123` automaticamente se torna `https://www.mycompany.com/mensShirts.html?emailId=123` quando apenas `https://www.mycompany.com/mensShirts.html` foi inserido na caixa de URL.
+
+* **[!UICONTROL Passar ID de sessão da mbox]:** Inclui o `sessionId` automaticamente no redirecionamento. Essa opção é necessária para redirecionar para um domínio diferente, mas somente ao testar cliques de um email ou cliques de um domínio para outro. O `sessionId` corresponde ao cookie do visitante, portanto, o visitante continua a ser monitorado e o conteúdo correto é exibido.
+
+  Com a configuração de cookies próprios e de terceiros, a ID de sessão da mbox não precisa ser passada ao atravessar domínios. A ID persiste no cookie de terceiros, portanto, não é necessária no URL.
+
+## Criar uma oferta de redirecionamento a partir da página [!UICONTROL Ofertas de código] {#create-from-code-offers}
+
+Uma oferta de redirecionamento criada na página [!UICONTROL Ofertas de código] envia os visitantes para uma página diferente, por exemplo, para comparar duas páginas completamente diferentes em um teste A/B.
 
 1. Clique em **[!UICONTROL Ofertas]** e selecione a guia **[!UICONTROL Ofertas de código]**.
+
 1. Clique em **[!UICONTROL Criar oferta]** > **[!UICONTROL Redirecionar oferta]**.
-1. Forneça um nome descritivo para a oferta.
 
-   Um nome descritivo ajuda você e outras pessoas a encontrar rapidamente a oferta na biblioteca [!UICONTROL Ativos].
+   ![Guia Ofertas de código da página Ofertas com o menu Criar oferta aberto e Oferta de redirecionamento realçada](assets/offer_redirect_1.png)
 
-1. (Condicional) Se você tiver uma [conta do Target Premium](/help/main/c-intro/intro.md#premium), selecione o [espaço de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC) desejado.
+1. Insira um nome descritivo para a oferta.
 
-1. Especifique o URL do conteúdo ou destino exclusivo para o qual você deseja redirecionar. Este URL deve ser um URL absoluto.
+   Um nome descritivo ajuda os usuários a localizar a oferta rapidamente na biblioteca [!UICONTROL Assets].
 
-   >[!NOTE]
-   >
-   >O redirecionamento de ofertas resulta em um loop infinito se o URL de redirecionamento também qualifica o usuário para a mesma atividade. Para evitar isso, adicione um parâmetro de consulta à URL de redirecionamento (por exemplo, `?redirect=true`). Em seguida, no público-alvo da atividade ou na regra de modelo, verifique se esse parâmetro de consulta não está presente. Isso garante que o usuário não se requalifique para a atividade após ser redirecionado.
+1. (Condicional) Para uma [[!DNL Target Premium] conta](/help/main/c-intro/intro.md#premium), selecione o [espaço de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
 
-1. Selecione as opções desejadas para personalizar sua oferta de redirecionamento:
+1. Insira o URL absoluto do conteúdo ou destino para o qual redirecionar.
 
-   * **[!UICONTROL Incluir todos os parâmetros de URL]:** Habilite esta opção se desejar que todos os parâmetros de URL presentes na página anterior sejam propagados para a página redirecionada.
+1. Selecione as opções para personalizar a oferta de redirecionamento. Consulte [Opções e URL de redirecionamento](#redirect-url-and-options).
 
-     Por exemplo, você quer redirecionar visitantes diretamente de uma página de produtos masculinos para uma página de categoria de camisas masculinas. Você também quer que os parâmetros dinâmicos no URL sejam passados, pois esse método é usado para rastrear se as pessoas acessaram o site por email, banner publicitário, pesquisa de anúncio ou organicamente. Ao habilitar esta opção, sua oferta de redirecionamento na página `https://www.mycompany.com/mens.html?emailId=123` automaticamente se tornará `https://www.mycompany.com/mensShirts.html?emailId=123` quando o valor inserido na caixa de URL foi `https://www.mycompany.com/mensShirts.html`.
-
-   * **[!UICONTROL Passar ID de sessão da mbox]:** Necessário para redirecionar para um domínio diferente. Deslize o botão de alternância para habilitar esta opção se desejar que o `sessionId` seja incluído automaticamente no redirecionamento. Essa opção é necessária somente quando você está testando cliques de um email ou cliques de um domínio para outro. A `sessionId` corresponde ao cookie do visitante, para que o visitante continue sendo monitorado e o conteúdo correto seja exibido.
-
-     Se você usar a configuração de cookies próprios e de terceiros, não será necessário transmitir a ID de sessão da mbox ao atravessar domínios. Isso é persistente no cookie de terceiros, por isso não é necessário no URL.
+   ![Caixa de diálogo Criar Oferta de Redirecionamento com os campos Nome, Workspace e URL de Redirecionamento e com as opções Incluir todos os parâmetros de URL e Passar ID de sessão da mbox destacadas](assets/offer_redirect_2.png)
 
 1. Clique em **[!UICONTROL Criar]**.
 
->[!IMPORTANT]
->
->Entre em contato com seu consultor de implementação antes de iniciar esses testes.
+## Crie uma oferta de redirecionamento no [!UICONTROL Experience Composer baseado em formulário] {#create-from-form-composer}
 
-## Crie uma oferta de redirecionamento usando o [!UICONTROL Experience Composer baseado em formulário]
+Uma oferta de redirecionamento também pode ser criada enquanto uma atividade é criada no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md), para enviar os visitantes de um local nessa atividade para uma página diferente.
 
-1. Ao criar uma atividade usando o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md), selecione o local para exibir a seção **[!UICONTROL Conteúdo]**.
-1. Clique na lista suspensa **[!UICONTROL Conteúdo]**, clique no ícone **[!UICONTROL Lista]** ( ![Lista](/help/main/assets/icons/MoreSmallList.svg) ) e clique em **[!UICONTROL Alterar oferta de redirecionamento]**.
+1. Ao criar a atividade, selecione o local para exibir a seção **[!UICONTROL Conteúdo]**.
+
+1. Clique na lista suspensa **[!UICONTROL Conteúdo]**, clique no ícone **[!UICONTROL Mais Ações]** ( ![ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) e clique em **[!UICONTROL Alterar Oferta de Redirecionamento]**.
+
+   ![Menu Conteúdo de um local no Experience Composer baseado em formulário com oferta de redirecionamento de alteração realçado](assets/offer_redirect_3.png)
+
 1. Clique em **[!UICONTROL Criar oferta]** > **[!UICONTROL Redirecionar oferta]**.
-1. Forneça um nome descritivo para a oferta.
 
-   Um nome descritivo ajuda você e outras pessoas a encontrar rapidamente a oferta na biblioteca [!UICONTROL Ativos].
+   ![Caixa de diálogo Alterar Oferta de Redirecionamento com o menu Criar Oferta aberto e Oferta de Redirecionamento realçada](assets/offer_redirect_4.png)
 
-1. Especifique o URL do conteúdo ou destino exclusivo para o qual você deseja redirecionar. Este URL deve ser um URL absoluto.
+1. Insira um nome descritivo para a oferta.
 
-   >[!NOTE]
-   >
-   >O redirecionamento de ofertas resulta em um loop infinito se o URL de redirecionamento também qualifica o usuário para a mesma atividade. Para evitar isso, adicione um parâmetro de consulta à URL de redirecionamento (por exemplo, `?redirect=true`). Em seguida, no público-alvo da atividade ou na regra de modelo, verifique se esse parâmetro de consulta não está presente. Isso garante que o usuário não se requalifique para a atividade após ser redirecionado.
+   Um nome descritivo ajuda os usuários a localizar a oferta rapidamente na biblioteca [!UICONTROL Assets].
 
-1. Selecione as opções desejadas para personalizar sua oferta de redirecionamento:
+1. Insira o URL absoluto do conteúdo ou destino para o qual redirecionar.
 
-   * **[!UICONTROL Incluir todos os parâmetros de URL]:** Deslize o botão de alternância para habilitar esta opção se desejar que todos os parâmetros de URL presentes na página anterior sejam propagados para a página redirecionada.
+1. Selecione as opções para personalizar a oferta de redirecionamento. Consulte [Opções e URL de redirecionamento](#redirect-url-and-options).
 
-     Por exemplo, você quer redirecionar visitantes diretamente de uma página de produtos masculinos para uma página de categoria de camisas masculinas. Você também quer que os parâmetros dinâmicos no URL sejam passados, pois esse método é usado para rastrear se as pessoas acessaram o site por email, banner publicitário, pesquisa de anúncio ou organicamente. Ao habilitar esta opção, sua oferta de redirecionamento na página `https://www.mycompany.com/mens.html?emailId=123` automaticamente se tornará `https://www.mycompany.com/mensShirts.html?emailId=123` quando o valor inserido na caixa de URL foi `https://www.mycompany.com/mensShirts.html`.
-
-   * **[!UICONTROL Passar ID de sessão da mbox]:** Necessário para redirecionar para um domínio diferente. Deslize o botão de alternância para habilitar esta opção se desejar que o `sessionId` seja incluído automaticamente no redirecionamento. Essa opção é necessária somente quando você está testando cliques de um email ou cliques de um domínio para outro. A `sessionId` corresponde ao cookie do visitante, para que o visitante continue sendo monitorado e o conteúdo correto seja exibido.
-
-     Se você usar a configuração de cookies próprios e de terceiros, não será necessário transmitir a ID de sessão da mbox ao atravessar domínios. Isso é persistente no cookie de terceiros, por isso não é necessário no URL.
+   ![Caixa de diálogo Criar Oferta de Redirecionamento com os campos Nome, Workspace e URL de Redirecionamento e com as opções Incluir todos os parâmetros de URL e Passar ID de sessão da mbox destacadas](assets/offer_redirect_2.png)
 
 1. Clique em **[!UICONTROL Criar]**.
 
->[!IMPORTANT]
->
->Entre em contato com seu consultor de implementação antes de iniciar esses testes.
+## Usar ofertas de redirecionamento em atividades {#use-redirect-offers}
 
-## Usar ofertas de redirecionamento em atividades
-
-Aplicar ofertas de redirecionamento usando o [[!UICONTROL Experience Composer baseado em formulário]](/help/main/c-experiences/form-experience-composer.md). No momento, não é possível aplicar ofertas de redirecionamento usando o [!UICONTROL Visual Experience Composer] (VEC).
-
-O [!DNL Adobe Target] [!UICONTROL Experience Composer baseado em formulário] é uma interface de criação de ofertas e experiências não visuais que é útil na criação de experiências para uso em [!UICONTROL Testes A/B], [!UICONTROL Direcionamento de experiência] (XT), [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Atividades do Recommendations] quando o [!UICONTROL Visual Experience Composer] não estiver disponível ou não for prático. Por exemplo, você pode usar o [!UICONTROL Experience Composer baseado em formulário] para criar experiências que usam ofertas de redirecionamento.
+As ofertas de redirecionamento são aplicadas com o [[!UICONTROL Experience Composer baseado em formulário]](/help/main/c-experiences/form-experience-composer.md), uma interface não visual para criar experiências e ofertas. O compositor é útil em [!UICONTROL atividades de Testes A/B], [!UICONTROL Direcionamento de experiência] (XT), [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Recommendations] quando o [!UICONTROL Visual Experience Composer] não estiver disponível ou for prático, por exemplo, para criar experiências que usam ofertas de redirecionamento. As ofertas de redirecionamento não podem ser aplicadas no [!UICONTROL Visual Experience Composer] (VEC).
 
 1. Crie ou edite uma atividade no [!UICONTROL Experience Composer baseado em formulário].
 
    Consulte o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md) para obter instruções detalhadas passo a passo.
 
-1. Especifique o local desejado e adicione os refinamentos de público-alvo, conforme necessário.
+1. Especifique o local e adicione os refinamentos de público necessários.
 
-1. Clique na lista suspensa **[!UICONTROL Conteúdo]**, clique no ícone **[!UICONTROL Lista]** ( ![Lista](/help/main/assets/icons/MoreSmallList.svg) ) e clique em **[!UICONTROL Alterar oferta de redirecionamento]**.
-1. Selecione a oferta de redirecionamento desejada na caixa de diálogo [!UICONTROL Selecionar oferta de redirecionamento] e clique em **[!UICONTROL Adicionar]**.
+1. Clique na lista suspensa **[!UICONTROL Conteúdo]**, clique no ícone **[!UICONTROL Mais Ações]** ( ![ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) e clique em **[!UICONTROL Alterar Oferta de Redirecionamento]**.
+
+   ![Menu Conteúdo de um local no Experience Composer baseado em formulário com oferta de redirecionamento de alteração realçado](assets/offer_redirect_3.png)
+
+1. Selecione a oferta de redirecionamento na caixa de diálogo **[!UICONTROL Alterar oferta de redirecionamento]** e clique em **[!UICONTROL Adicionar]**.
+
+   ![Caixa de diálogo Alterar Oferta de Redirecionamento com uma oferta de redirecionamento selecionada e o botão Adicionar](assets/offer_redirect_5.png)
+
 1. Termine configurando a atividade.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

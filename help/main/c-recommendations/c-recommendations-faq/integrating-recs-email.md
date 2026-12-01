@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
@@ -190,3 +190,5 @@ Defina uma recomendação como de costume, mas escolha **somente download** na s
 Com essa opção, o servidor de recomendações não pode acompanhar diretamente o desempenho de uma recomendação ou dividir o tráfego em várias combinações de algoritmo e modelo. Além disso, as recomendações não estão vinculadas a um perfil de visitante.
 
 Para obter mais informações sobre como baixar a API, consulte [APIs herdadas > Baixar](/help/main/assets/adobe-recommendations-classic.pdf).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

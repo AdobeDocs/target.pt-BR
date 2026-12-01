@@ -16,7 +16,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
 source-wordcount: '86'
 ht-degree: 65%
@@ -25,4 +25,4 @@ ht-degree: 65%
 
 Usar o Analytics como sua fonte de geração de relatórios para o Target (A4T) dá a você acesso aos relatórios do Analytics de suas atividades do Target.
 
-Para obter mais informações sobre os relatórios A4T, consulte [Relatórios A4T](/help/main/c-integrating-target-with-mac/a4t/reporting.md#concept_716AF8D545AD404EAAEE99A6DB7B9483) na seção [Adobe Analytics como origem de relatório do Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE).
+Para obter mais informações sobre os relatórios A4T, consulte [Relatórios A4T](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting) na seção [Adobe Analytics como origem de relatório do Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).

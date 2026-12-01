@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -188,3 +188,5 @@ A atividade não pode ser salva se exceder qualquer um desses limites.
 O aumento do número desses itens na sua atividade também aumenta o tempo necessário para sincronizar a atividade em [!DNL Target].
 
 Para obter limites adicionais do **[!UICONTROL Visual Experience Composer]** (VEC), consulte [Limitações do Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-activities.md}}

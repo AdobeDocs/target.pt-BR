@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '494'
 ht-degree: 8%
@@ -85,3 +85,5 @@ As regras de direcionamento de público controlam quais visitantes podem ver cad
 1. Clique em **[!UICONTROL Concluído]**.
 
 As regras de direcionamento agora se aplicam às ofertas selecionadas, para que somente os visitantes que pertencem aos públicos atribuídos possam vê-las.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -211,3 +211,5 @@ O algoritmo &quot;visualizado recentemente&quot; fornece personalização das re
 ## Critérios personalizados
 
 Os critérios personalizados permitem que os clientes [carreguem suas próprias recomendações para o Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), que fornece flexibilidade e permite recursos de &quot;trazer seu próprio modelo&quot;. Os critérios personalizados substituem a parte de treinamento offline das recomendações **[!UICONTROL Baseadas em Item]**. Durante a entrega de conteúdo online, eles se comportam como os algoritmos Baseados em itens: uma única chave é usada para recuperar recomendações, e as regras de negócios e os filtros são aplicados.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

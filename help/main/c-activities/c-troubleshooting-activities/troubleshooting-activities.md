@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -211,3 +211,5 @@ Em casos raros, se a métrica de conversão da atividade que qualifica um visita
 Se quiser enviar ambas as métricas na mesma solicitação, use as **[!UICONTROL Configurações avançadas]** para especificar que o visitante permaneça na mesma experiência após a conversão.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-troubleshooting-activities.md}}

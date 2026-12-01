@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ As pastas de oferta de código organizam as ofertas de código da guia [!UICONTR
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
 1. Clique em **[!UICONTROL Criar Pasta]**.
 
-![Página de ofertas](assets/offers-1.png)
+   ![Página de ofertas](assets/offers-1.png)
 
 1. Insira um nome que descreva a pasta.
 1. (Condicional) Quando a conta é [Target Premium](/help/main/c-intro/intro.md#premium) e usa [espaços de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), selecione o espaço de trabalho da pasta.
@@ -71,3 +71,5 @@ As pastas de ofertas de imagens organizam as ofertas de imagens da guia [!UICONT
 >As ofertas de imagem não fazem parte do modelo [Permissões de Usuário Corporativo](/help/main/administrating-target/c-user-management/property-channel/property-channel.md).
 
 Para as tarefas disponíveis em ofertas e pastas, consulte [Trabalhar com conteúdo na biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-content-folder.md}}

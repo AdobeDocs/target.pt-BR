@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -105,3 +105,5 @@ Baixe um PDF interativo que descreve os diferentes tipos de atividades no [!DNL 
 | **[!UICONTROL Automated Personalization]** (AP) | Com o **[!UICONTROL Automated Personalization]**, você pode coletar todas as suas ofertas em um único local e o algoritmo determina a melhor combinação de ofertas. Você não precisa especificar ou construir experiências individuais. **[!UICONTROL O Automated Personalization]** usa os mesmos algoritmos de aprendizado de máquina que **[!UICONTROL Direcionamento automático]**. | Ao combinar várias ofertas, uma explosão de combinações ocorre, resultando na necessidade de uma quantidade significativa de tráfego. O algoritmo **[!UICONTROL Automated Personalization]** leva em conta muitos fatores; portanto, requer a maior quantidade de tráfego.<P>O **[!UICONTROL Automated Personalization]** não pode consumir relatórios no [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). |
 | **[!UICONTROL Multivariate Testing]** (MVT) | Com o **[!UICONTROL Multivariate Testing]**, você pode testar vários elementos simultaneamente. | Um **[!UICONTROL Teste multivariado]** é demorado e, devido às várias variáveis em jogo, ele não produz necessariamente uma experiência vencedora com confiança.<P>Geralmente é difícil alcançar a quantidade de tráfego necessária para completar o teste. Todos os experimentos de **[!UICONTROL Teste multivariado]** são totalmente fatoriais, portanto, muitos elementos em alteração de uma só vez podem adicionar rapidamente até muitas combinações possíveis que devem ser testadas.<P>Mesmo um site com tráfego relativamente alto pode ter problemas em completar um teste com mais de 25 combinações em um tempo razoável. |
 | **[!UICONTROL Direcionamento de experiência]** (XT) | Com o **[!UICONTROL Direcionamento de experiência]**, você pode agir rapidamente com base em insights deduzidos de qualquer resultado de atividade.<P>Por exemplo, se você realizar um teste A/B no qual o desafiante não obteve desempenho melhor que o controle, mas os resultados indicam que um segmento específico de visitantes converteu quatro vezes mais com desafiante do que com o controle, você pode usar o **[!UICONTROL Direcionamento de experiência]** para direcionar a experiência desafiante para esse segmento específico. | **[!UICONTROL O Direcionamento de experiência]** não permite que você controle a divisão de porcentagem de uma experiência entre vários públicos. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-target-activities-guide.md}}

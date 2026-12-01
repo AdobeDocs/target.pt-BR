@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -224,3 +224,5 @@ As etapas abaixo ajudam a evitar essas armadilhas e concentram-se em obter melho
 * Calcule o tamanho da amostra (número de visitantes) antes do início do teste.
 * Aguarde até que o tamanho de amostra calculado seja alcançado antes de interromper o teste.
 * Ajuste o nível de confiança ao fazer a segmentação pós-teste ou ao avaliar mais de uma alternativa. Por exemplo, usando a correção de Bonferroni.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

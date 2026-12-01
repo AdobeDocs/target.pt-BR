@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%
@@ -45,3 +45,5 @@ Se estiver consultando este kit de boas-vindas, você já decidiu criar seu prog
 Agora queremos ter certeza de que você vai começar a usá-la da maneira certa e imediatamente.
 
 Para ajudar nisso, criamos este kit de boas-vindas, com informações importantes, ferramentas e recursos para ajudar você a se preparar e iniciar sua primeira atividade de [!DNL Target]. No longo prazo, esses conteúdos também fornecem a base para a criação de um programa de otimização e personalização bem-sucedido.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

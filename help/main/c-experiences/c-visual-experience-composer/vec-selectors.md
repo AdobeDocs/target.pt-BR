@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -115,3 +115,5 @@ Neste processo:
 * Qualquer seletor de CSS pode ser usado, desde que identifique exclusivamente um elemento no DOM.
 * A abordagem acima é aquela usada por [!DNL Target]. [!DNL Target] não exige essa abordagem. Qualquer seletor pode ser adicionado, desde que ele identifique exclusivamente o elemento.
 * Qualquer atributo pode ser usado no seletor. Este artigo usa apenas um nome de classe como exemplo.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-selectors.md}}

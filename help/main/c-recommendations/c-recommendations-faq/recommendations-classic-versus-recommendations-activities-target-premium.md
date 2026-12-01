@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -91,3 +91,4 @@ As recomendações podem ser visualizadas depois de configuradas e quaisquer alt
 
 No [!DNL Target], o [!DNL Recommendations] fornece relatórios aprimorados que aproveitam os recursos do [!DNL Target] e do [!DNL Experience Cloud]. Em vez de mostrar apenas o aumento que [!DNL Recommendations] fornece em comparação aos resultados sem ele, os relatórios mostram informações completas sobre a atividade [!DNL Recommendations].
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

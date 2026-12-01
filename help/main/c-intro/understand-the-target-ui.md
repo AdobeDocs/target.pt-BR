@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -227,3 +227,5 @@ Consulte [Visão geral da administração do Target](/help/main/administrating-t
 ## Visual Experience Composer (VEC)
 
 Além da interface do usuário do [!DNL Target], você deve se familiarizar com a interface do VEC. Para obter mais informações, consulte [[!DNL Visual Experience Composer] opções](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

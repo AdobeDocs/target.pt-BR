@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -62,3 +62,5 @@ Cada atividade requer uma métrica de sucesso como meta. O objetivo é a ativida
 Definir uma meta não impede que você use outras métricas para avaliar os resultados do teste. No entanto, a meta identifica o que você deseja melhorar com o teste.
 
 Depois que um visitante conclui sua meta, ele não é mais incluído na atividade. Se o visitante entrar na atividade novamente após concluí-la, ele será contado como um novo visitante.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

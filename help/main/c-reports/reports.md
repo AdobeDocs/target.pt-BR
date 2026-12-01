@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -98,4 +98,6 @@ Além das informações gerais de relatórios neste tópico e seus subtópicos, 
 
 Você pode bloquear a contagem de visitantes de endereços IP específicos nos relatórios. Essa opção é útil, por exemplo, para bloquear dados de relatórios de seus visitantes internos.
 
-[Contate o Atendimento ao Cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para configurar filtros IP. Esta filtragem não se aplica ao usar o [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) como sua fonte de geração de relatórios.
+[Contate o Atendimento ao Cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) para configurar filtros IP. Esta filtragem não se aplica ao usar o [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) (A4T) como sua fonte de geração de relatórios.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

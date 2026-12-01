@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -59,3 +59,5 @@ Uma atividade de [!UICONTROL Direcionamento de experiência] permite direcionar 
 >[!VIDEO](https://video.tv.adobe.com/v/39861?captions=por_br)
 
 Após assistir ao vídeo, continue com [Criar uma atividade de Direcionamento de experiência](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

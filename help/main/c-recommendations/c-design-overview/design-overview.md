@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%
@@ -47,3 +47,5 @@ Os designs determinam:
 * Quantos itens são mostrados em uma recomendação
 * Como os itens são exibidos (em uma linha, coluna, grade ou tabela)
 * Se os visitantes veem somente o número especificado de itens ou podem rolar pelos vários itens
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-design-overview.md}}

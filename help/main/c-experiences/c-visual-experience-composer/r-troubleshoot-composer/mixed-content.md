@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -94,3 +94,5 @@ O [!DNL Edge] verifica se o conteúdo de uma página solicitada através de uma 
 1. Role para **[!UICONTROL Conteúdo não seguro]** e clique nele.
 1. Ao lado de **[!UICONTROL Permitir]**, clique em **[!UICONTROL Adicionar]**, insira o site no qual o conteúdo não seguro será permitido e clique em **[!UICONTROL Adicionar]**.
 1. Recarregue a página do VEC.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

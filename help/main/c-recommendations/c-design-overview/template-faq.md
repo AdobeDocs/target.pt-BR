@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 19%
@@ -84,3 +84,5 @@ Enviar um espaço sem quebra do JavaScript parece permitir. Os desenvolvedores e
 Sim. Para usar um script de perfil em um design do [!DNL Recommendations], insira `\${...}` ao redor do nome. Por exemplo, se o script de perfil for nomeado como `user.basket`, utilize-o como `\${user.basket}` no design. A barra invertida implica que o script de perfil não é renderizado pelo Velocity, portanto, nenhuma operação pode ser executada no script de perfil em um modelo do Velocity. O valor é impresso diretamente na página.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

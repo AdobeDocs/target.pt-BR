@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -159,3 +159,5 @@ Quando os resultados históricos do relatório devem ser retidos na mesma ativid
 1. Pause a atividade modificada (atividade 2) e troque as configurações e os critérios pela atividade original (atividade 1).
 1. Pré-visualize a atividade original (atividade 1) e confirme se os resultados foram os desejados.
 1. Reative a atividade original (atividade 1).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

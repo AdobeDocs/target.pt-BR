@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -98,3 +98,5 @@ Especificar uma experiência específica como controle fornece ao tráfego perso
 1. Continue na página **[!UICONTROL Metas e configurações]**.
 
 Quando a atividade estiver ativa, os relatórios compararão o tráfego personalizado com a experiência de controle selecionada. Revise as [considerações](#considerations) antes de alterar uma atividade online, pois algumas alterações redefinem automaticamente o controle para as experiências aleatoriamente enviadas.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

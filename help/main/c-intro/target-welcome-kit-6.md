@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -52,3 +52,5 @@ O bom de começar seu programa de otimização e personalização agora é que a
 | Recebimento de resultados negativos ou simples de uma atividade do [!DNL Target]. | Confirme se vale a pena testar a atividade. |
 | Não é difícil codificar a experiência vencedora. | Use os dados da atividade para mostrar o valor e obter adesão para a codificação permanente. |
 | Não compartilhar resultados além da equipe de testes. | Amplie as comunicações para incluir almoços e aprendizados, desenvolva um painel de programas e agende reuniões com as partes interessadas. |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

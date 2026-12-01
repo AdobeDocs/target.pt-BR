@@ -34,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -149,3 +149,5 @@ A próxima etapa é escolher a chave e a lógica de recomendação, que são a b
 A última etapa é aplicar as regras de negócios online, que aprimoram seus algoritmos com conhecimento de domínio e contexto atual, com base no que o visitante está fazendo em sua propriedade digital.
 
 ![Ilustração de regras de negócios online. Conteúdo: excluir filmes assistidos anteriormente, mostrar filmes do mesmo diretor e impulsionar filmes com o mesmo gênero. Produtos: exclua produtos esgotados, mostre itens com preço de US$ 5 a US$ 500 e impulsione itens da mesma marca.](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

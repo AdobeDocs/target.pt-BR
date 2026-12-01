@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -124,3 +124,4 @@ Use essas métricas para entender com que frequência os testes A/B estão sendo
 
 O gráfico **[!UICONTROL Atividades ao longo do tempo]** rastreia o número de atividades criadas, modificadas e publicadas no intervalo de tempo selecionado, para que você possa identificar tendências, picos ou períodos silenciosos no seu programa de experimentação.
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

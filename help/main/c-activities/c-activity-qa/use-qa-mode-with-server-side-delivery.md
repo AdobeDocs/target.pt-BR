@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%
@@ -87,3 +87,5 @@ A tabela a seguir descreve os parâmetros de uma solicitação do lado do servid
 | evaluateAsFalseAudienceIds | Lista de IDs | Lista vazia | Lista de IDs de público que são sempre avaliadas como falsas no escopo da solicitação [!DNL Target]. |
 | activityIndex | Número inteiro | Null. Não pode estar vazio. | O índice de atividade no token criptografado. Se `activityIndex` for nulo ou estiver fora dos limites das atividades no token, ele será ignorado. O índice começa com 1.<br>Regras de validação: pelo menos um índice de atividade é necessário e deve fazer referência a uma atividade especificada no token. |
 | experienceIndex | Número inteiro | Null | Quando especificado, seleciona uma experiência por índice na definição da atividade. Se não especificado ou fora dos limites, ele retorna à estratégia de seleção de experiência da atividade. O índice começa com 1.<br>Regras de validação: o valor pode ser nulo ou deve fazer referência a uma experiência na atividade. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}
