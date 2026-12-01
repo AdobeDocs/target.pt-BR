@@ -3,10 +3,10 @@ user-guide-title: Guia do profissional de negócios do Adobe Target
 breadcrumb-title: Guia do Target
 user-guide-description: Descubra como personalizar as experiências dos clientes em sites, aplicativos e redes sociais para aumentar a receita.
 feature-set: Target
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1314'
-ht-degree: 72%
+source-wordcount: '1334'
+ht-degree: 71%
 ---
 
 # Guia do profissional de negócios do Adobe Target {#using}
@@ -249,7 +249,10 @@ ht-degree: 72%
     + [Redirecionar para um URL](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [Criação de carrosséis que funcionam no Visual Experience Composer](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [Experience Composer baseado em formulário](c-experiences/form-experience-composer.md)
-  + [Aplicativo de página única (SPA) no Visual Experience Composer](c-experiences/spa-visual-experience-composer.md)
+  + Aplicativo de página única (SPA) no Visual Experience Composer {#spa-vec-group}
+    + [Introdução ao SPA Visual Experience Composer](c-experiences/spa-visual-experience-composer.md)
+    + [Implementar exibições para o SPA VEC](c-experiences/spa-implement-views.md)
+    + [Tópicos avançados do SPA VEC](c-experiences/spa-advanced-topics.md)
   + Ofertas {#offers}
     + [Introdução às ofertas](c-experiences/c-manage-content/manage-content.md)
     + [Criar uma pasta de ofertas](c-experiences/c-manage-content/create-content-folder.md)
@@ -331,4 +334,4 @@ ht-degree: 72%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + APIs do Target {#apis}
   + [Introdução aos SDKs e APIs do Adobe Target](/help/main/api/api-overview.md)
-+ [Recursos e informações de contato &#x200B;](cmp-resources-and-contact-information.md)
++ [Recursos e informações de contato ](cmp-resources-and-contact-information.md)
