@@ -151,4 +151,4 @@ Este vídeo demonstra os seguintes tópicos:
 * Entenda quando usar o **[!UICONTROL Experience Composer baseado em formulário]** em vez do **[!UICONTROL Visual Experience Composer]**.
 * Use refinamentos para direcionar um local.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507884?captions=por_br)
