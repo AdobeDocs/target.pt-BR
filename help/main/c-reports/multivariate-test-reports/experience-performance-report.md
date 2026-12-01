@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
@@ -51,4 +51,6 @@ Abaixo do gráfico, uma tabela mostra quantos participantes visualizaram cada ex
 
 Este vídeo mostra como criar um teste multivariado usando o fluxo de trabalho orientado de três etapas do Target. O relatório de Desempenho da experiência é descrito no começo às 8:20.
 
->[!VIDEO](https://video.tv.adobe.com/v/30985?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

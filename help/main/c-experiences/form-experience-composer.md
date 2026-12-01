@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -151,4 +151,6 @@ Este vídeo demonstra os seguintes tópicos:
 * Entenda quando usar o **[!UICONTROL Experience Composer baseado em formulário]** em vez do **[!UICONTROL Visual Experience Composer]**.
 * Use refinamentos para direcionar um local.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507884?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

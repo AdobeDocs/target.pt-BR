@@ -2,7 +2,7 @@
 keywords: critérios;algoritmo;vertical do setor;tipo de página;chave de recomendação;lógica de recomendação;lógica;intervalo de dados;janela de lookback;fonte de dados de comportamento;design parcial;recomendações de backup;regras de inclusão;ponderação de atributos;categoria atual;atributo personalizado;último item comprado;último item exibido;item mais exibido;item mais exibido;categoria favorita;popularidade;item exibido recentemente;última comprado;última exibido;mais exibido;favorito;exibido recentemente
 description: Saiba como criar critérios que controlam o conteúdo de suas atividades do [!DNL Recommendations] para mostrar as recomendações que são mais apropriadas para sua atividade.
 title: Como criar [!UICONTROL critérios] em [!DNL Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -285,3 +285,5 @@ Por exemplo, uma ponderação mais alta pode ser aplicada aos itens à venda par
 Quando terminar, clique em **[!UICONTROL Criar]**.
 
 Quando uma nova atividade **[!UICONTROL Recommendations]** é criada ou uma atividade existente é editada, a caixa de seleção **[!UICONTROL Salvar critérios para mais tarde]** é selecionada por padrão. Para impedir o uso dos critérios em outras atividades, desmarque a caixa de seleção antes de salvar.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: entidade; atributos de entidade, transmitir informações para o Recomendações, dados comportamentais, contador de dados, definir URL relativo, exibir nível de inventário, definir preço, definir margem de lucro, atributos personalizados
 description: Saiba como usar atributos de entidade para transmitir informações de produto ou conteúdo ao [!DNL Target] Recommendations.
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 title: Como usar atributos de entidade?
 feature: Recommendations
 role: Developer
@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1173'
 ht-degree: 28%
@@ -52,7 +52,7 @@ A maioria dos parâmetros predefinidos aceita apenas um único valor, enquanto o
 
 Em geral, a mbox de informações de exibição é semelhante ao seguinte exemplo se você estiver usando a at.js 1.*x* com `mboxCreate`. Todos os atributos de parâmetro de entidade fazem distinção entre maiúsculas e minúsculas.
 
-Se você estiver usando at.js 2.*x*, `mboxCreate` (como usado no exemplo a seguir) não será mais suportado. Para passar informações de produto ou conteúdo para [!DNL Recommendations] usando at.js 2.*x*, use [targetPageParams](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html){target=_blank}. Para ver um exemplo, consulte [Planejar e implementar o Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank}.
+Se você estiver usando at.js 2.*x*, `mboxCreate` (como usado no exemplo a seguir) não será mais suportado. Para passar informações de produto ou conteúdo para [!DNL Recommendations] usando at.js 2.*x*, use [targetPageParams](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html){target=_blank}. Para ver um exemplo, consulte [Planejar e implementar o Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 +++ Exemplo de uma mbox que passa atributos de entidade
 
@@ -184,3 +184,5 @@ Nos exemplos a seguir, a primeira chamada de mbox atualiza o catálogo e os dado
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4' )
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4', 'entity.event.detailsOnly=true' )
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-entity-attributes.md}}

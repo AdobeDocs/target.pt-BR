@@ -2,7 +2,7 @@
 keywords: recomendações;atividade de recomendações;critérios;algoritmo;chave de recomendação;chave personalizada;vertical do setor;varejo;comércio eletrônico;geração de clientes potenciais;b2b;serviços financeiros;mídia;publicação
 description: Saiba como usar os critérios no Adobe [!DNL Target] [!DNL Recommendations].
 title: Como faço para usar os critérios no [!DNL Target] Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Beginner, Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '743'
 ht-degree: 5%
@@ -110,3 +110,5 @@ Os detalhes do critério mostram como um critério é configurado e quais ativid
    >O recurso **[!UICONTROL Uso do Algoritmo]** tem suporte no momento apenas para atividades [!DNL Recommendations]. Este recurso não tem suporte atualmente para atividades de **[!UICONTROL Teste A/B]**, **[!UICONTROL Alocação automática]**, **[!UICONTROL Direcionamento automático]** e **[!UICONTROL Direcionamento de experiência]** (XT) que incluem [recomendações como uma oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
    ![Detalhes do critério com as seções Atributos e Detalhes e a seção Uso destacada](../assets/criteria_3.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-algorithms.md}}

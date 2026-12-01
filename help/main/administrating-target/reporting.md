@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
@@ -111,3 +111,5 @@ Permitir entradas numéricas para prioridades que variam de 0 a 999.
 Dependendo das configurações, a interface do usuário e as opções de Prioridade variam. É possível usar as configurações herdadas de Baixo, Médio ou Alto, ou pode habilitar as prioridades otimizadas de 0 a 999.
 
 A prioridade é usada se várias atividades forem atribuídas para o mesmo local com o mesmo público-alvo. Se duas ou mais atividades forem atribuídas ao local, a atividade com a maior prioridade é exibida.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

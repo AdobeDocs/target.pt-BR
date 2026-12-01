@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
@@ -106,3 +106,5 @@ As dicas a seguir ajudam a melhorar o desempenho, evitar problemas e corrigir pr
 * **Se o conjunto de relatórios não carregar quando você editar uma atividade que use métricas baseadas em [!DNL Analytics] (um ponteiro é exibido),** alterne as métricas para [!DNL Target] métricas e alterne novamente para as métricas baseadas em [!DNL Analytics]. Agora, o conjunto de relatórios deve ser carregado.
 
 * **Siga um teste MVT com um ou mais testes A/B** para determinar o melhor conteúdo possível para os resultados desejados. Depois que determinar quais localizações e conteúdo são mais úteis para ajudar a atingir suas metas, você poderá executar um teste A/B para refinar mais os resultados. Por exemplo, quando você souber quais locais são mais importantes, teste duas imagens específicas entre si ou compare o texto ou as cores de uma call to action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

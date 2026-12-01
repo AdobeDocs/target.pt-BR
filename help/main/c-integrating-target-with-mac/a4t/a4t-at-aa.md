@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1511'
 ht-degree: 6%
@@ -51,7 +51,7 @@ A integração A4T permite:
 * Use o recurso de bandit de vários braços do [Alocação automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) para direcionar tráfego para experiências vencedoras.
 * Use o algoritmo de aprendizado de máquina do conjunto de [Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md) para escolher a melhor experiência para cada visitante. O [!UICONTROL Direcionamento automático] escolhe a melhor experiência com base no perfil, comportamento e contexto de cada usuário, tudo isso ao usar uma métrica de meta [!DNL Adobe Analytics] e os recursos avançados de relatório e análise do [!DNL Adobe Analytics].
 
-Verifique se você implementou o [A4T para uso com atividades de Teste A/B e Direcionamento de experiência](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Se você usar `analyticsLogging = client_side`, também deverá passar o valor `sessionId` para [!DNL Analytics]. Para obter mais informações, consulte [Relatórios do Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=pt-BR){target=_blank} no *Guia do Desenvolvedor do Adobe Target*.
+Verifique se você implementou o [A4T para uso com atividades de Teste A/B e Direcionamento de experiência](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Se você usar `analyticsLogging = client_side`, também deverá passar o valor `sessionId` para [!DNL Analytics]. Para obter mais informações, consulte [Relatórios do Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} no *Guia do Desenvolvedor do Adobe Target*.
 
 Para começar:
 
@@ -151,7 +151,7 @@ Algumas limitações e observações se aplicam às atividades de [!UICONTROL Al
 ### Alocação automática {#aa}
 
 * **Frequência de Treinamento**: [!UICONTROL Alocação automática] modelos continuam a ser treinados a cada hora, como de costume.
-* **Modelos de Atribuição**: [!DNL Target] usa o modelo de atribuição padrão [!DNL Adobe Analytics] para as atividades [!UICONTROL &#x200B; de Alocação Automática] que usam o A4T.
+* **Modelos de Atribuição**: [!DNL Target] usa o modelo de atribuição padrão [!DNL Adobe Analytics] para as atividades [!UICONTROL  de Alocação Automática] que usam o A4T.
 * **Confiança**: a fórmula de confiança usada pelas atividades [!UICONTROL Alocação Automática] é diferente da fórmula mostrada por padrão no painel [!DNL Adobe Analytics] [!UICONTROL A4T]. [Conforme descrito aqui](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), a [!UICONTROL Alocação automática] usa intervalos de confiança mais conservadores do que as atividades [!UICONTROL Teste A/B] comuns. Esses níveis de confiança conservadores compensam avaliações repetidas (picos) nos dados. Como resultado, o relatório padrão em [!DNL Adobe Analytics] mostra intervalos de confiança mais estreitos em comparação aos intervalos que estão sendo usados pelo algoritmo [!UICONTROL Alocação automática]. No entanto, você pode determinar qual experiência é favorecida pelos algoritmos com base na experiência que tem mais visitantes únicos sendo enviados para ela.
 * **Status do vencedor**: atualmente, os emblemas [&quot;Ainda não há vencedor&quot; e &quot;Vencedor&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) não estão disponíveis no painel [!UICONTROL A4T] em [!DNL Analysis Workspace]. Essas medalhas também não estarão disponíveis se o mesmo relatório for visualizado em [!DNL Target]. Um selo de &quot;estrela&quot; vencedor mostrado em um relatório [!DNL Target] para uma atividade [!UICONTROL Alocação automática] usando A4T deve ser ignorado. Esta medalha reflete cálculos de confiança regulares, e não os cálculos usados por [!UICONTROL Alocação automática].
 
@@ -163,7 +163,7 @@ Algumas limitações e observações se aplicam às atividades de [!UICONTROL Al
 
 * Ao usar [!DNL Analytics] como fonte de dados para uma atividade de [!UICONTROL Direcionamento automático], as sessões terminarão após seis horas. As conversões que ocorrem após seis horas não são contadas.
 
-Para obter mais informações, consulte [Modelos de atribuição e janelas de pesquisa](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=pt-BR) no *Guia de Ferramentas do Analytics*.
+Para obter mais informações, consulte [Modelos de atribuição e janelas de pesquisa](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) no *Guia de Ferramentas do Analytics*.
 
 ## Tutoriais
 
@@ -182,3 +182,4 @@ Este tutorial o guiará pelas modificações recomendadas para analisar as ativi
 Para obter mais informações, consulte [Como configurar relatórios do A4T no Analysis Workspace para atividades de Direcionamento automático](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=pt-BR){target=_blank} em *Tutoriais do Adobe Target*.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

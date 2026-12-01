@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -101,3 +101,5 @@ As seguintes informações se aplicam à opção [!UICONTROL Download]:
 * Experiências sem dados associados não são registradas no relatório baixado.
 * Os públicos aplicados na interface do usuário de relatórios [!DNL Target] não são transferidos para o relatório de download.
 * Os relatórios gerados para download como arquivos .csv são inconsistentes se a atividade usar mais de uma métrica. O relatório que pode ser baixado é gerado somente com base nas configurações do relatório e considera o mesmo valor para qualquer outra métrica usada. A fonte da verdade é sempre o relatório exibido na interface do usuário do [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

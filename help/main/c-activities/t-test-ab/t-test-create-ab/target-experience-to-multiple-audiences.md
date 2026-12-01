@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -71,3 +71,5 @@ Para configurar as versões específicas da região:
 * Escolha públicos-alvo mutuamente exclusivos. Se um visitante se qualificar para mais de um público-alvo, o conteúdo de todos esses públicos-alvo será retornado e o conteúdo do público listado por último será exibido na página. Isso se aplica às atividades criadas no VEC.
 * Os públicos-alvo de entrada de atividade definidos no diagrama são combinados com os públicos-alvo de experiência usando uma condição AND. Para entrar na atividade, um visitante deve se qualificar para o público-alvo da atividade e para um dos públicos-alvo da experiência.
 * Adicione os mesmos públicos-alvo como segmentos para relatórios. Isso ajuda a observar os resultados do teste no alto nível da experiência A versus B e no nível inferior da experiência A versus B somente para &quot;idioma do navegador ja_JP&quot;. Isso funciona somente para relatórios baseados em [!DNL Target], não para relatórios baseados em [!DNL Analytics].
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

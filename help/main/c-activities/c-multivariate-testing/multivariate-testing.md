@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 25%
@@ -99,7 +99,7 @@ Este vídeo de visão geral explica os tipos de atividades disponíveis em [!DNL
 * Selecione o tipo de atividade apropriado para atingir suas metas.
 * Descreva o fluxo de trabalho guiado de três etapas que se aplica a todos os tipos de atividade.
 
->[!VIDEO](https://video.tv.adobe.com/v/31290?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 ### Criando Testes Multivariados (9:25) ![Selo do tutorial](/help/main/assets/tutorial.png)
 
@@ -108,4 +108,6 @@ Este vídeo explica como entender, planejar e criar um teste multivariado usando
 * Definir e projetar um teste multivariado.
 * Criar um teste multivariado.
 
->[!VIDEO](https://video.tv.adobe.com/v/30985?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

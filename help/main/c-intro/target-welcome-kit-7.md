@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1754'
 ht-degree: 69%
@@ -129,3 +129,5 @@ Os resultados da atividade geralmente fornecem insights das ações que você de
 ## Abrir o [!DNL Target], criar e iniciar a atividade
 
 Você preencheu o Planejador de atividades. Agora é hora de entrar na solução e criar sua atividade. O [!DNL Target] facilita a modificação da sua página da Web no [!UICONTROL Visual Experience Composer].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

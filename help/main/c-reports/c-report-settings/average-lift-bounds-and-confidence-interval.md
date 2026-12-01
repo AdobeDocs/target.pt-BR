@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -123,3 +123,5 @@ Em certos casos, [!DNL Target] não exibe limites de aumento:
 
 * Para qualquer atividade, quando o número total de visitas ou visitantes for menor que 30.
 * Para atividades de [!UICONTROL Alocação automática], nenhum limite de aumento é exibido até que uma experiência tenha atingido 60% de confiança.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

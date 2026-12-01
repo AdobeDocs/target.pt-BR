@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -80,3 +80,5 @@ O [modelo de experiência do Lightbox](https://github.com/Adobe-Marketing-Cloud/
 O [modelo de experiência de Faixa](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon) é uma faixa de opções de 100% de largura inserida na parte superior da página da Web. Normalmente, é usado para indicar uma promoção rápida, frete grátis, um evento de segurança ou meteorológico, ou outro anúncio importante.
 
 ![Modelo de Faixa de Opções: uma faixa de opções de largura total na parte superior da página com o texto Consulte a promoção que estamos executando](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

@@ -2,7 +2,7 @@
 keywords: design de recomendações, criar design, copiar design
 description: Saiba como criar um design do [!DNL Target Recommendations] usando um design padrão ou criando um design personalizado para melhor se ajustar ao layout de uma página.
 title: Criar um design
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 11%
@@ -309,3 +309,4 @@ Informações adicionais também podem ser enviadas na resposta. O código a seg
 
 +++
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-create-design.md}}

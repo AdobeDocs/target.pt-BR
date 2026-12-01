@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '412'
 ht-degree: 35%
@@ -68,3 +68,5 @@ Considere o seguinte ao trabalhar com os [!UICONTROL Fragmentos de experiência]
 [!DNL Adobe Experience Manager] [!UICONTROL Fragmentos de experiência] e [!UICONTROL Fragmentos de conteúdo] podem parecer semelhantes na superfície, mas cada tipo de fragmento desempenha funções principais em casos de uso diferentes.
 
 Para obter mais informações sobre como os [!UICONTROL Fragmentos de experiência] e os [!UICONTROL Fragmentos de conteúdo] são semelhantes, diferentes e quando e como usar cada um, consulte [Entender sobre os [!UICONTROL Fragmentos de conteúdo] e os [!UICONTROL Fragmentos de experiência]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=pt-BR){target=_blank} no [guia de vídeos e tutoriais do AEM Sites](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/overview.html?lang=pt-BR){target=_blank}.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

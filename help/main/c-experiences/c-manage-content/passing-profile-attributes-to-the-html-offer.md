@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -99,3 +99,5 @@ Você também pode utilizar valores escape e unescape para serem exibidos. Se o 
 Para parâmetros de oferta (offer.name, offer.id) usados no conteúdo de uma oferta:
 
 Se essa oferta for uma das várias ofertas definidas em uma experiência, o valor da última oferta adicionada preencherá o valor do parâmetro. Ou seja, esses parâmetros são avaliados no nível da experiência.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

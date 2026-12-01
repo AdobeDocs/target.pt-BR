@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -103,3 +103,5 @@ Para minimizar esses hits &quot;órfãos&quot;, você pode criar um [conjunto de
 ## O que isso significa para meus [!DNL Target] relatórios? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Quando essa alteração ocorrer, você poderá observar uma redução em novos visitantes e visitas para testes ao vivo, pois o [!DNL Adobe] não processará os dados parciais de entrada. Conversões e hits a outras métricas [!DNL Analytics] não serão alterados.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -143,7 +143,7 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 ## Atualizações para [!DNL iPad] e [!DNL iPhone] nos atributos de público-alvo [!UICONTROL Navegador] (30 de abril de 2024) {#updates}
 
@@ -230,3 +230,5 @@ Se você usar `user.browserType` em públicos-alvo [!DNL Target Classic] herdado
   Com:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

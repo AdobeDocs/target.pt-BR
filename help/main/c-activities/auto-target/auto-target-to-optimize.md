@@ -2,7 +2,7 @@
 keywords: direcionamento automático;direcionamento;alocação de tráfego;perguntas frequentes;faq;solução de problemas;solucionar problemas
 description: Saiba como uma atividade de [!UICONTROL Direcionamento automático] fornece a experiência mais personalizada para cada visitante com base nos perfis dos clientes e no comportamento de visitantes semelhantes.
 title: O Que É Uma Atividade De [!UICONTROL Direcionamento Automático]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -170,3 +170,5 @@ As seguintes regras básicas ajudam a entender os requisitos de tráfego:
 **[!UICONTROL Direcionamento automático]** também fornece uma extensa estrutura de testes online. O multi-armed bandit faz parte de uma estrutura maior de testes online que permite que cientistas e pesquisadores de dados do [!DNL Adobe] entendam os benefícios de suas melhorias contínuas nas condições do mundo real. Futuramente, este aparelho de teste permitirá que o [!DNL Adobe] abra sua plataforma de aprendizado de máquina para clientes com alto conhecimento de dados, para que eles possam trazer seus próprios modelos para aumentar os modelos [!DNL Target].
 
 Para obter mais informações sobre relatórios, consulte [Relatórios e Direcionamento automático](/help/main/c-activities/auto-target/reporting-and-auto-target.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

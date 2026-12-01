@@ -2,7 +2,7 @@
 keywords: experiência; controle; personalização automatizada; direcionamento automático
 description: Saiba como selecionar uma experiência para ser usada como controle ao criar uma atividade do [!UICONTROL Automated Personalization] (AP) ou do [!UICONTROL Direcionamento automático] no [!DNL Adobe Target].
 title: Como posso usar uma experiência específica como controle em uma atividade do [!UICONTROL Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Automated Personalization, Auto-Target
 role: User
 level: Intermediate, Experienced
@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -81,7 +81,7 @@ Lembre-se dos seguintes pontos ao usar uma experiência específica como control
 
 Especificar uma experiência específica como controle fornece ao tráfego personalizado uma experiência conhecida para ser comparada, como sua experiência padrão atual, nos relatórios da atividade.
 
-1. Ao criar ou editar uma atividade de [**[!UICONTROL Automated Personalization &#x200B;]**](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) ou uma atividade de [**[!UICONTROL Direcionamento automático]**](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity), configure as experiências conforme desejado.
+1. Ao criar ou editar uma atividade de [**[!UICONTROL Automated Personalization ]**](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) ou uma atividade de [**[!UICONTROL Direcionamento automático]**](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity), configure as experiências conforme desejado.
 
 1. Na página **[!UICONTROL Direcionamento]** (etapa 2 do fluxo de trabalho guiado de três etapas), clique na experiência de controle para exibir as opções de **[!UICONTROL Controle]** no painel direito.
 
@@ -98,3 +98,5 @@ Especificar uma experiência específica como controle fornece ao tráfego perso
 1. Continue na página **[!UICONTROL Metas e configurações]**.
 
 Quando a atividade estiver ativa, os relatórios compararão o tráfego personalizado com a experiência de controle selecionada. Revise as [considerações](#considerations) antes de alterar uma atividade online, pois algumas alterações redefinem automaticamente o controle para as experiências aleatoriamente enviadas.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

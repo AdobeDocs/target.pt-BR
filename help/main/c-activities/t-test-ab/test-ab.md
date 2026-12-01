@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%
@@ -73,3 +73,5 @@ Para obter mais informações sobre qual dessas **[!UICONTROL atividades de Test
 >[!NOTE]
 >
 >Você pode incluir recomendações nas atividades de **[!UICONTROL Teste A/B]**, **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]** (e **[!UICONTROL Direcionamento de experiência]** (XT)). Para obter mais informações, consulte [Recomendações como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

@@ -2,7 +2,7 @@
 keywords: criar recomendações, atividade do recommendations, novas recomendações, visão geral do recommendations
 description: Saiba como usar o [!DNL Target] [!UICONTROL Visual Experience Composer] (VEC) para criar uma atividade [!DNL Recommendations].
 title: Criar uma atividade [!DNL Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -55,7 +55,7 @@ O URL da atividade e o local definem a página e a área dessa página onde as r
 
 1. Especifique o URL da atividade e clique em **[!UICONTROL Criar]**.
 
-   O URL da atividade é a página onde as recomendações são exibidas. [!DNL Target] não diferencia os protocolos de URL ([!DNL https] e [!DNL http]), portanto `http://www.adobe.com/br` e `https://www.adobe.com/br` são correspondentes.
+   O URL da atividade é a página onde as recomendações são exibidas. [!DNL Target] não diferencia os protocolos de URL ([!DNL https] e [!DNL http]), portanto `http://www.adobe.com` e `https://www.adobe.com` são correspondentes.
 
    O VEC é aberto e mostra a página.
 
@@ -103,7 +103,7 @@ Os critérios determinam quais itens são recomendados e como são escolhidos pa
 
    >[!NOTE]
    >
-   >Nem todos os critérios são executados corretamente em cada página. Para que as recomendações do item atual ou da categoria atual sejam compatíveis, a página ou mbox deve passar em `entity.id` ou `entity.categoryId`. É melhor mostrar apenas critérios compatíveis. Para disponibilizar critérios incompatíveis para a atividade, desmarque a caixa de seleção **[!UICONTROL Compatível]**. Esta caixa de seleção pode não ser exibida, dependendo da configuração **[!UICONTROL Administração]** > **[!UICONTROL Recomendações]** > **[!UICONTROL Critérios de Filtro Incompatíveis]**. Para obter mais informações, consulte [Configurações](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank}.
+   >Nem todos os critérios são executados corretamente em cada página. Para que as recomendações do item atual ou da categoria atual sejam compatíveis, a página ou mbox deve passar em `entity.id` ou `entity.categoryId`. É melhor mostrar apenas critérios compatíveis. Para disponibilizar critérios incompatíveis para a atividade, desmarque a caixa de seleção **[!UICONTROL Compatível]**. Esta caixa de seleção pode não ser exibida, dependendo da configuração **[!UICONTROL Administração]** > **[!UICONTROL Recomendações]** > **[!UICONTROL Critérios de Filtro Incompatíveis]**. Para obter mais informações, consulte [Configurações](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 1. Opcionalmente, localize ou crie critérios:
 
@@ -178,4 +178,6 @@ Duas páginas adicionais estão disponíveis na atividade:
 
 ## Vídeo de treinamento: criar uma atividade do Recommendations (7:15) ![Selo do tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33964?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/27688)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}

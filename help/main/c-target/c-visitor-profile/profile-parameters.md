@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -303,4 +303,6 @@ Esse vídeo inclui informações sobre o uso e a criação de scripts de perfil.
 * Use o menu Token disponível para acessar as opções disponíveis
 * Ative e desative os scripts de perfil
 
->[!VIDEO](https://video.tv.adobe.com/v/3507911?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

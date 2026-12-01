@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%
@@ -37,7 +37,7 @@ O **[!UICONTROL Avaliador de Tráfego]** prevê o tamanho de amostra necessário
 
 * **95% de confiança.** Essa estatística significa que a chance de relatar um falso positivo se não houver aumento real é de 5% (100% - nível de confiança).
 * **80% de potência estatística.** Essa estatística significa que o teste tem uma probabilidade de 80% de detectar um aumento real de 25% ou mais.
-* **Aumento mínimo confiável detectável de &lbrace;25%.** [!DNL Target] calcula a quantidade de tráfego necessária para ter 80% de chance de detectar um aumento real de 25% ou mais.
+* **Aumento mínimo confiável detectável de {25%.** [!DNL Target] calcula a quantidade de tráfego necessária para ter 80% de chance de detectar um aumento real de 25% ou mais.
 
 O teste usa a correção de Bonferroni para corrigir para várias comparações. Esse método é conhecido por ser conservador, pois é balanceado pela aplicação de uma elevação mínima detectável confiável grande.
 
@@ -74,3 +74,5 @@ Enquanto você cria um **[!UICONTROL Teste multivariado]**, o **[!UICONTROL Aval
    * Aumente a duração do teste.
 
 1. Ajuste os números até que o **[!UICONTROL Avaliador de tráfego]** indique que você tem tráfego suficiente e, em seguida, crie seu teste adequadamente.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}

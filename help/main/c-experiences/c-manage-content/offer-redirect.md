@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1191'
 ht-degree: 24%
@@ -132,3 +132,5 @@ O [!DNL Adobe Target] [!UICONTROL Experience Composer baseado em formulário] é
 1. Clique na lista suspensa **[!UICONTROL Conteúdo]**, clique no ícone **[!UICONTROL Lista]** ( ![Lista](/help/main/assets/icons/MoreSmallList.svg) ) e clique em **[!UICONTROL Alterar oferta de redirecionamento]**.
 1. Selecione a oferta de redirecionamento desejada na caixa de diálogo [!UICONTROL Selecionar oferta de redirecionamento] e clique em **[!UICONTROL Adicionar]**.
 1. Termine configurando a atividade.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

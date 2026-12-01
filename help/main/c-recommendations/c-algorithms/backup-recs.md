@@ -2,7 +2,7 @@
 keywords: recomendação, backup, fazer o back up
 description: Saiba como usar recomendações de backup no Adobe [!DNL Target Recommendations].
 title: Usar uma recomendação de backup
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -64,3 +64,5 @@ As recomendações de backup são ativadas por padrão e preenchem os slots extr
 O uso de recomendações de backup geralmente faz parte da discussão com a equipe de implementação durante a configuração inicial. Para alterar a configuração de recomendação de backup após a implementação, entre em contato com o gerente da conta.
 
 Quando a **[!UICONTROL Renderização de Design Parcial]** (consulte [Conteúdo de Backup](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) não está habilitada e o design não pode ser preenchido, as recomendações de backup (quando habilitadas) ou o conteúdo padrão são exibidos.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

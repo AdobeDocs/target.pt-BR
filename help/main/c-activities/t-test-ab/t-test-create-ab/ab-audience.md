@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -90,3 +90,5 @@ O público-alvo controla quem vê sua atividade. Somente os visitantes que corre
 >[!NOTE]
 >
 >Os públicos-alvo são importados automaticamente em segundo plano quando você abre a lista **[!UICONTROL Público-alvo]** e os públicos importados foram criados há mais de 10 minutos.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}

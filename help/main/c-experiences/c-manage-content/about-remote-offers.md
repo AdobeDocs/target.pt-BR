@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -180,3 +180,5 @@ A matriz de seleção de oferta remota ajuda você a decidir qual tipo de oferta
 | As ofertas podem incluir JavaScript | Sim | Sim |
 | URL de oferta | Absoluto ou Relativo | Relativo |
 | Computador solicitante | Servidores da Adobe | O computador do visitante, que armazena os cookies do visitante |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

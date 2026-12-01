@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -367,3 +367,5 @@ A ID da sessão pode ser qualquer string imprimível, exceto um espaço, um pont
 * **Limite recomendado**: 2.500 caracteres por valor de regra de direcionamento.
 * **Limite recomendado**: 50.000 valores únicos por público-alvo nas regras de direcionamento.
 * **Limite recomendado**: 100.000 valores únicos de regras de direcionamento por atividade.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

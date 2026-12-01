@@ -2,7 +2,7 @@
 keywords: fonte de dados comportamentais;análises;recomendações;critérios;variáveis do produto
 description: Saiba como usar [!DNL Adobe Analytics] como a fonte de dados comportamentais em [!DNL Target Recommendations].
 title: Usar o Adobe Analytics com o Recomendações
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '736'
 ht-degree: 1%
@@ -66,7 +66,7 @@ Implemente variáveis de produto em [!DNL Analytics] com os atributos necessári
 >
 >Se for um site de conteúdo, as respectivas partes de conteúdo deverão ser tratadas como &quot;produtos&quot; e os atributos associados desse conteúdo deverão ser passados como atributos. Esses atributos podem incluir nome do autor, data de publicação, título do conteúdo, mês de lançamento e assim por diante. A empresa deve decidir a granularidade do nível de categoria ou dos tipos de categoria com base nos requisitos do caso de uso.
 
-Para obter mais detalhes sobre como configurar variáveis de produto, consulte [produtos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=pt-BR) no guia *Implementar o Adobe Analytics*. Algumas das observações nessa documentação, por exemplo, sobre Categoria, exigem o julgamento da equipe que a implanta. É recomendável consultar [!DNL Adobe] antes desta atividade.
+Para obter mais detalhes sobre como configurar variáveis de produto, consulte [produtos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html) no guia *Implementar o Adobe Analytics*. Algumas das observações nessa documentação, por exemplo, sobre Categoria, exigem o julgamento da equipe que a implanta. É recomendável consultar [!DNL Adobe] antes desta atividade.
 
 ### Considerações {#considerations}
 
@@ -102,3 +102,5 @@ As variáveis de produto são mapeadas em [!DNL Target] para fornecer um forneci
 1. Clique em **[!UICONTROL Salvar]**.
 
 Para obter mais informações sobre como criar um feed, consulte [Criar um feed](/help/main/c-recommendations/c-products/feeds.md#steps).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-adobe-analytics-with-recommendations.md}}

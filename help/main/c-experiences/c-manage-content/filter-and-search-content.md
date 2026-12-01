@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '281'
 ht-degree: 0%
@@ -63,3 +63,5 @@ Pesquisar ativos por palavras-chave na biblioteca [!UICONTROL Ofertas] em [!DNL 
    * **[!UICONTROL Pontuação de Uso]**: [!UICONTROL Mínimo] a [!UICONTROL Máximo].
    * **[!UICONTROL Pontuação de Impressão]**: [!UICONTROL Mínimo] a [!UICONTROL Máximo].
    * **[!UICONTROL Pontuação de Cliques]**: [!UICONTROL Mínimo] a [!UICONTROL Máximo].
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

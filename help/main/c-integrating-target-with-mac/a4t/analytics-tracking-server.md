@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%
@@ -48,7 +48,7 @@ O depurador deve ser exibido em uma página onde a atividade é entregue para ga
 
 1. Na página em que você está criando sua atividade, abra o [!DNL Adobe Experience Platform Debugger].
 
-   Se você não tiver instalado o depurador, consulte [visão geral do Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=pt-BR).
+   Se você não tiver instalado o depurador, consulte [visão geral do Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
 
 1. Clique em **[!UICONTROL Analytics]** no menu de navegação esquerdo.
 
@@ -95,3 +95,5 @@ As Ferramentas do desenvolvedor devem ser visualizadas em uma página onde a ati
    >[!NOTE]
    >
    >Selecione [!UICONTROL Analytics como Source de Relatórios] para sua atividade para que o campo [!UICONTROL Servidor de Rastreamento] fique disponível.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

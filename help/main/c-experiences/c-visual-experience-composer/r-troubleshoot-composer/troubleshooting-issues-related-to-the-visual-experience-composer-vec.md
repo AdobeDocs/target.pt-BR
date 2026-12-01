@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -66,7 +66,7 @@ A seguinte mensagem de erro pode ser exibida no console:
 
 ![Mensagem de erro do console do navegador informando que a página foi recusada para exibição em um quadro porque X-Frame-Options está definido como SAMEORIGIN](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/console_error_message.jpg)
 
-Quando nenhum dos compositores funciona, uma extensão de navegador que substitui o cabeçalho X-Frame-Options do site, como [!DNL Requestly] ([!DNL Chrome] ou [!DNL Firefox]) ou Modificar Cabeçalhos de Resposta ([!DNL Firefox]), permite que o site seja carregado em iFrames e habilita o VEC. Quando não for possível usar extensões de navegador, use o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md). A extensão [[!DNL Adobe Target] **[!UICONTROL Auxiliar de Edição Visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) para [!DNL Google Chrome] também pode ser usada, além dos procedimentos a seguir.
+Quando nenhum dos compositores funciona, uma extensão de navegador que substitui o cabeçalho X-Frame-Options do site, como [!DNL Requestly] ([!DNL Chrome] ou [!DNL Firefox]) ou Modificar Cabeçalhos de Resposta ([!DNL Firefox]), permite que o site seja carregado em iFrames e habilita o VEC. Quando não for possível usar extensões de navegador, use o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md). A extensão [[!DNL Adobe Target] **[!UICONTROL Auxiliar de Edição Visual ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) para [!DNL Google Chrome] também pode ser usada, além dos procedimentos a seguir.
 
 >[!NOTE]
 >
@@ -132,7 +132,7 @@ A página agora deve carregar rapidamente no **[!UICONTROL Visual Experience Com
 
 Verifique as seguintes causas:
 
-* **Versão da extensão:** a versão mais recente da [[!DNL Adobe Experience Cloud] **[!UICONTROL extensão Auxiliar de Edição Visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) fornece a melhor compatibilidade com o VEC. Para verificar a versão instalada, vá para&#x200B;**[!UICONTROL &#x200B; Extensões &#x200B;]**>**[!UICONTROL &#x200B; Gerenciar Extensões &#x200B;]**&#x200B;e clique em&#x200B;**[!UICONTROL &#x200B; Detalhes &#x200B;]**.
+* **Versão da extensão:** a versão mais recente da [[!DNL Adobe Experience Cloud] **[!UICONTROL extensão Auxiliar de Edição Visual ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) fornece a melhor compatibilidade com o VEC. Para verificar a versão instalada, vá para**[!UICONTROL  Extensões ]**>**[!UICONTROL  Gerenciar Extensões ]**e clique em**[!UICONTROL  Detalhes ]**.
 * **Bibliotecas de criação:** o VEC precisa de bibliotecas de criação para modificar a página da Web. Eles são incorporados à biblioteca da at.js, que a extensão baixa dos servidores do [!DNL Adobe] sempre que o VEC é usado, independentemente de a at.js ou o [!DNL Adobe Experience Platform Web SDK] já estar ou não na página. Verifique se os cabeçalhos at.js configurados em **[!UICONTROL Administração]** > **[!UICONTROL Implementação]** não contêm alterações inválidas.
 * **Solicitações bloqueadas:** a página não deve bloquear as solicitações obrigatórias para carregamento quando estiver incorporada em um iFrame. Esse bloqueio inclui `frame-ancestors` diretivas CSP, código JavaScript personalizado no site, tags meta HTML e o cabeçalho `x-frame-options`.
 * **Nomes de arquivos reservados:** o JavaScript da página não deve interferir nas bibliotecas de criação. Não use ou inclua arquivos com os seguintes nomes reservados:
@@ -167,3 +167,5 @@ Use a nova [extensão Auxiliar de Edição Visual](/help/main/c-experiences/c-vi
 Verifique se algum arquivo CSS afeta a visibilidade enquanto a página é carregada no editor. Por exemplo, a propriedade `overflow: hidden` no corpo da página pode causar problemas de rolagem ou acionar eventos de clique que interferem no menu de criação.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

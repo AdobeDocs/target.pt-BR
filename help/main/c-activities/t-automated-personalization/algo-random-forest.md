@@ -2,7 +2,7 @@
 keywords: floresta aleatória;árvore de decisão;ap;Automated Personalization
 description: Saiba como o [!DNL Adobe Target] usa o algoritmo Random Forest nas atividades [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Direcionamento automático].
 title: Como o [!DNL Target] usa o algoritmo Random Forest?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Automated Personalization
 role: User
 level: Experienced
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -100,3 +100,5 @@ Antes de os dados passarem pelo algoritmo de personalização, eles passam por u
 Depois que [!DNL Target] criar os modelos de personalização, você enfrentará uma compensação para futuros visitantes da sua atividade. Você pode personalizar todo o tráfego com base no modelo atual ou continuar a aprender com novos visitantes apresentando ofertas aleatórias a eles. O algoritmo de personalização deve sempre conhecer as novas tendências em seus visitantes, enquanto personaliza a maior parte do tráfego. O bandit multi-armado é como o [!DNL Target] atende a essa meta: ele garante que o modelo sempre &quot;gasta&quot; uma pequena fração de tráfego para continuar a aprender ao longo da vida da atividade e para evitar a exploração excessiva de tendências aprendidas anteriormente.
 
 No mundo da ciência de dados, o problema do bandido multi-armado é um exemplo clássico do dilema exploração versus exploração, no qual é dada uma coleção de bandidos armados, cada um com uma probabilidade de recompensa desconhecida. A ideia principal é desenvolver uma estratégia que resulte no braço com a maior probabilidade de sucesso sendo jogado, de modo que a recompensa total obtida seja maximizada. O multi-armed bandit é usado no sistema para pontuação online após a construção dos modelos online. Esse processo ajuda no aprendizado online durante a exploração. O algoritmo multi-armed atual é um algoritmo epsilon (ε) greedy. Neste algoritmo, com probabilidade 1 - ε, o melhor braço é escolhido. Com probabilidade ε, qualquer outro braço é escolhido aleatoriamente.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

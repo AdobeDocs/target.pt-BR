@@ -2,7 +2,7 @@
 keywords: Recomendações, algoritmos do recommendations, atividade do recommendations, recommendations classic
 description: Examine as informações para ajudar você a entender as diferenças entre as atividades herdadas do Recommendations Classic e do Recommendations no [!DNL Target] Premium.
 title: Qual é a diferença entre o Recommendations Classic e o Recommendations no [!DNL Target] Premium?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -91,3 +91,4 @@ As recomendações podem ser visualizadas depois de configuradas e quaisquer alt
 
 No [!DNL Target], o [!DNL Recommendations] fornece relatórios aprimorados que aproveitam os recursos do [!DNL Target] e do [!DNL Experience Cloud]. Em vez de mostrar apenas o aumento que [!DNL Recommendations] fornece em comparação aos resultados sem ele, os relatórios mostram informações completas sobre a atividade [!DNL Recommendations].
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

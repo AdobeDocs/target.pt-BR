@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%
@@ -89,3 +89,5 @@ Depois de adicionar o bookmarklet que corresponde à versão do at.js no navegad
 1. Abra qualquer página do site enquanto estiver no modo de QA.
 1. Clique no bookmarklet na barra de favoritos do seu navegador.
 1. Carregar uma página do site. O [!DNL Target] libera a sessão do modo de QA, e o site é exibido como para um visitante típico.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

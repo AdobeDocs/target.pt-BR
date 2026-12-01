@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 16%
@@ -164,3 +164,5 @@ Escolha o comportamento desejado:
 * Uma vez por participante
 * Em todas as impressões (excluindo atualizações de página)
 * Em todas as impressões
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

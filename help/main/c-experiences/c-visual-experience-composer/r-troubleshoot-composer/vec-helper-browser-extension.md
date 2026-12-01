@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -120,3 +120,5 @@ A instalação da extensão no [!DNL Chrome] permite carregar sites de maneira c
   * Falha ao carregar um site no VEC. A mensagem sugere instalar a extensão de navegador VEC Helper.
   * A at.js ainda não está implementada no site. A mensagem sugere instalar a extensão.
   * A extensão é ativada e habilita o carregamento. As mensagens são exibidas quando a extensão injeta a biblioteca at.js, se necessário, ou ajuda a abrir o site de forma confiável no VEC.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

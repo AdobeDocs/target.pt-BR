@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -79,4 +79,6 @@ Para obter mais informações, consulte [Métodos para obter dados no Target](ht
 
 Assista ao vídeo a seguir para obter mais informações e um cenário no qual seja possível usar esse recurso:
 
->[!VIDEO](https://video.tv.adobe.com/v/30849?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

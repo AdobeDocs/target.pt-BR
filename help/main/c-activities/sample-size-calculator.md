@@ -6,7 +6,7 @@ feature: Activities
 role: User
 level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -165,7 +165,7 @@ Estime as entradas de planejamento para uma atividade A/B que depende dos dados 
 
    * **[!UICONTROL Variação]**: a extensão dos valores de métrica. Uma taxa de click-through geralmente tem baixa variação, a receita por usuário pode ser muito maior. Se não tiver certeza, deixe o valor padrão em 1.
 
-     Saiba como calcular uma **[!UICONTROL Variação]** na [documentação do Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
+     Saiba como calcular uma **[!UICONTROL Variação]** na [documentação do Analytics](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -182,3 +182,5 @@ O painel **[!UICONTROL Resultado]** exibe a estimativa depois que você conclui 
 ![](assets/calculator-cja-analytics-4.png)
 
 A calculadora fornece uma estimativa para planejar um experimento. Use o resultado junto com o design do experimento, o tráfego esperado, o desempenho da linha de base e os requisitos estatísticos ao decidir por quanto tempo executar a atividade.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

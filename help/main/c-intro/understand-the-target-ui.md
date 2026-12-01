@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -74,7 +74,7 @@ Para obter mais informações, consulte [Habilidades de colega de trabalho para 
 
 Clicar no ícone da [!UICONTROL Ajuda] ( ![ícone da Ajuda](/help/main/assets/icons/HelpOutline.svg) ) permite acessar informações, vídeos, blogs e muito mais para ajudar você a usar o [!DNL Target] com mais eficiência. Você pode criar um tíquete de suporte, encontrar números de telefone de suporte, fazer perguntas pelo Twitter ou fornecer feedback sobre o [!DNL Target] para deixar seus comentários.[!DNL Target]
 
-![Ajuda &#x200B;](/help/main/c-intro/assets/help.png)
+![Ajuda ](/help/main/c-intro/assets/help.png)
 
 ### Solicitações, notificações e anúncios {#notifications-announcements}
 
@@ -227,3 +227,5 @@ Consulte [Visão geral da administração do Target](/help/main/administrating-t
 ## Visual Experience Composer (VEC)
 
 Além da interface do usuário do [!DNL Target], você deve se familiarizar com a interface do VEC. Para obter mais informações, consulte [[!DNL Visual Experience Composer] opções](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

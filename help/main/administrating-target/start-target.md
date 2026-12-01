@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -43,7 +43,7 @@ Conclua estas etapas depois de receber um convite para ingressar em [!DNL Adobe 
 
 Um administrador do sistema no [!DNL Adobe Admin Console] deve adicioná-lo como usuário no [!DNL Target], convidando-o para entrar. O administrador também deve adicionar você a um ou mais perfis de produto com função específica (grupos de usuários). Ambas as tarefas foram concluídas no [Adobe Admin Console](https://adminconsole.adobe.com).
 
-Para obter uma orientação passo a passo, consulte [Saiba como gerenciar usuários e perfis de produto](https://helpx.adobe.com/br/enterprise/using/users.html) na documentação do Adobe Enterprise.
+Para obter uma orientação passo a passo, consulte [Saiba como gerenciar usuários e perfis de produto](https://helpx.adobe.com/enterprise/using/users.html) na documentação do Adobe Enterprise.
 
 Depois que o administrador concluir essas etapas, você receberá um email de convite.
 
@@ -94,3 +94,5 @@ Você pode então configurar usuários para [!DNL Target Standard] ou [!DNL Targ
 **Em 22 de abril de 2025**: somente administradores de [!UICONTROL Produtos] e [!UICONTROL Soluções] podem atualizar configurações nas seções de [[!UICONTROL Administração]](/help/main/administrating-target/administrating-target.md), independentemente de suas funções nos espaços de trabalho do [!DNL Target]. Os usuários sem esta permissão têm acesso somente leitura às seções [!UICONTROL Administração].
 
 Essa alteração melhora o controle organizacional sobre a configuração da instância [!DNL Target] e ajuda a evitar atualizações acidentais que poderiam afetar a entrega da atividade nas equipes de teste e personalização.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

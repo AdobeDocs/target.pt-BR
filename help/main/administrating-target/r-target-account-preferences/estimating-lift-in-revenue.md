@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%
@@ -63,3 +63,5 @@ O aumento estimado no campo de receita será mostrado como &quot;---&quot; nas s
 Ao configurar as metas de uma atividade, o campo Valor estimado fornece um valor para sua meta. Este valor permite que o Target calcule o aumento estimado da receita. Este campo é opcional, mas a receita incremental para qualquer métrica que não seja de receita não pode ser calculada sem ele. O tipo de dados é a moeda. Este campo é exibido progressivamente depois que o usuário indica a ação realizada para satisfazer o objetivo.
 
 A receita estimada se 100% dos visitantes visualizarem a experiência vencedora será mostrada na parte superior dos relatórios do Target.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

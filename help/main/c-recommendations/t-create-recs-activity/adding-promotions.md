@@ -2,7 +2,7 @@
 keywords: promoções;promoções frontais;promoções traseiras;tipo de promoções;lista de itens;promover por atributo;promover uma coleção
 description: Saiba como adicionar itens promovidos e controlar seu posicionamento nos designs do Adobe [!DNL Target] Recommendations. É possível adicionar promoções estáticas e dinâmicas.
 title: Como adicionar promoções em designs do Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -89,3 +89,5 @@ A ordem de classificação dos itens promovidos depende do tipo de promoção, c
 * **[!UICONTROL Promover por Atributo]** e **[!UICONTROL Promover uma Coleção]**: a ordem padrão é baseada no atributo `entity.value`, em ordem numérica decrescente. A aleatoriedade do pedido não é aplicável.
 
 Se as entidades não tiverem um atributo `entity.value` (por exemplo, a empresa não vende produtos), um valor numérico como a data de publicação poderá ser passado para o atributo `entity.value`. Os itens promovidos são ordenados pela data de publicação mais recente, em ordem decrescente. O atributo `entity.value` é do tipo double e não aceita cadeias de caracteres.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -73,7 +73,7 @@ Para definir o ambiente padrão para relatório:
 >
 >[!DNL Recommendations]Os usuários do devem recriar sua base de dados comportamental e a base de dados de produtos se os hosts alternarem os grupos de host.
 >
->Se você especificar um [ambiente padrão em uma [!DNL Adobe Experience Platform] sequência de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=pt-BR#target){target=_blank}, esta configuração substituirá a configuração em [!DNL Target].
+>Se você especificar um [ambiente padrão em uma [!DNL Adobe Experience Platform] sequência de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, esta configuração substituirá a configuração em [!DNL Target].
 
 ## Alterar o nome de um ambiente {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
@@ -117,3 +117,5 @@ O filtro [!UICONTROL Ambiente] está disponível nos seguintes locais na interfa
 * Caixa de diálogo Atualizar coleção ([!UICONTROL Recommendations > Coleções > Editar])
 * Caixa de diálogo Criar Exclusão ([!UICONTROL Recommendations > Exclusões > Criar novo])
 * Caixa de diálogo Atualizar exclusão ([!UICONTROL Recommendations > Exclusões > Editar])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

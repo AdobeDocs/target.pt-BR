@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -112,3 +112,5 @@ Faça isso das seguintes maneiras:
 * Definir e executar o plano para implementar a experiência vencedora.
 
 Por exemplo, se a atividade do lightbox tiver êxito em aumentar as compras de visitantes pela primeira vez, você poderá manter essa atividade em andamento. Certifique-se de comunicar o valor que o teste levou às partes interessadas e executivos usando o modelo de resumo executivo incluído no kit de boas-vindas. Considere como é possível reaplicar este aprendizado; talvez você possa direcionar uma segunda oferta às pessoas que compram pela primeira vez, para obter mais valor de cada cliente.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

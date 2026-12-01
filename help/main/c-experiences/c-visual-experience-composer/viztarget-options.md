@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -278,3 +278,5 @@ O recurso de caminho DOM também está disponível ao configurar o [rastreamento
 * [Entenda a [!DNL Target] Interface do Usuário](/help/main/c-intro/understand-the-target-ui.md): uma breve visão geral para se familiarizar com o [!DNL Target], com links para informações mais detalhadas e instruções passo a passo.
 * [[!UICONTROL Alterações no Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): as diferenças entre as versões herdadas e atualizadas do VEC.
 * [[!DNL Target] Perguntas frequentes sobre atualização da interface do usuário](/help/main/c-intro/updated-ui-faq.md): respostas a perguntas comuns sobre a nova interface do usuário [!DNL Target] e o [!UICONTROL Visual Experience Composer] (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-viztarget-options.md}}

@@ -2,7 +2,7 @@
 keywords: direcionamento automático; direcionamento; alocação de tráfego; perguntas frequentes; faq; solução de problemas; solucionar problemas; tráfego
 description: Explore tópicos de solução de problemas e perguntas frequentes sobre as atividades de [!UICONTROL Direcionamento automático].
 title: Como Posso Solucionar Problemas De Atividades De [!UICONTROL Direcionamento Automático]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate, Experienced
@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 10%
@@ -202,3 +202,5 @@ Em uma atividade de **[!UICONTROL Direcionamento automático]**, depois que uma 
 Por exemplo, há uma atividade com uma métrica de conversão (C1) e uma métrica adicional (A1). A1 depende de C1. Quando um visitante entra na atividade pela primeira vez e os critérios para converter A1 e C1 não são atendidos, a métrica A1 não é convertida devido à dependência da métrica de sucesso. Se o visitante converter C1 e depois converter A1, A1 ainda não será convertido, porque quando C1 é convertido, o visitante é liberado.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-troubleshooting-faqs.md}}

@@ -2,7 +2,7 @@
 keywords: solução de problemas, perguntas frequentes, FAQ, FAQs, recommendations, caracteres especiais, ponderação de atributos, similaridade de conteúdo
 description: Veja uma lista de perguntas frequentes e respostas sobre atividades do [!DNL Target Recommendations].
 title: Onde posso encontrar perguntas e respostas sobre o [!DNL Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -158,7 +158,7 @@ Se o visitante não tiver duas sessões ativas ao mesmo tempo, os itens visualiz
 
 Os critérios disponíveis dependem da categoria atual. Quando as ofertas de recomendações são criadas, o seletor de algoritmo exibe os critérios com base na ID da categoria. Se o local onde os critérios são aplicados não contiver a ID da categoria, determinados critérios não estarão disponíveis no seletor de algoritmo. Se um local onde a ID de categoria está presente na mbox for usado, o seletor de critérios conterá todos os critérios aplicáveis.
 
-[!DNL Target] tem uma configuração de [Critérios de Filtro Incompatíveis](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank} que controla a filtragem inteligente do seletor de algoritmo. Para acessar a configuração **[!UICONTROL Critérios incompatíveis de filtro]**, clique em **[!UICONTROL Administração]** > **[!UICONTROL Recomendações]**.
+[!DNL Target] tem uma configuração de [Critérios de Filtro Incompatíveis](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} que controla a filtragem inteligente do seletor de algoritmo. Para acessar a configuração **[!UICONTROL Critérios incompatíveis de filtro]**, clique em **[!UICONTROL Administração]** > **[!UICONTROL Recomendações]**.
 
 ![Página Configurações do Recommendations com a opção Critérios incompatíveis de filtro realçada](assets/recs_settings_filter.png)
 
@@ -357,3 +357,5 @@ A seguir, os problemas conhecidos com [!UICONTROL atividades do Recommendations]
 * As entidades expiradas expiram corretamente após 60 dias sem receber nenhuma atualização por meio de um feed ou da API. No entanto, as entidades expiradas não são removidas do índice **[!UICONTROL Pesquisa de catálogo]** após a expiração. As entidades excluídas por meio de um feed ou da API também não são removidas do índice **[!UICONTROL Pesquisa de catálogo]**. (IRI-857)
 * As ofertas do [!DNL Recommendations] nas atividades A/B e direcionamento de experiência não mostram uma visualização visual da bandeja do [!DNL Recommendations]. (TGT-33426)
 * O status do feed de Critérios personalizados exibido na visualização da lista de critérios (cartão) é atualizado a cada dez minutos e pode estar desatualizado em mais de dez minutos em raras circunstâncias. O status exibido na visualização de edição de Critérios personalizados é buscado em tempo real e está sempre atualizado. (TGT-35896, TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

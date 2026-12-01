@@ -2,7 +2,7 @@
 keywords: solução de problemas;perguntas frequentes;Perguntas frequentes;personalização automatizada;controle;experiência padrão;práticas recomendadas;troubleshooting;frequency asked questions;FAQs;automated personalization;control;default experience;best practices
 description: Explore uma lista de perguntas frequentes e respostas sobre as atividades do [!UICONTROL Automated Personalization] (AP) no [!UICONTROL Adobe Target].
 title: Como posso encontrar perguntas frequentes sobre atividades do [!UICONTROL Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate, Experienced
@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -52,7 +52,7 @@ As perguntas e respostas a seguir abordam como configurar atividades do **[!UICO
 +++ Quais são as práticas recomendadas para configurar uma atividade do [!UICONTROL Automated Personalization]?
 
 * Preste muita atenção à *forma de atividade* (número de locais × número de ofertas), não apenas à contagem total de experiências. As combinações cartesianas de locais e ofertas afetam mais o desempenho no tempo de criação do que o número bruto de experiências. Para obter o desempenho e a capacidade de gerenciamento ideais, limite as atividades do **[!UICONTROL Automated Personalization]** e do **[!UICONTROL Direcionamento automático]** para 4 a 6 locais com 4 a 6 ofertas por local, conforme descrito na pergunta &quot;Quais são alguns limites do Automated Personalization?&quot; nesta seção. Configurações maiores não são recomendadas e podem resultar em carregamento ou edição lento no **[!UICONTROL Visual Experience Composer]**.
-* Para personalizar uma página de tráfego mais baixo ou fazer alterações estruturais na experiência que você está personalizando, considere usar uma [**[!UICONTROL atividade de Direcionamento automático &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) em vez da&#x200B;**[!UICONTROL &#x200B; Automated Personalization &#x200B;]**.
+* Para personalizar uma página de tráfego mais baixo ou fazer alterações estruturais na experiência que você está personalizando, considere usar uma [**[!UICONTROL atividade de Direcionamento automático ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) em vez da**[!UICONTROL  Automated Personalization ]**.
 * Considere executar uma atividade de **[!UICONTROL Teste A/B]** entre as ofertas e os locais que você planeja usar em sua atividade do **[!UICONTROL Automated Personalization]** para confirmar se os locais e as ofertas têm impacto na meta de otimização. Se a atividade **[!UICONTROL Teste A/B]** não demonstrar uma diferença significativa, o **[!UICONTROL Automated Personalization]** provavelmente também não gerará aumento.
 
   Se um teste A/B...N não mostrar diferenças estatisticamente significativas entre as experiências, uma ou mais das seguintes situações provavelmente serão responsáveis:
@@ -206,3 +206,5 @@ A [!DNL Adobe] não recomenda usar a opção **[!UICONTROL Redefinir Dados de Re
 **[!UICONTROL As atividades do Automated Personalization]** são avaliadas uma vez por sessão. Se houver sessões ativas que se qualificaram para uma experiência específica e novas ofertas tiverem sido adicionadas a ela desde então, os visitantes verão o novo conteúdo junto com as ofertas mostradas anteriormente. Esses visitantes se qualificaram anteriormente para essas experiências, para que ainda vejam essas experiências durante a sessão. Para avaliar a atividade em cada visita de página, altere para o tipo de atividade **[!UICONTROL Direcionamento de experiência]** (XT).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

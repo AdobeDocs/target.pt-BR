@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -80,3 +80,5 @@ Ao visualizar a página [!UICONTROL Ofertas de imagem], você pode executar as s
 * É possível excluir uma pasta inteira que contenha qualquer quantidade de ativos e subpastas. Este recurso está disponível na interface do usuário do [!DNL Target], bem como na interface do usuário do [!DNL Adobe Experience Cloud Assets].
 * Se você excluir uma pasta com um grande número de imagens, o processo em execução em segundo plano pode levar vários minutos antes que a interface do usuário seja atualizada para mostrar o estado final. O tempo necessário é em função do número de imagens, não do tamanho delas. Uma boa estimativa é de dez minutos para 2.000 imagens. Você pode continuar com outros trabalhos e verificar o estado final posteriormente para verificar a exclusão.
 * As pastas que não estão vazias na [!UICONTROL biblioteca de Oferta de Imagens] podem ser excluídas. Se todas as imagens da pasta não forem referenciadas em nenhuma atividade, a pasta inteira e seu conteúdo serão excluídos. Se algumas imagens da pasta forem referenciadas em qualquer atividade, todas as imagens não referenciadas serão excluídas. As imagens e pastas referenciadas que contêm essas imagens são retidas.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

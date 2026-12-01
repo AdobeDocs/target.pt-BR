@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -63,7 +63,7 @@ Entre em contato com o [Atendimento ao cliente do Adobe Target](/help/main/cmp-r
 
 ## Configurando e trabalhando com [!UICONTROL Fragmentos de conteúdo] em [!DNL AEM] {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
-Para exportar [!UICONTROL Fragmentos de conteúdo] para usar em atividades [!DNL Target], execute algumas etapas preliminares no AEM. Para obter mais informações, consulte [Exportar fragmentos de conteúdo para o Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=pt-BR){target=_blank} na *documentação do Experience Manager as a Cloud Service*.
+Para exportar [!UICONTROL Fragmentos de conteúdo] para usar em atividades [!DNL Target], execute algumas etapas preliminares no AEM. Para obter mais informações, consulte [Exportar fragmentos de conteúdo para o Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html){target=_blank} na *documentação do Experience Manager as a Cloud Service*.
 
 Para obter informações sobre como projetar, criar, preparar e publicar [!UICONTROL Fragmentos de conteúdo], consulte [[!UICONTROL Fragmentos de conteúdo]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=pt-BR){target=_blank} e [Trabalhar com fragmentos de conteúdo](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=pt-BR){target=_blank} na [documentação do Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/home.html?lang=pt-BR){target=_blank}.
 
@@ -108,3 +108,5 @@ Você pode consumir [!UICONTROL Fragmentos de conteúdo] em [!DNL Target] ativid
 * O [!UICONTROL Fragmento do Conteúdo] é importado para [!DNL Target] como uma oferta JSON. A versão &quot;primária&quot; do [!UICONTROL Fragmento do conteúdo] permanece em [!DNL AEM]. Não é possível editar o [!UICONTROL Fragmento do conteúdo] em [!DNL Target].
 * Você não pode criar [!UICONTROL Fragmentos de conteúdo] usando [!DNL Adobe I/O]. Crie [!UICONTROL Fragmentos de conteúdo] usando o AEM, conforme explicado acima.
 * Se você atualizar o [!UICONTROL Fragmento do Conteúdo] no AEM, o [!UICONTROL Fragmento do Conteúdo] deverá ser publicado e exportado novamente para [!DNL Target] para que o [!DNL Target] possa usar as alterações mais recentes.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

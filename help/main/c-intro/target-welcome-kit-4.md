@@ -39,7 +39,7 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
@@ -230,3 +230,5 @@ Considere as seguintes ideias antes de passarmos para o próximo capítulo: &quo
 * Considere a motivação para a conversão.
 * Aborde o resultado da conversão.
 * Garanta que as CTAs sejam vistas!
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

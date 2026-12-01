@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Digital asset management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '541'
 ht-degree: 5%
@@ -90,3 +90,5 @@ Use as etapas a seguir para conectar [!DNL Dynamic Media Classic] ([!DNL Scene7]
    ![Campos de configuração do Scene7](/help/main/administrating-target/assets/scene7-1.png)
 
 1. Clique em **[!UICONTROL Enviar]**.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-scene7-settings.md}}

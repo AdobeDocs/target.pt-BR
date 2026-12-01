@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -56,6 +56,8 @@ Uma atividade de [!UICONTROL Direcionamento de experiência] permite direcionar 
 * Forneça conteúdo específico de localização para públicos em diferentes áreas geográficas, criando experiências direcionadas para ambos os estados e uma terceira experiência direcionada para os fãs de ciclismo.
 * Reordene as três experiências para garantir que o conteúdo correto seja entregue ao público certo.
 
->[!VIDEO](https://video.tv.adobe.com/v/39861?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 Após assistir ao vídeo, continue com [Criar uma atividade de Direcionamento de experiência](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}
