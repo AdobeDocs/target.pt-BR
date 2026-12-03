@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -47,7 +47,7 @@ A tabela a seguir é uma comparação de alto nível de recursos relacionados.
 
 As seguintes habilidades estão disponíveis no plug-in **Target**:
 
-* **Navegação de Destino**
+* **Procurar Entidades de Destino**
 
   Fornece descoberta, inspeção e contagem somente leitura de entidades do Target, incluindo atividades, públicos, ofertas e configurações relacionadas.
 
@@ -75,7 +75,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Design de Destino**
+* **Gerenciar Entidades de Destino**
 
   Cria e configura atividades e ofertas, gera URLs de controle de qualidade e cria ou otimiza conteúdo de oferta.
 
@@ -89,7 +89,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **VEC do Target**
+* **Target Visual Experience Composer**
 
   Cria e edita atividades do Visual Experience Composer e seus públicos-alvo de entrega de página.
 
@@ -103,7 +103,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Configuração do Target**
+* **Configurar Atividade De Destino**
 
   Os guias concluem a criação de atividades do A/B, de Direcionamento de experiência ou do Visual Experience Composer, incluindo pré-requisitos, agendamento, controle de qualidade e ativação.
 
@@ -131,7 +131,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Estrategista de Destino**
+* **Estratégia de destino**
 
   Analisa dados históricos do Target para obter padrões vencedores e recomenda testes futuros.
 
@@ -145,7 +145,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Calculadora de Teste de Destino**
+* **Calcular Tamanho do Teste de Destino**
 
   Planeja o tamanho da amostra A/B/n, a duração e o aumento detectável para métricas de conversão e receita, com a correção de Bonferroni para várias comparações.
 
@@ -173,7 +173,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Audience Composer do Target**
+* **Compor Público-Alvo**
 
   Cria ou edita públicos-alvo nativos de descrições de linguagem natural ou regras explícitas.
 
@@ -187,7 +187,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Recomendações do Target**
+* **Gerenciar Recomendações do Target**
 
   Gerencia e trabalha com atividades e configurações do Target Recommendations.
 
@@ -201,7 +201,7 @@ As seguintes habilidades estão disponíveis no plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Diagnóstico das Recomendações do Target**
+* **Diagnosticar Recomendações do Target**
 
   Diagnostica problemas de entrega, configuração, catálogo e feed do Recommendations.
 

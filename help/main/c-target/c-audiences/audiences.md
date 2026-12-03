@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # Introdução à criação de públicos
 
@@ -85,6 +85,23 @@ Opção ![Filtros na lista [!UICONTROL Públicos-alvo]](assets/filters.png)
 Use a caixa [!UICONTROL Pesquisar públicos-alvo] para pesquisar sua lista [!UICONTROL Públicos-alvo]. Você pode procurar qualquer parte de um nome de público-alvo ou pode colocar uma determinada sequência de caracteres entre aspas.
 
 Você pode classificar a lista de [!UICONTROL Públicos-alvo] por nome de público-alvo ou pela data da última modificação. Para classificar por nome ou data, clique no cabeçalho da coluna e selecione para exibir os públicos-alvo em ordem crescente ou decrescente.
+
+## Usar Colaborador na lista de Públicos-alvo {#coworker}
+
+Se você tiver acesso a [!DNL Coworker] com sua organização, a lista [!UICONTROL Públicos-alvo] fornecerá um menu **[!UICONTROL Pergunte ao Colaborador]** ao lado de cada público-alvo criado em [!DNL Target]. O menu não está disponível para públicos importados, públicos somente atividade ou o seletor de público de uma atividade.
+
+![Menu de colaborador para a lista de Públicos-alvo](assets/audience_coworker.png){zoomable="yes"}
+
+Escolha um dos itens a seguir para abrir [!DNL Coworker] com uma pergunta sobre esse público:
+
+* **[!UICONTROL Explicar as regras deste público-alvo]**: peça a [!DNL Coworker] para explicar as regras do público-alvo em linguagem simples.
+* **[!UICONTROL Criar uma cópia aprimorada]**: faça [!DNL Coworker] criar um novo público-alvo com base no público selecionado, com melhorias sugeridas. Esse item só estará disponível se você puder editar e duplicar públicos.
+* **[!UICONTROL Localizar públicos-alvo duplicados ou sobrepostos]**: peça a [!DNL Coworker] para comparar as regras do público-alvo com os outros públicos-alvo na biblioteca e recomendar mesclá-los, mantê-los ou excluí-los.
+* **[!UICONTROL Verificar onde este público-alvo é usado]**: faça com que o [!DNL Coworker] liste as atividades que usam o público-alvo e sinalize as atividades ativas que uma alteração no público-alvo afetará.
+* **[!UICONTROL Pergunte ao Colaborador sobre este público-alvo]**: abra [!DNL Coworker] com o público-alvo como contexto e faça sua própria pergunta.
+
+
+Para obter mais informações sobre as habilidades disponíveis, consulte [Habilidades de colega de trabalho para o Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Exibir definições de público-alvo {#section_11B9C4A777E14D36BA1E925021945780}
 
