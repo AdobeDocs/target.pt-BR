@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # Notas de versão do [!DNL Target] (atuais)
 
 Explore os recursos, aprimoramentos e correções mais recentes no [!DNL Adobe Target]. Essas notas de versão também abrangem atualizações para APIs do [!DNL Target], SDKs, o [!DNL Adobe Experience Platform Web SDK], at.js e outros componentes da plataforma, quando aplicável.
 
 Os números de edição, como TGT-12345, são para uso interno [!DNL Adobe].
+
+## [!DNL Target Standard/Premium] 26.12.1 (10 de dezembro de 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Adição do menu Colaborador às bibliotecas de Públicos-alvo e Ofertas</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>Se sua organização tiver acesso a [!DNL Coworker], cada público-alvo na biblioteca <strong>Públicos-alvo</strong> e cada oferta de código na biblioteca <strong>Ofertas</strong> agora terá um menu <strong>Pergunte ao Colaborador</strong>. Escolha uma pergunta para abrir [!DNL Coworker] com um prompt sobre o público ou a oferta selecionada, ou escolha o último item para iniciar um chat com o público ou a oferta como contexto.</p>
+<ul>
+<li>Para públicos-alvo criados no [!DNL Target], o menu ajuda a explicar as regras de um público-alvo, criar uma cópia aprimorada, encontrar públicos-alvo duplicados ou sobrepostos e verificar onde um público-alvo é usado. Para obter mais informações, consulte <a href="../c-target/c-audiences/audiences.md#coworker">Usar o Co-worker da lista de Públicos-alvo</a>.</li>
+<li>Para ofertas de código, o menu ajuda a verificar se há erros em uma oferta, gravar variantes de teste A/B, personalizar uma oferta para seus públicos, copiar uma oferta para outro espaço de trabalho e verificar onde uma oferta é usada. Para obter mais informações, consulte <a href="../c-experiences/c-manage-content/assets-working.md#coworker">Usar o Coworker da biblioteca de Ofertas de Código</a>.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>Referência do problema: TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12 de novembro de 2026)
 
@@ -119,5 +142,5 @@ Os recursos a seguir permitem ver as novidades previstas para a próxima versão
 
 | Recurso | Detalhes |
 |---|---|
-| [Atualização de produtos prioritários da Adobe](https://www.adobe.com/br/subscription/priority-product-update.html){target=_blank} | Receba notificações antecipadas sobre futuros aprimoramentos de produtos para o [!DNL Target] e outras soluções da [!DNL Adobe Experience Cloud]. |
+| [Atualização de produtos prioritários da Adobe](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Receba notificações antecipadas sobre futuros aprimoramentos de produtos para o [!DNL Target] e outras soluções da [!DNL Adobe Experience Cloud]. |
 | [Notas de versão do Target - Pré-lançamento](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informações sobre os lançamentos do [!DNL Target] do mês atual, incluindo informações de pré-lançamento. |
