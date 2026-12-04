@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 10%
@@ -69,7 +69,7 @@ Os requisitos a seguir devem ser atendidos antes de [!DNL Customer Journey Analy
 | Requisito | Detalhes |
 |---|---|
 | Acesso | O usuário e a empresa devem ter acesso a [!DNL Customer Journey Analytics] e a [!DNL Target]. Para obter acesso a qualquer solução, entre em contato com o administrador da organização ou com o representante de conta. |
-| Função de [!DNL Target] | A função de **[!UICONTROL Aprovador]** ou **[!UICONTROL Editor]** em [!DNL Target] é necessária para criar atividades de [!DNL Target] com relatórios [!DNL Customer Journey Analytics]. Para uma conta do [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consulte [Especificar funções e permissões](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Para uma conta do [Target Premium](/help/main/c-intro/intro.md#premium), consulte [Funções e permissões](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions). |
+| Função de [!DNL Target] | A função de **[!UICONTROL Aprovador]** ou **[!UICONTROL Editor]** em [!DNL Target] é necessária para criar atividades de [!DNL Target] com relatórios [!DNL Customer Journey Analytics]. Para uma conta do [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consulte [Especificar funções e permissões](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Para uma conta do [Target Premium](/help/main/c-intro/intro.md#premium), consulte [Funções e permissões](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms). |
 | Função de [!DNL Adobe Experience Platform] | O usuário deve fazer parte de uma função em [!DNL Adobe Experience Platform] para configurar uma atividade [!DNL Target] com [!DNL Customer Journey Analytics] como fonte de relatórios. Para obter mais informações, consulte [Adicionar uma Função em [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/pt-br/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank} |
 | Implementação | O método de implementação preferido é ter [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/pt-br/docs/experience-platform){target=_blank} e [!DNL Target] implementados através de [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. |
 
@@ -123,7 +123,7 @@ Criar uma atividade do [!DNL Target] que usa o [!DNL Customer Journey Analytics]
    >
    >A fonte de relatórios não pode ser alterada após uma atividade do [!DNL Target] entrar em funcionamento.
 
-1. Selecione a sandbox [!DNL Adobe Experience Platform] que corresponde aos dados usados para os relatórios [!DNL Customer Journey Analytics]. A lista suspensa mostra apenas as sandboxes às quais o usuário tem acesso. Se uma ou mais sandboxes acessíveis estiverem ausentes na lista, verifique o acesso à sandbox. Entre em contato com o [Atendimento ao cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) se o problema continuar.
+1. Select a sandbox [!DNL Adobe Experience Platform] que corresponde aos dados usados para os relatórios [!DNL Customer Journey Analytics]. A lista suspensa mostra apenas as sandboxes às quais o usuário tem acesso. Se uma ou mais sandboxes acessíveis estiverem ausentes na lista, verifique o acesso à sandbox. Entre em contato com o [Atendimento ao cliente](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) se o problema continuar.
 
    ![Opção de selecionar a sandbox](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 

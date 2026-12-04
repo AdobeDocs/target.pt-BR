@@ -1,7 +1,7 @@
 ---
 keywords: Visão geral e referência;tipos de atividade;introdução
 description: Saiba mais sobre as noções básicas do Adobe Target. Este artigo apresenta você ao Target, seus tipos de atividades e outros recursos.
-title: Como usar o Target?
+title: Conceitos-chave do Target
 feature: Overview
 role: User
 level: Beginner
@@ -49,68 +49,79 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '1540'
-ht-degree: 84%
+source-wordcount: '1365'
+ht-degree: 20%
 ---
-# Conceitos-chave do Target
 
-Informações sobre os principais conceitos que ajudarão você a entender os recursos e características do [!DNL Adobe Target].
+# Conceitos-chave do Target {#target-key-concepts}
 
-## Atividades e testes {#section_BEA0A0C51A8847579B566060206DE7E8}
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba mais sobre os principais conceitos do [!DNL Adobe Target]: atividades, locais, experiências, ofertas e públicos.
+
+>[!ENDSHADEBOX]
+
+Esses conceitos são os blocos de construção de cada teste e personalização em [!DNL Adobe Target]. Entender o que cada um descreve facilita o planejamento de atividades e a visualização de como elas trabalham em conjunto.
+
+## Atividades e testes {#activities-and-tests}
 
 Uma atividade determina as experiências que um visitante do site pode ter.
 
-Por exemplo, você pode criar uma atividade que teste duas páginas de aterrissagem diferentes, uma destacando informações sobre sapatos femininos de verão e outra destacando vestuário de verão mais geral. A atividade determina as condições que controlam quando cada uma dessas páginas de aterrissagem será exibida e as métricas que determinam qual página tem maior sucesso. A atividade é configurada para começar e terminar quando condições específicas são atendidas. Essas condições podem incluir iniciar e encerrar a atividade entre datas específicas ou iniciar quando a atividade é aprovada e terminar quando ela é desativada.
+Por exemplo, uma atividade pode testar duas landing pages: uma que destaca sapatos femininos de verão e outra que destaca roupas de verão mais gerais. A atividade determina as condições que controlam quando cada página é exibida e as métricas que determinam qual página é mais bem-sucedida. A atividade começa e termina quando condições específicas são atendidas, como datas específicas ou aprovação da atividade e sua desativação posterior.
 
-Planeje cuidadosamente ao projetar uma atividade. Determine quando a atividade começa e quanto tempo ela dura. Depois, relacione as ofertas e atribua um público-alvo a cada uma.
+Planeje cuidadosamente ao projetar uma atividade. Determine quando a atividade começa e quanto tempo ela dura, então liste as ofertas e atribua um público-alvo a cada uma.
 
-O Target inclui vários tipos de atividades. A tabela a seguir fornece uma visão geral de cada tipo de atividade com links para ajudá-lo a saber mais. Para ajudá-lo a escolher de maneira mais eficaz o melhor tipo de atividade para suas finalidades, também criamos o [&#x200B; Manual de atividades do Adobe Target](/help/main/c-activities/target-activities-guide.md).
+### Tipos de atividades {#activity-types}
+
+[!DNL Target] inclui vários tipos de atividades. A tabela a seguir fornece uma visão geral de cada tipo, com links para saber mais. Para ajudar a escolher o melhor tipo de atividade, a equipe do [!DNL Target] também criou o [Guia de Atividades do Adobe Target](/help/main/c-activities/target-activities-guide.md).
 
 | Tipo de atividade | Descrição |
-|--- |--- |
-| [Teste A/B](/help/main/c-activities/t-test-ab/test-ab.md) | O Teste A/B compara duas ou mais versões do conteúdo do seu site para ver qual versão melhora suas conversões durante um período de teste pré-especificado.<br>**Observação:** agora você pode incluir [recomendações nas atividades de Teste A/B](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium). |
-| [Alocação automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | A Alocação automática identifica um vencedor entre duas ou mais experiências e realoca automaticamente mais tráfego para o vencedor, a fim de aumentar as conversões enquanto o teste continua a ser executado e aprendido.<br>**Observação:** agora você pode incluir [recomendações nas atividades de Alocação automática](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium). |
-| [Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>![Target Premium](/help/main/assets/premium.png) | O Direcionamento automático usa aprendizado de máquina avançado para identificar várias experiências definidas pelo profissional de marketing com desempenho elevado. As atividades de Direcionamento automático oferecem a experiência mais personalizada para cada visitante com base em seu perfil de cliente individual e no comportamento de visitantes anteriores com perfis similares, a fim de personalizar o conteúdo e gerar conversões.<br>**Observação:** agora você pode incluir [recomendações nas atividades de Direcionamento automático](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium). |
-| [Uso de dados do Analytics](/help/main/c-activities/t-test-ab/t-test-create-ab/create-a4t.md) (A4T) | Você pode configurar uma atividade para usar o [!DNL Adobe Analytics] como fonte de geração de relatórios. Este tipo de atividade requer a vinculação da sua conta da [!DNL Adobe Experience Cloud] ao [!DNL Analytics] e ao [!DNL Target]. |
+|---|---|
+| [Teste A/B](/help/main/c-activities/t-test-ab/test-ab.md) | Compara duas ou mais versões do conteúdo do site para ver qual versão melhora mais conversões durante um período de teste pré-especificado. |
+| [Alocação automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Identifica um vencedor entre duas ou mais experiências e realoca automaticamente mais tráfego para o vencedor a fim de aumentar as conversões, enquanto o teste continua a ser executado e aprendido. |
+| [Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>![Target Premium](/help/main/assets/premium.png) | Usa aprendizagem de máquina avançada para identificar várias experiências de alto desempenho definidas pelo profissional de marketing. As atividades de Direcionamento automático oferecem a experiência mais personalizada para cada visitante, com base no perfil individual do cliente e no comportamento de visitantes anteriores com perfis semelhantes, a fim de personalizar o conteúdo e gerar conversões. |
+| [Uso de dados do Analytics](/help/main/c-activities/t-test-ab/t-test-create-ab/create-a4t.md) (A4T) | Configura uma atividade para usar [!DNL Adobe Analytics] como fonte de relatórios. Este tipo de atividade requer que a conta [!DNL Adobe Experience Cloud] esteja vinculada com [!DNL Analytics] e [!DNL Target]. |
 | [Teste multivariado](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | O Multivariate Testing (MVT) compara combinações de ofertas em elementos em uma página para determinar qual combinação tem o melhor desempenho para um público-alvo específico e identifica qual elemento afeta mais o sucesso da atividade. |
-| [Direcionamento de experiência](/help/main/c-activities/t-experience-target/experience-target.md) | O Direcionamento de experiência (XT) fornece conteúdo a um público específico com base em um conjunto de regras e critérios definidos pelo profissional de marketing.<br>**Observação:** agora você pode incluir [recomendações nas atividades de Direcionamento de experiência](/help/main/c-recommendations/recommendations-as-an-offer.md). Essa funcionalidade exige uma [licença do Target Premium](/help/main/c-intro/intro.md#premium). |
-| [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>![Target Premium](/help/main/assets/premium.png) | A Automated Personalization (AP) combina ofertas ou mensagens e usa aprendizagem de máquina avançada para corresponder diferentes variações a cada visitante com base em seu perfil de cliente individual, a fim de personalizar o conteúdo e impulsionar conversões. |
-| [Recomendações](/help/main/c-recommendations/recommendations.md)<br>![Target Premium](/help/main/assets/premium.png) | Uma recomendação determina como um produto é sugerido para um usuário do site, dependendo das atividades desse usuário no site.<br>Por exemplo, talvez você queira incentivar as pessoas que compraram uma mochila a pensar em comprar um tênis para caminhada e bastões de marcha. Você pode criar uma recomendação que mostre itens que são frequentemente comprados juntos, usando o algoritmo &quot;Pessoas que compraram isso também compraram aquilo&quot;. Ou talvez você queira incentivar os visitantes a passar mais tempo no seu site de mídia recomendando um vídeo semelhante ao que eles estão assistindo, usando o algoritmo &quot;Pessoas que viram isto viram aquilo&quot;.<br>**Observação:** agora você pode incluir recomendações nas atividades de Teste A/B (incluindo Alocação automática e Direcionamento automático) e Direcionamento de experiência (XT). Consulte [Recomendações como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). |
+| [Direcionamento de experiência](/help/main/c-activities/t-experience-target/experience-target.md) | O Direcionamento de experiência (XT) fornece conteúdo a um público-alvo específico, com base em um conjunto de regras e critérios definidos pelo profissional de marketing. |
+| [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>![Target Premium](/help/main/assets/premium.png) | A Automated Personalization (AP) combina ofertas ou mensagens e usa aprendizagem de máquina avançada para corresponder diferentes variações a cada visitante, com base no perfil de cliente individual, a fim de personalizar o conteúdo e gerar conversões. |
+| [Recomendações](/help/main/c-recommendations/recommendations.md)<br>![Target Premium](/help/main/assets/premium.png) | Determina como um produto é sugerido a um visitante do site, dependendo das atividades desse visitante no site.<br>Por exemplo, para incentivar as pessoas que compraram uma mochila a pensar em comprar um tênis para caminhada e bastões de marcha, uma recomendação pode mostrar itens que são frequentemente comprados juntos, usando o algoritmo &quot;As pessoas que compraram isso também compraram aquilo&quot;. Para incentivar os visitantes a passar mais tempo em um site de mídia, uma recomendação pode sugerir vídeos semelhantes ao que está sendo assistido, usando o algoritmo &quot;Pessoas que viram isto viram aquilo&quot;. |
 
-## Localizações {#section_F18FBF1ED23340ED9F39C51971A4E874}
+>[!NOTE]
+>
+>As recomendações agora podem ser incluídas nas atividades de Teste A/B (incluindo Alocação automática e Direcionamento automático) e Direcionamento de experiência. Consulte [Recomendações como oferta](/help/main/c-recommendations/recommendations-as-an-offer.md). Esta funcionalidade requer uma [licença do Target Premium](/help/main/c-intro/intro.md#premium).
 
-Fundamentalmente, uma localização é uma página no site. Pode também referir-se a um local em um aplicativo móvel, um email ou qualquer outro lugar onde você executa uma otimização.
+## Localizações {#locations}
 
-Os locais são essenciais para as atividades e experiências. Você pode decidir se um local executará uma, ambas ou nenhuma das funções a seguir:
+Basicamente, um local é uma página em um site. Um local também pode ser um local em um aplicativo móvel, um email ou qualquer outro lugar onde uma otimização é executada.
+
+Os locais são essenciais para as atividades e experiências. Cada local pode executar um dos seguintes procedimentos, ambos ou nenhum dos dois:
 
 * Exibir e trocar conteúdo para visitantes.
 * Registrar em log o comportamento do visitante.
 
-No [!DNL Target Standard], um local pode ser qualquer elemento em uma página, desde que a página contenha uma única linha de código que habilite o [!DNL Target] na seção `<head>` de cada página que você deseja rastrear. Essa linha de código chama as bibliotecas JavaScript necessárias para coletar informações e oferecer experiências direcionadas aos visitantes.
+No [!DNL Target Standard], um local pode ser qualquer elemento em uma página, desde que cada página a ser rastreada contenha uma única linha de código na seção `<head>` que habilite o [!DNL Target]. Essa linha de código chama as bibliotecas JavaScript necessárias para coletar informações e fornecer experiências direcionadas aos visitantes.
 
-As localizações são combinadas aos públicos-alvos para fornecer um número quase infinito de opções para direcionar informações para os clientes. Por exemplo, se um visitante nunca tiver visitado o site antes, você poderá exibir um cupom de desconto para novos clientes. Da mesma forma, a página poderá ser alterada para exibir ofertas mais otimizadas para clientes que retornam.
+A combinação de locais com públicos-alvo fornece um número quase infinito de opções para direcionar informações. Por exemplo, um visitante que nunca esteve no site antes pode ver um cupom de desconto para novos clientes, enquanto a página pode exibir ofertas mais otimizadas para retornar clientes a visitantes que estiveram no site antes.
 
-Você também pode usar locais para rastrear o progresso de um visitante em seu site. Você também pode usar os locais para rastrear se o visitante conclui uma métrica de sucesso específica, como adicionar um item ao carrinho de compras ou concluir uma compra.
+Os locais também podem rastrear o progresso de um visitante em um site e se o visitante conclui uma métrica de sucesso específica, como adicionar um item ao carrinho de compras ou concluir uma compra.
 
-## Experiências e designs de página {#section_B806FB752EC1470784755C1EB3D4AC70}
+## Experiências e designs de página {#experiences}
 
-Uma experiência, às vezes chamada de fórmula, define o conteúdo que é exibido na página, bem como os outros elementos da página, como links.
+Uma experiência, às vezes chamada de fórmula, define o conteúdo que é exibido em uma página e outros elementos da página, como links.
 
-Uma experiência determina qual oferta é exibida em um determinado local quando condições específicas de direcionamento forem cumpridas. Por exemplo, a experiência determina que, quando um visitante visitar seu site a partir de Utah, uma oferta de envio em dois dias seja exibida em uma mbox no topo da página. A experiência também determina que, quando um novo visitante visualiza a página, um desconto de 10% aparece no mesmo local.
+Uma experiência determina qual oferta é exibida em um determinado local quando condições específicas de direcionamento forem cumpridas. Por exemplo, uma experiência pode exibir uma oferta de envio de dois dias na parte superior da página para um visitante recorrente e um desconto de 10% no mesmo local para um novo visitante.
 
-Uma experiência consiste em ofertas, ativos de imagem ou outros elementos HTML (como links) que aparecem na página para ajudar a direcionar o visitante para o resultado desejado. O [!DNL Target] combina locais, ofertas e experiências para determinar qual conteúdo é exibido em seu site durante um teste específico.
+Uma experiência consiste nas ofertas, ativos de imagem ou outros elementos do HTML (como links) que aparecem na página para direcionar o visitante em direção ao resultado desejado. O [!DNL Target] combina locais, ofertas e experiências para determinar qual conteúdo aparece em um site durante um teste específico.
 
-Uma experiência também pode ser um design de página diferente. Por exemplo, uma experiência pode ter um conjunto de links na parte superior da página, onde outra experiência tem links diferentes ou os mesmos links organizados em uma ordem diferente. Talvez você queira testar se uma imagem é mais importante do que outra, ou se um anúncio tem maior probabilidade de receber um clique perto da parte superior da sua página ou em um local diferente.
+Uma experiência também pode ser um design de página diferente. Por exemplo, uma experiência pode ter um conjunto de links na parte superior da página, enquanto outra experiência tem links diferentes, ou os mesmos links em uma ordem diferente. Um teste também pode determinar se uma imagem oferece mais aumento do que outra ou se um anúncio tem maior probabilidade de ser clicado próximo à parte superior de uma página ou em um local diferente.
 
-O [!DNL Target] otimiza experiências para cada um dos visitantes nos pontos de contato digitais e para testar experiências diferentes para determinar o que terá maior sucesso. Ao planejar cuidadosamente o direcionamento das experiências, você pode garantir que os visitantes do seu site vejam as ofertas mais relevantes nos locais certos na sua página, melhorando suas chances de uma visita bem-sucedida.
+O [!DNL Target] otimiza experiências para cada visitante em pontos de contato digitais e testa experiências diferentes para determinar o que é mais bem-sucedido. O direcionamento cuidadoso das experiências garante que os visitantes do site vejam as ofertas mais relevantes nos locais certos na página, o que melhora as chances de uma visita bem-sucedida.
 
-## Ofertas {#section_973D4CC4CEB44711BBB9A21BF74B89E9}
+## Ofertas {#offers}
 
-Uma oferta é o conteúdo exibido nas suas páginas da Web durante campanhas ou atividades.
-
-Ao testar suas páginas da Web, você mede o sucesso de cada experiência com diferentes ofertas em seus locais.
+Uma oferta é o conteúdo exibido nas páginas da Web durante campanhas ou atividades. Quando as páginas da Web são testadas, o sucesso de cada experiência é medido com diferentes ofertas nos locais.
 
 Uma oferta pode conter tipos diferentes de conteúdo, incluindo:
 
@@ -120,37 +131,29 @@ Uma oferta pode conter tipos diferentes de conteúdo, incluindo:
 * Link
 * Botão
 
-Por exemplo, uma página da Web pode exibir uma de duas ofertas, dependendo se o visitante já esteve no site antes.
+Por exemplo, uma página da Web pode exibir qualquer uma das duas ofertas, dependendo se o visitante já esteve no site antes.
 
-Uma *experiência* determina qual conteúdo será exibido quando condições específicas forem cumpridas.
+## Públicos-alvo {#audiences}
 
-## Públicos-alvo {#section_3F32DA46BDF947878DD79DBB97040D01}
+Os públicos-alvo definem o público-alvo de uma atividade e são usados em qualquer lugar em que o direcionamento estiver disponível. Eles otimizam o conteúdo direcionado para participantes da atividade que atendem a critérios específicos.
 
-Otimize o conteúdo de destino para os participantes da atividade que atenderem aos critérios específicos.
-
-Os públicos-alvo definem a meta para sua atividade e são usados em qualquer lugar em que o direcionamento estiver disponível.
-
-Os públicos-alvo do [!DNL Target] são um conjunto definido de critérios de visitante. As ofertas podem ser direcionadas a públicos-alvo específicos (ou segmentos). Somente os visitantes que pertencerem a esse público-alvo visualizarão a experiência direcionada a eles.
-
-Por exemplo, talvez você queira direcionar uma atividade a um público-alvo constituído por visitantes que usam um determinado navegador ou sistema operacional.
-
-Ou sua atividade deve ser direcionada aos visitantes de uma região geográfica ou a pessoas que acessam sua página usando determinado mecanismo de busca.
+Os públicos-alvo do [!DNL Target] são um conjunto definido de critérios de visitante. As ofertas podem ser direcionadas a públicos (ou segmentos) específicos e somente os visitantes que pertencem a esse público veem a experiência direcionada a eles. Por exemplo, uma atividade pode direcionar um público-alvo composto por visitantes que usam um determinado navegador ou sistema operacional, visitantes de uma região geográfica ou pessoas que acessam a página por meio de um determinado mecanismo de pesquisa.
 
 É possível salvar os públicos-alvos para reutilização em várias atividades ou eles podem ser criados para uma atividade específica.
 
 | Tipo de público-alvo | Descrição |
-|--- |--- |
-| Públicos-alvo reutilizáveis | Os públicos-alvos reutilizáveis podem ser selecionados para qualquer atividade. A mudança de um desses públicos-alvo é refletida para todas as atividades que o utilizam. |
-| Segmentos personalizados | Segmentos personalizados (conhecidos também como segmentos específicos de campanha) são específicos de uma campanha no Target Classic. Eles são criados como parte da campanha e não podem ser reutilizados em outras campanhas. |
-| Públicos-alvo compartilhados | Os públicos-alvo podem ser compartilhados nas soluções [!DNL Adobe Experience Cloud]. Consulte o [Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=pt-BR) para ver mais exemplos. |
+|---|---|
+| Públicos-alvo reutilizáveis | Pode ser selecionado para qualquer atividade. A mudança de um desses públicos-alvo é refletida para todas as atividades que o utilizam. |
+| Segmentos personalizados | Também conhecido como segmentos específicos de campanha. Específico de uma campanha no Target Classic. Criado como parte da campanha e não pode ser reutilizado em outras campanhas. |
+| Públicos-alvo compartilhados | Pode ser compartilhado em [!DNL Adobe Experience Cloud] soluções. Consulte o [Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=pt-BR) para ver mais exemplos. |
 
-Para obter informações sobre como o perfil do visitante acompanha informações sobre visitantes do site, consulte [Perfis de visitante](/help/main/c-target/c-visitor-profile/visitor-profile.md#concept_5E53D1A6DF224D7BAE76F4AE390B9DA1).
+Para obter informações sobre como o perfil do visitante acompanha informações sobre visitantes de um site, consulte [Perfis de visitante](/help/main/c-target/c-visitor-profile/visitor-profile.md).
 
-## Vídeos de treinamento:
+## Vídeos de treinamento {#training-videos}
 
-Os vídeos a seguir contêm mais informações sobre os conceitos discutidos neste artigo.
+Os vídeos a seguir contêm mais informações sobre os conceitos discutidos nesta página.
 
-### Tipos de atividades (9:03) ![Selo de visão geral](/help/main/assets/overview.png)
++++ Tipos de atividade (9:03)
 
 Este vídeo explica os tipos de atividade disponíveis no [!DNL Target Standard/Premium].
 
@@ -160,7 +163,9 @@ Este vídeo explica os tipos de atividade disponíveis no [!DNL Target Standard/
 
 >[!VIDEO](https://video.tv.adobe.com/v/31290?captions=por_br)
 
-### Uso do Audiences na Adobe Target (6:21) ![Selo de visão geral](/help/main/assets/overview.png)
++++
+
++++ Uso de públicos no Adobe Target (6:21)
 
 Este vídeo explica como usar os públicos-alvo no [!DNL Target Standard/Premium].
 
@@ -171,5 +176,7 @@ Este vídeo explica como usar os públicos-alvo no [!DNL Target Standard/Premium
 * Use públicos-alvo para relatórios passivos em uma atividade
 
 >[!VIDEO](https://video.tv.adobe.com/v/30984?captions=por_br)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

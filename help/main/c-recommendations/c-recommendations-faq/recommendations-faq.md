@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ Os objetos [!DNL Recommendations] criados por meio da API são exibidos na interface do usuário [!DNL Target]?
 
-Sim. Os objetos [!UICONTROL Recommendations] (**[!UICONTROL Critérios]**, **[!UICONTROL Designs]**, **[!UICONTROL Coleções]** e **[!UICONTROL Exclusões]**) criados por meio da API estão disponíveis na interface do usuário e podem ser editados por meio da API ou da interface do usuário [!DNL Target].
+Sim. Os objetos **[!UICONTROL Recommendations]** (**[!UICONTROL Critérios]**, **[!UICONTROL Designs]**, **[!UICONTROL Coleções]** e **[!UICONTROL Exclusões]**) criados por meio da API estão disponíveis na interface do usuário e podem ser editados por meio da API ou da interface do usuário [!DNL Target].
 
 +++
 
@@ -163,7 +163,7 @@ Os critérios disponíveis dependem da categoria atual. Quando as ofertas de rec
 ![Página Configurações do Recommendations com a opção Critérios incompatíveis de filtro realçada](assets/recs_settings_filter.png)
 
 * Se a configuração **[!UICONTROL Critérios incompatíveis de filtro]** não estiver habilitada, o [!DNL Target] não filtrará os algoritmos no seletor de algoritmo, e todos os algoritmos serão exibidos.
-* Se a configuração estiver habilitada nas atividades do [!UICONTROL Visual Experience Composer] (VEC), o [!DNL Target] lerá a entityId e a id da categoria do local selecionado. Em seguida, ele exibe algoritmos com base em `currentItem|currentCategory`, se os respectivos valores estiverem presentes nesse local. Como resultado, somente os algoritmos compatíveis com a localização selecionada são mostrados no seletor de algoritmo por padrão. Os algoritmos não compatíveis ainda podem ser exibidos ao desmarcar a caixa de seleção **[!UICONTROL Compatível]** ao selecionar os critérios.
+* Se a configuração estiver habilitada nas atividades do **[!UICONTROL Visual Experience Composer]** (VEC), o [!DNL Target] lerá a entityId e a id da categoria do local selecionado. Em seguida, ele exibe algoritmos com base em `currentItem|currentCategory`, se os respectivos valores estiverem presentes nesse local. Como resultado, somente os algoritmos compatíveis com a localização selecionada são mostrados no seletor de algoritmo por padrão. Os algoritmos não compatíveis ainda podem ser exibidos ao desmarcar a caixa de seleção **[!UICONTROL Compatível]** ao selecionar os critérios.
 
   ![Tela Selecionar critérios com a caixa de seleção Compatível realçada](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ Os critérios disponíveis dependem da categoria atual. Quando as ofertas de rec
 
 >[!NOTE]
 >
->A configuração **[!UICONTROL Critério incompatível de filtro]** se aplica somente a atividades criadas no [!UICONTROL Visual Experience Composer] (VEC). Esta configuração não se aplica a atividades criadas no **[!UICONTROL Experience Composer baseado em formulário]**, porque [!DNL Target] não tem contexto de localização.
+>A configuração **[!UICONTROL Critério incompatível de filtro]** se aplica somente a atividades criadas no **[!UICONTROL Visual Experience Composer]** (VEC). Esta configuração não se aplica a atividades criadas no **[!UICONTROL Experience Composer baseado em formulário]**, porque [!DNL Target] não tem contexto de localização.
 
 +++
 
@@ -351,7 +351,7 @@ Normalmente, esse erro ocorre quando a atividade tem um conjunto de resultados m
 
 ## Problemas conhecidos {#known-issues}
 
-A seguir, os problemas conhecidos com [!UICONTROL atividades do Recommendations]:
+A seguir, os problemas conhecidos com **[!UICONTROL atividades do Recommendations]**:
 
 * Quando [!DNL Target] retorna uma oferta JSON com `getOffer()`, ela retorna um tipo de JSON. No entanto, um design JSON [!DNL Recommendations] retorna um tipo de HTML.
 * As entidades expiradas expiram corretamente após 60 dias sem receber nenhuma atualização por meio de um feed ou da API. No entanto, as entidades expiradas não são removidas do índice **[!UICONTROL Pesquisa de catálogo]** após a expiração. As entidades excluídas por meio de um feed ou da API também não são removidas do índice **[!UICONTROL Pesquisa de catálogo]**. (IRI-857)

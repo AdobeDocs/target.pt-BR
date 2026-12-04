@@ -3,6 +3,8 @@ keywords: interface do usuário de destino;interface do usuário;perguntas frequ
 description: Perguntas e respostas sobre a interface do usuário do [!DNL Target]t atualizada.
 title: Onde posso encontrar perguntas frequentes sobre a interface do usuário atualizada do [!DNL Target]?
 feature: Overview
+hide: true
+hidefromtoc: true
 role: User, Admin, Developer
 level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
@@ -35,14 +37,14 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '2022'
+source-wordcount: '2010'
 ht-degree: 1%
 ---
 # Perguntas frequentes sobre atualização da interface do usuário do [!DNL Target]
 
-Nova em 2025, a interface de usuário reprojetada do [!DNL Adobe Target] oferece uma experiência mais limpa e intuitiva para todos os usuários. Estas Perguntas frequentes abordam as principais atualizações na interface do usuário do [!DNL Target] e do [!UICONTROL Visual Experience Composer] (VEC), incluindo alterações de navegação, disposições de recursos e a remoção da alternância da interface temporária. Seja você um profissional de marketing, desenvolvedor ou administrador, este é o seu guia para uma transição suave e fluxos de trabalho mais inteligentes.
+Nova em 2025, a interface de usuário reprojetada do [!DNL Adobe Target] oferece uma experiência mais limpa e intuitiva para todos os usuários. Estas Perguntas frequentes abordam as principais atualizações na interface do usuário do [!DNL Target] e do **[!UICONTROL Visual Experience Composer]** (VEC), incluindo alterações de navegação, disposições de recursos e a remoção da alternância da interface temporária. Seja você um profissional de marketing, desenvolvedor ou administrador, este é o seu guia para uma transição suave e fluxos de trabalho mais inteligentes.
 
 ## A linha do tempo para a desativação da opção de versão da interface do usuário do Target foi atualizada?
 
@@ -85,11 +87,11 @@ As informações a seguir descrevem as limitações que você deve conhecer ao o
 
 ### Mais recursos para saber mais sobre a interface atualizada
 
-* [[!DNL Target] Perguntas frequentes sobre atualização da interface do usuário](/help/main/c-intro/updated-ui-faq.md): estas perguntas frequentes abordam perguntas comuns sobre a nova interface do usuário do [!DNL Target] e do [!UICONTROL Visual Experience Composer] (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário. Seja você um profissional de marketing, desenvolvedor ou administrador, essas Perguntas frequentes ajudarão a fazer a transição descomplicada e a aproveitar ao máximo a interface atualizada.
-* Notas de versão do [[!DNL Target Standard/Premium] 25.2.1 (17 de fevereiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para [!UICONTROL Atividades], [!UICONTROL Recomendações] e o [!UICONTROL Visual Experience Composer] (VEC).
-* Notas de versão do [[!DNL Target Standard/Premium] 25.1.1 (9 de janeiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para a [!UICONTROL Biblioteca de Ofertas].
+* [[!DNL Target] Perguntas frequentes sobre atualização da interface do usuário](/help/main/c-intro/updated-ui-faq.md): estas perguntas frequentes abordam perguntas comuns sobre a nova interface do usuário do [!DNL Target] e do **[!UICONTROL Visual Experience Composer]** (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário. Seja você um profissional de marketing, desenvolvedor ou administrador, essas Perguntas frequentes ajudarão a fazer a transição descomplicada e a aproveitar ao máximo a interface atualizada.
+* Notas de versão do [[!DNL Target Standard/Premium] 25.2.1 (17 de fevereiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para **[!UICONTROL Atividades]**, **[!UICONTROL Recomendações]** e o **[!UICONTROL Visual Experience Composer]** (VEC).
+* Notas de versão do [[!DNL Target Standard/Premium] 25.1.1 (9 de janeiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para a **[!UICONTROL Biblioteca de Ofertas]**.
 * [Compreender a [!DNL Target] Interface](/help/main/c-intro/understand-the-target-ui.md): fornece uma breve visão geral para ajudá-lo a se familiarizar com o [!DNL Target] e fornece links para informações mais detalhadas e instruções passo a passo.
-* [[!UICONTROL Alterações do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): a versão [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de fevereiro de 2015) apresenta um [!UICONTROL Visual Experience Composer] (VEC) atualizado. Este artigo explica as diferenças entre as versões herdadas e atualizadas do VEC.
+* [[!UICONTROL Alterações do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): a versão [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de fevereiro de 2015) apresenta um **[!UICONTROL Visual Experience Composer]** (VEC) atualizado. Este artigo explica as diferenças entre as versões herdadas e atualizadas do VEC.
 * [[!UICONTROL Opções do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): este artigo explica a interface do usuário do VEC atualizada e suas opções.
 
 +++
@@ -99,11 +101,11 @@ As informações a seguir descrevem as limitações que você deve conhecer ao o
 +++Detalhes
 Os recursos a seguir fornecem informações para saber mais sobre a interface do usuário do [!DNL Target] atualizada:
 
-* Notas de versão do [[!DNL Target Standard/Premium] 25.1.1 (9 de janeiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para a [!UICONTROL Biblioteca de Ofertas].
+* Notas de versão do [[!DNL Target Standard/Premium] 25.1.1 (9 de janeiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para a **[!UICONTROL Biblioteca de Ofertas]**.
 
 * [Compreender a [!DNL Target] Interface](/help/main/c-intro/understand-the-target-ui.md): fornece uma breve visão geral para ajudá-lo a se familiarizar com o [!DNL Target] e fornece links para informações mais detalhadas e instruções passo a passo.
 
-* [[!UICONTROL Alterações do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): a versão [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de fevereiro de 2015) apresenta um [!UICONTROL Visual Experience Composer] (VEC) atualizado. Este artigo explica as diferenças entre as versões herdadas e atualizadas do VEC.
+* [[!UICONTROL Alterações do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): a versão [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de fevereiro de 2015) apresenta um **[!UICONTROL Visual Experience Composer]** (VEC) atualizado. Este artigo explica as diferenças entre as versões herdadas e atualizadas do VEC.
 
 * [[!UICONTROL Opções do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): este artigo explica a interface do usuário do VEC atualizada e suas opções.
 
@@ -112,7 +114,7 @@ Os recursos a seguir fornecem informações para saber mais sobre a interface do
 ## A interface atualizada está disponível para todos os clientes atuais do [!DNL Target], [!UICONTROL Standard] e [!UICONTROL Premium]?
 
 +++Detalhes
-A interface atualizada está disponível para todos os clientes do [!DNL Target], [!UICONTROL Standard] e [!UICONTROL Premium]. Não é necessária nenhuma licença ou SKU atualizada.
+A interface atualizada está disponível para todos os clientes do [!DNL Target], **[!UICONTROL Standard]** e **[!UICONTROL Premium]**. Não é necessária nenhuma licença ou SKU atualizada.
 
 Para obter mais informações sobre a implantação e a desativação da opção de versão temporária da interface, consulte [Atualizações sensíveis ao tempo que você precisa saber](/help/main/r-release-notes/release-notes.md#time-sensitive).
 
@@ -152,11 +154,11 @@ Para obter mais informações, consulte [Atualizações sensíveis ao tempo que 
 ## Como o VEC atualizado lida com as opções de reorganizar, redimensionar, mover, ocultar e remover e como essas opções diferem do VEC herdado? {#options}
 
 +++Detalhes
-**[!UICONTROL Reorganizar*]*: no VEC herdado, a opção reorganizar usou uma sobreposição para permitir que os usuários reposicionem um elemento em seu grupo irmão. O movimento limitou-se a mudar a ordem entre os elementos irmãos.
+**[!UICONTROL Reorganizar]**: no VEC herdado, a opção reorganizar usou uma sobreposição para permitir que os usuários reposicionassem um elemento em seu grupo irmão. O movimento limitou-se a mudar a ordem entre os elementos irmãos.
 
 No VEC atualizado, essa funcionalidade é simplificada por meio de ações de avançar e retroceder. Esses controles ajustam a posição de um elemento no layout, tanto horizontal quanto verticalmente, deslocando-o para frente ou para trás na ordem de empilhamento.
 
-**Redimensionar**: o recurso [!UICONTROL Redimensionar] está localizado no painel [!UICONTROL Propriedades], na seção [!UICONTROL Tamanho]. Os usuários podem ajustar diretamente a largura e a altura de um elemento. As configurações avançadas incluem:
+**Redimensionar**: o recurso **[!UICONTROL Redimensionar]** está localizado no painel **[!UICONTROL Propriedades]**, na seção **[!UICONTROL Tamanho]**. Os usuários podem ajustar diretamente a largura e a altura de um elemento. As configurações avançadas incluem:
 
 * Controles de largura e altura mín./máx.
 * Configurações de comportamento de estouro.
@@ -164,17 +166,17 @@ No VEC atualizado, essa funcionalidade é simplificada por meio de ações de av
 
 Essas ferramentas fornecem controle preciso sobre as dimensões do elemento e o comportamento do layout.
 
-**Mover**: a opção [!UICONTROL Mover] é encontrada no painel [!UICONTROL Propriedades] na seção [!UICONTROL Posição]. Essa opção permite que os usuários:
+**Mover**: a opção **[!UICONTROL Mover]** é encontrada no painel **[!UICONTROL Propriedades]** na seção **[!UICONTROL Posição]**. Essa opção permite que os usuários:
 
 * Definir a posição do elemento (por exemplo, absoluta, relativa, fixa)
 * Definir o índice z para camadas
 * Escolher um tipo de posicionamento
 
-O painel [!UICONTROL Propriedades] atualizado também oferece suporte a estilos embutidos personalizados, oferecendo flexibilidade quando as opções predefinidas não atenderem às necessidades de layout.
+O painel **[!UICONTROL Propriedades]** atualizado também oferece suporte a estilos embutidos personalizados, oferecendo flexibilidade quando as opções predefinidas não atenderem às necessidades de layout.
 
-**[!UICONTROL Hide]**: o recurso [!UICONTROL Hide] está localizado no painel [!UICONTROL Propriedades]. Depois de selecionar um elemento, clique em [!UICONTROL Ocultar Elemento] para removê-lo da exibição sem excluí-lo. Isso é útil para gerenciar a visibilidade durante o design ou a pré-visualização.
+**[!UICONTROL Hide]**: o recurso **[!UICONTROL Hide]** está localizado no painel **[!UICONTROL Propriedades]**. Depois de selecionar um elemento, clique em **[!UICONTROL Ocultar Elemento]** para removê-lo da exibição sem excluí-lo. Isso é útil para gerenciar a visibilidade durante o design ou a pré-visualização.
 
-**[!UICONTROL Remover]**: o recurso [!UICONTROL Remover] pode ser acessado pelo painel [!UICONTROL Propriedades]. Depois de selecionar um elemento, clique em Remover elemento para excluí-lo da página. Essa ação remove permanentemente o elemento do layout.
+**[!UICONTROL Remover]**: o recurso **[!UICONTROL Remover]** pode ser acessado pelo painel **[!UICONTROL Propriedades]**. Depois de selecionar um elemento, clique em Remover elemento para excluí-lo da página. Essa ação remove permanentemente o elemento do layout.
 
 +++
 
@@ -182,30 +184,30 @@ O painel [!UICONTROL Propriedades] atualizado também oferece suporte a estilos 
 
 +++Detalhes
 
-Sim, você pode recolher esses painéis para permitir expandir a tela [!UICONTROL Design] para facilitar a edição. Veja como:
+Sim, você pode recolher esses painéis para permitir expandir a tela **[!UICONTROL Design]** para facilitar a edição. Veja como:
 
 >[!NOTE]
 >
->O ícone [!UICONTROL Mostrar Componentes] ( ![Ícone Mostrar Componentes](/help/main/assets/icons/Add.svg) ) e o ícone [!UICONTROL Mostrar Modificações] ( ![Mostrar painel Modificações](/help/main/assets/icons/History.svg) ) atuam como alternadores para mostrar as opções apropriadas.
+>O ícone **[!UICONTROL Mostrar Componentes]** ( ![Ícone Mostrar Componentes](/help/main/assets/icons/Add.svg) ) e o ícone **[!UICONTROL Mostrar Modificações]** ( ![Mostrar painel Modificações](/help/main/assets/icons/History.svg) ) atuam como alternadores para mostrar as opções apropriadas.
 
 **Recolher o painel [!UICONTROL Componentes]**
 
-Para recolher o painel [!UICONTROL Componentes] e ampliar a tela [!UICONTROL Design], enquanto o painel [!UICONTROL Componentes] estiver aberto, clique no ícone ( ![Mostrar Componentes](/help/main/assets/icons/Add.svg) ).
+Para recolher o painel **[!UICONTROL Componentes]** e ampliar a tela **[!UICONTROL Design]**, enquanto o painel **[!UICONTROL Componentes]** estiver aberto, clique no ícone ( ![Mostrar Componentes](/help/main/assets/icons/Add.svg) ).
 
 **Recolher o painel [!UICONTROL Modificações]**
 
-Para recolher o painel [!UICONTROL Modificações] e ampliar a tela [!UICONTROL Design] enquanto o painel [!UICONTROL Modificações] estiver aberto, clique no ícone [!UICONTROL Mostrar Modificações] ( ![Mostrar painel Modificações](/help/main/assets/icons/History.svg) ).
+Para recolher o painel **[!UICONTROL Modificações]** e ampliar a tela **[!UICONTROL Design]** enquanto o painel **[!UICONTROL Modificações]** estiver aberto, clique no ícone **[!UICONTROL Mostrar Modificações]** ( ![Mostrar painel Modificações](/help/main/assets/icons/History.svg) ).
 
 **Recolher o painel [!UICONTROL Propriedades]**
 
-Para recolher o painel [!UICONTROL Propriedades] e ampliar a tela [!UICONTROL Design], clique no ícone [!UICONTROL Mostrar/Ocultar Propriedades] ( ![ícone Propriedades](/help/main/assets/icons/Propertie.svg) ) à direita do painel para recolher ou exibir o painel [!UICONTROL Propriedades].
+Para recolher o painel **[!UICONTROL Propriedades]** e ampliar a tela **[!UICONTROL Design]**, clique no ícone **[!UICONTROL Mostrar/Ocultar Propriedades]** ( ![ícone Propriedades](/help/main/assets/icons/Propertie.svg) ) à direita do painel para recolher ou exibir o painel **[!UICONTROL Propriedades]**.
 
 +++
 
 ## Os estados [!UICONTROL Salvar como Rascunho] e [!UICONTROL Sincronização] ainda estão disponíveis?
 
 +++Detalhes
-Com as últimas atualizações na interface do usuário, os estados [!UICONTROL Salvar como Rascunho] e [!UICONTROL Sincronização] não estão mais disponíveis. Para obter mais informações, consulte Status em [Aplicar filtros à lista de Atividades](/help/main/c-activities/activities.md#filters) na *[!UICONTROL Visão geral das atividades]*.
+Com as últimas atualizações na interface do usuário, os estados **[!UICONTROL Salvar como Rascunho]** e **[!UICONTROL Sincronização]** não estão mais disponíveis. Para obter mais informações, consulte Status em [Aplicar filtros à lista de Atividades](/help/main/c-activities/activities.md#filters).
 
 +++
 
@@ -219,21 +221,21 @@ As atividades criadas ou editadas na interface atualizada seguem o mesmo fluxo d
 ## Quais são as diferenças entre criar ofertas na interface herdada e na interface atualizada? São necessários atributos adicionais?
 
 +++Detalhes
-A interface de usuário da [!UICONTROL Biblioteca de Ofertas] requer definições de atributo consistentes para todas as ofertas. Ao criar uma oferta somente de atividade (ad-hoc), os usuários também devem especificar um nome de oferta. Estas informações aparecem no [!UICONTROL Experience Composer baseado em formulário], facilitando a identificação de ofertas sem revisar o código ou o conteúdo.
+A interface de usuário da **[!UICONTROL Biblioteca de Ofertas]** requer definições de atributo consistentes para todas as ofertas. Ao criar uma oferta somente de atividade (ad-hoc), os usuários também devem especificar um nome de oferta. Estas informações aparecem no **[!UICONTROL Experience Composer baseado em formulário]**, facilitando a identificação de ofertas sem revisar o código ou o conteúdo.
 
 +++
 
 ## O que aconteceu com os links de pré-visualização da oferta na interface atualizada?
 
 +++Detalhes
-Os links de visualização do [!UICONTROL Fragmento de experiência] estão disponíveis no popover [!UICONTROL Informações rápidas], exibido ao clicar no ícone de informações ( ![ícone de informações](/help/main/assets/icons/InfoOutline.svg) ) correspondente ao fragmento selecionado.
+Os links de visualização do **[!UICONTROL Fragmento de experiência]** estão disponíveis no popover **[!UICONTROL Informações rápidas]**, exibido ao clicar no ícone de informações ( ![ícone de informações](/help/main/assets/icons/InfoOutline.svg) ) correspondente ao fragmento selecionado.
 
 +++
 
 ## Preciso desabilitar o [!UICONTROL Enhanced Experience Composer] ao editar atividades existentes com a interface atualizada. O [!DNL Adobe] observou comportamento semelhante com outros clientes?
 
 +++Detalhes
-Sim. Ao usar o [!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension], talvez seja necessário desabilitar o [!UICONTROL Enhanced Experience Composer] (EEC).
+Sim. Ao usar o [!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension], talvez seja necessário desabilitar o **[!UICONTROL Enhanced Experience Composer]** (EEC).
 
 Para obter mais informações, consulte [Extensão do Auxiliar de edição visual](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md).
 
@@ -244,7 +246,7 @@ Para obter mais informações, consulte [Extensão do Auxiliar de edição visua
 +++Detalhes
 Para obter mais informações sobre endereços IP que podem ser incluídos na lista de permissões, consulte os seguintes artigos:
 
-* **Enhanced Experience Composer (EEC)**: consulte [O EEC não carregará uma URL interna de controle de qualidade que não esteja acessível no IP público](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) em *Solução de problemas relacionados ao Enhanced Experience Composer*
+* **Enhanced Experience Composer (EEC)**: consulte [O EEC não carregará uma URL interna de controle de qualidade que não esteja acessível no IP público](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)
 * **[!UICONTROL Recommendations]**: consulte [Endereços IP usados pelos servidores de processamento de feed do Recommendations](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md).
 
 +++
@@ -252,7 +254,7 @@ Para obter mais informações sobre endereços IP que podem ser incluídos na li
 ## O ambiente é redefinido para preparo por padrão na nova interface do usuário do Recommendations?
 
 +++Detalhes
-Agora, os ambientes assumem o padrão do último ambiente usado pelo cliente. Para alternar ambientes, use o seletor de [!UICONTROL Ambiente] no canto superior direito da interface do [!UICONTROL Pesquisa de Catálogo].
+Agora, os ambientes assumem o padrão do último ambiente usado pelo cliente. Para alternar ambientes, use o seletor de **[!UICONTROL Ambiente]** no canto superior direito da interface do **[!UICONTROL Pesquisa de Catálogo]**.
 
 ![Opção de ambiente](/help/main/c-intro/assets/environmnent.png)
 

@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -58,12 +58,12 @@ Um site pode não abrir de forma confiável no VEC pelos seguintes motivos:
 * O site está em um iframe.
 * O site de controle de qualidade ou preparo do cliente é interno e não está disponível fora da rede.
 
-A extensão soluciona esses problemas de carregamento de site, para os quais os clientes dependem do [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) ou de extensões de terceiros, como Requestly.
+A extensão soluciona esses problemas de carregamento de site, para os quais os clientes dependem do [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) ou de extensões de terceiros, como Requestly.
 
 ## Benefícios da extensão
 
 * **Cabeçalhos de interrupção de Iframe removidos:** a extensão remove implicitamente cabeçalhos como `X-Frame-Options` e `Content-Security-Policy` do site, portanto, nenhuma regra Solicitável complicada é necessária.
-* **injeção de at.js:** quando uma página da Web ainda não contém a biblioteca de at.js [!DNL Target], a extensão pode inseri-la. As experiências podem ser criadas para o site e as atividades podem ser criadas e verificadas com links de visualização. Com o [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC), a extensão não insere a at.js, mas a funcionalidade de cookie SameSite permanece. Para inserir a at.js na página da Web, desative o EEC.
+* **injeção de at.js:** quando uma página da Web ainda não contém a biblioteca de at.js [!DNL Target], a extensão pode inseri-la. As experiências podem ser criadas para o site e as atividades podem ser criadas e verificadas com links de visualização. Com o [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC), a extensão não insere a at.js, mas a funcionalidade de cookie SameSite permanece. Para inserir a at.js na página da Web, desative o EEC.
 * **Visores móveis:** [visores móveis](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md) são suportados mesmo sem o **[!UICONTROL Enhanced Experience Composer]** (EEC).
 * **Novos clientes do [!DNL Target]:** a extensão possibilita experimentar o [!DNL Target] mesmo quando os desenvolvedores de TI ainda não tiverem implementado o [!DNL Target] no site.
 * **Parceiros:** parceiros que servem os sites e contas do [!DNL Target] de vários clientes obtêm um mecanismo para oferecer suporte ao carregamento do VEC, no lugar de várias regras em ferramentas de terceiros.

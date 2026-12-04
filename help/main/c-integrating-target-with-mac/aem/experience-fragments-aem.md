@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1188'
 ht-degree: 15%
@@ -33,17 +33,17 @@ ht-degree: 15%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como configurar [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Fragmentos de experiência] e como usá-los em atividades [!DNL Target].
+**Nesta página:** Saiba como configurar [!DNL Adobe Experience Manager] (AEM) **[!UICONTROL Fragmentos de experiência]** e como usá-los em atividades [!DNL Target].
 
 >[!ENDSHADEBOX]
 
-Os [!UICONTROL Fragmentos de experiência] (XFs) criados em [!DNL Adobe Experience Manager] (AEM) podem ser usados em atividades de [!DNL Target] para auxiliar na otimização e na personalização.
+Os **[!UICONTROL Fragmentos de experiência]** (XFs) criados em [!DNL Adobe Experience Manager] (AEM) podem ser usados em atividades de [!DNL Target] para auxiliar na otimização e na personalização.
 
-Para os tipos de atividades e os compositores que oferecem suporte a [!UICONTROL Fragmentos de experiência] e [!UICONTROL Fragmentos de conteúdo], e para saber mais sobre os dois tipos de fragmento, consulte a [visão geral dos Fragmentos de experiência e Fragmentos de conteúdo do AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md#availability).
+Para os tipos de atividades e os compositores que oferecem suporte a **[!UICONTROL Fragmentos de experiência]** e **[!UICONTROL Fragmentos de conteúdo]**, e para saber mais sobre os dois tipos de fragmento, consulte a [visão geral dos Fragmentos de experiência e Fragmentos de conteúdo do AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md#availability).
 
 ## Requisitos {#requirements}
 
-Este recurso requer uma conta de cliente do [!DNL Adobe Experience Manager] (AEM). A funcionalidade [!UICONTROL Fragmentos de Experiência] deve ser provisionada dentro de [!DNL Target], e o [!DNL AEM] as a Cloud Service ou o [!DNL AEM] 6.5 (ou posterior) deve ser usado. O representante de conta pode ajudar a garantir que os seguintes requisitos sejam atendidos para usar esse recurso:
+Este recurso requer uma conta de cliente do [!DNL Adobe Experience Manager] (AEM). A funcionalidade **[!UICONTROL Fragmentos de Experiência]** deve ser provisionada dentro de [!DNL Target], e o [!DNL AEM] as a Cloud Service ou o [!DNL AEM] 6.5 (ou posterior) deve ser usado. O representante de conta pode ajudar a garantir que os seguintes requisitos sejam atendidos para usar esse recurso:
 
 | Produto | Requisito |
 |---|---|
@@ -54,7 +54,7 @@ Entre em contato com o [Atendimento ao cliente da Adobe Target](/help/main/cmp-r
 
 ## Configurar [!UICONTROL Fragmentos de experiência] em [!DNL AEM] {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
-Para usar [!DNL AEM] [!UICONTROL Fragmentos de experiência] em [!DNL Target], as etapas a seguir devem ser executadas.
+Para usar [!DNL AEM] **[!UICONTROL Fragmentos de experiência]** em [!DNL Target], as etapas a seguir devem ser executadas.
 
 ### Etapa 1: integrar o [!DNL AEM] com o [!DNL Target]
 
@@ -68,7 +68,7 @@ A integração está descrita na seguinte documentação:
 
 ### Etapa 2: criar o fragmento de experiência
 
-[!UICONTROL Fragmentos de experiência] criados em [!DNL AEM]. Para obter mais informações, consulte a seguinte documentação:
+**[!UICONTROL Fragmentos de experiência]** criados em [!DNL AEM]. Para obter mais informações, consulte a seguinte documentação:
 
 | Versão | Documentação |
 |---|---|
@@ -79,7 +79,7 @@ A integração está descrita na seguinte documentação:
 
 As etapas a seguir consideram que alguém na organização tenha criado a configuração [!DNL Adobe Target].
 
-1. Dentro de [!DNL AEM], selecione o [!UICONTROL Fragmento de Experiência] desejado ou sua pasta recipiente, depois clique em **[!UICONTROL Propriedades]**.
+1. Dentro de [!DNL AEM], selecione o **[!UICONTROL Fragmento de Experiência]** desejado ou sua pasta recipiente, depois clique em **[!UICONTROL Propriedades]**.
 
 1. Clique na guia **[!UICONTROL Cloud Services]** e, na lista suspensa **[!UICONTROL Configuração do Cloud Service]**, selecione **[!UICONTROL Adobe Target]**.
 
@@ -96,38 +96,38 @@ As instruções passo a passo dependem da versão [!DNL AEM]:
 
 ## Usar [!UICONTROL Fragmentos de experiência] em [!DNL Target] atividades {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 
-Depois que as tarefas anteriores forem executadas, o [!UICONTROL Fragmento de experiência] será exibido na página **[!UICONTROL Ofertas]** em [!DNL Target].
+Depois que as tarefas anteriores forem executadas, o **[!UICONTROL Fragmento de experiência]** será exibido na página **[!UICONTROL Ofertas]** em [!DNL Target].
 
 ### Comportamento de importação {#import-behavior}
 
-Os pontos a seguir descrevem como os [!UICONTROL Fragmentos de experiência] são importados para o [!DNL Target]:
+Os pontos a seguir descrevem como os **[!UICONTROL Fragmentos de experiência]** são importados para o [!DNL Target]:
 
-* [!DNL Target] atualmente procura por [!UICONTROL Fragmentos de experiência] para importar a cada dez minutos. O [!UICONTROL Fragmento de Experiência] importado deve estar disponível em [!DNL Target] dentro de dez minutos, mas esse intervalo de tempo deve ficar mais curto no futuro.
-* O [!UICONTROL Fragmento de experiência] é importado para [!DNL Target] como uma oferta HTML ou JSON. A versão &quot;principal&quot; do [!UICONTROL Fragmento de experiência] permanece em [!DNL AEM]. O [!UICONTROL Fragmento de experiência] não pode ser editado em [!DNL Target].
-* [!UICONTROL Fragmentos de experiência] não podem ser criados usando [!DNL Adobe Developer]. Crie [!UICONTROL Fragmentos de experiência] usando o AEM, conforme explicado acima.
-* Se o [!UICONTROL Fragmento de Experiência] for atualizado no AEM, ele deverá ser publicado e exportado para [!DNL Target] novamente para que [!DNL Target] possa usar as alterações mais recentes.
+* [!DNL Target] atualmente procura por **[!UICONTROL Fragmentos de experiência]** para importar a cada dez minutos. O **[!UICONTROL Fragmento de Experiência]** importado deve estar disponível em [!DNL Target] dentro de dez minutos, mas esse intervalo de tempo deve ficar mais curto no futuro.
+* O **[!UICONTROL Fragmento de experiência]** é importado para [!DNL Target] como uma oferta HTML ou JSON. A versão &quot;principal&quot; do **[!UICONTROL Fragmento de experiência]** permanece em [!DNL AEM]. O **[!UICONTROL Fragmento de experiência]** não pode ser editado em [!DNL Target].
+* **[!UICONTROL Fragmentos de experiência]** não podem ser criados usando [!DNL Adobe Developer]. Crie **[!UICONTROL Fragmentos de experiência]** usando o AEM, conforme explicado acima.
+* Se o **[!UICONTROL Fragmento de Experiência]** for atualizado no AEM, ele deverá ser publicado e exportado para [!DNL Target] novamente para que [!DNL Target] possa usar as alterações mais recentes.
 
 ### Exibir os fragmentos de experiência no Target {#view-fragments}
 
-A lista de ofertas pode ser filtrada e pesquisada por **[!UICONTROL HTML XFs]** e **[!UICONTROL JSON XFs]** para distinguir entre os tipos [!UICONTROL Fragmento de Experiência] exportados para [!DNL Target].
+A lista de ofertas pode ser filtrada e pesquisada por **[!UICONTROL HTML XFs]** e **[!UICONTROL JSON XFs]** para distinguir entre os tipos **[!UICONTROL Fragmento de Experiência]** exportados para [!DNL Target].
 
 ![Filtrar por tipos de fragmentos de experiência (HTML ou JSON) na interface do Target](/help/main/c-integrating-target-with-mac/aem/assets/fragment-types.png)
 
-Para ver informações adicionais sobre um [!UICONTROL Fragmento de experiência], passe o mouse sobre ele na lista e clique no ícone **[!UICONTROL Exibir]** ![ícone Informações](/help/main/assets/icons/InfoOutline.svg). As informações incluem o **[!UICONTROL Nome]**, **[!UICONTROL Tipo]**, **[!UICONTROL ID da Oferta]**, **[!UICONTROL Caminho da Oferta]** e as últimas modificações. Clique em **[!UICONTROL Exibir Detalhes Completos]** para ver as atividades que fazem referência a esta oferta.
+Para ver informações adicionais sobre um **[!UICONTROL Fragmento de experiência]**, passe o mouse sobre ele na lista e clique no ícone **[!UICONTROL Exibir]** ![ícone Informações](/help/main/assets/icons/InfoOutline.svg). As informações incluem o **[!UICONTROL Nome]**, **[!UICONTROL Tipo]**, **[!UICONTROL ID da Oferta]**, **[!UICONTROL Caminho da Oferta]** e as últimas modificações. Clique em **[!UICONTROL Exibir Detalhes Completos]** para ver as atividades que fazem referência a esta oferta.
 
 ![Pop-up de informações do fragmento de experiência](/help/main/c-integrating-target-with-mac/aem/assets/xf-info-popup.png)
 
 ### Consumir fragmentos de experiência nas atividades {#consume-fragments}
 
-[!UICONTROL Fragmentos de experiência] podem ser consumidos em [!DNL Target] atividades usando o [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) e o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md).
+**[!UICONTROL Fragmentos de experiência]** podem ser consumidos em [!DNL Target] atividades usando o [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) (VEC) e o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md).
 
 >[!TIP]
 >
->Use a Inteligência artificial, o Aprendizado de máquina e as recomendações com [!UICONTROL Fragmentos de experiência]:
+>Use a Inteligência artificial, o Aprendizado de máquina e as recomendações com **[!UICONTROL Fragmentos de experiência]**:
 >
 >* Para usar toda a funcionalidade de inteligência automatizada e aprendizado de máquina do [!DNL Target], selecione [Alocação automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) ou [Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md) ao criar uma atividade.
 >
->* Não há suporte para [!UICONTROL Fragmentos de experiência] em [!DNL Recommendations] atividades. No entanto, para usar [!UICONTROL Fragmentos de experiência] para recomendações, crie uma atividade de **[!UICONTROL Teste A/B]** (incluindo **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**) ou uma atividade de **[!UICONTROL Direcionamento de experiência]** (XT) e [inclua recomendações como uma oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
+>* Não há suporte para **[!UICONTROL Fragmentos de experiência]** em [!DNL Recommendations] atividades. No entanto, para usar **[!UICONTROL Fragmentos de experiência]** para recomendações, crie uma atividade de **[!UICONTROL Teste A/B]** (incluindo **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**) ou uma atividade de **[!UICONTROL Direcionamento de experiência]** (XT) e [inclua recomendações como uma oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 #### Consumir fragmentos de experiência usando o VEC {#consume-vec}
 
@@ -141,7 +141,7 @@ Para ver informações adicionais sobre um [!UICONTROL Fragmento de experiência
 
    ![imagem experience_fragment_list](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
-1. Selecione o [!UICONTROL Fragmento de experiência] desejado e clique em **[!UICONTROL Adicionar]**.
+1. Selecione o **[!UICONTROL Fragmento de experiência]** desejado e clique em **[!UICONTROL Adicionar]**.
 
 1. Termine configurando a atividade. A configuração depende do tipo de atividade:
 
@@ -156,7 +156,7 @@ Para ver informações adicionais sobre um [!UICONTROL Fragmento de experiência
 
 >[!NOTE]
 >
->[!UICONTROL Fragmentos de experiência] exportados como JSON em [!DNL Target] não podem ser usados em atividades criadas com o VEC. Somente [!UICONTROL Fragmentos de experiência] do HTML têm suporte em atividades baseadas em VEC. Para usar JSON [!UICONTROL Fragmentos de experiência], use-os em atividades criadas com o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md).
+>**[!UICONTROL Fragmentos de experiência]** exportados como JSON em [!DNL Target] não podem ser usados em atividades criadas com o VEC. Somente **[!UICONTROL Fragmentos de experiência]** do HTML têm suporte em atividades baseadas em VEC. Para usar JSON **[!UICONTROL Fragmentos de experiência]**, use-os em atividades criadas com o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md).
 
 #### Consumir fragmentos de experiência usando o Experience Composer baseado em formulário {#consume-fbec}
 
@@ -166,21 +166,21 @@ Para ver informações adicionais sobre um [!UICONTROL Fragmento de experiência
 
    A caixa de diálogo **[!UICONTROL Fragmento de Experiência]** exibe o conteúdo criado em [!DNL AEM] que está agora nativamente disponível dentro de [!DNL Target].
 
-1. Selecione o [!UICONTROL Fragmento de experiência] desejado e clique em **[!UICONTROL Adicionar]**.
+1. Selecione o **[!UICONTROL Fragmento de experiência]** desejado e clique em **[!UICONTROL Adicionar]**.
 
 1. Termine configurando a atividade.
 
 ## Remover clientlibs e HTML extras de [!UICONTROL Fragmentos de experiência] exportados para [!DNL Target] {#remove-clientlibs}
 
-Quando as ofertas de [!UICONTROL Fragmento de experiência] são usadas com [!DNL Target] em uma página entregue pela AEM, a página de destino já contém as Bibliotecas de Clientes necessárias. Elementos extras do HTML na oferta também não são necessários.
+Quando as ofertas de **[!UICONTROL Fragmento de experiência]** são usadas com [!DNL Target] em uma página entregue pela AEM, a página de destino já contém as Bibliotecas de Clientes necessárias. Elementos extras do HTML na oferta também não são necessários.
 
-Às vezes, páginas inteiras do HTML envolvem o [!UICONTROL Fragmento de experiência] e causam problemas. Certifique-se de que o [!UICONTROL Fragmento de experiência] seja uma pequena parte do HTML e não uma página HTML completa com HTML, HEAD, BODY e assim por diante.
+Às vezes, páginas inteiras do HTML envolvem o **[!UICONTROL Fragmento de experiência]** e causam problemas. Certifique-se de que o **[!UICONTROL Fragmento de experiência]** seja uma pequena parte do HTML e não uma página HTML completa com HTML, HEAD, BODY e assim por diante.
 
 Para obter mais informações, consulte [AEM 6.5: Removendo clientlibs de [!UICONTROL Fragmentos de experiência] exportados para o Target](https://www.linkedin.com/pulse/aem-65-removing-clientlibs-from-experience-fragments-exported-haser/){target=_blank}.
 
 ## Vídeo de treinamento: Usando o AEM [!UICONTROL Fragmentos de experiência] com [!DNL Adobe Target] {#training-video}
 
-O vídeo a seguir mostra como configurar e usar [!UICONTROL Fragmentos de experiência]:
+O vídeo a seguir mostra como configurar e usar **[!UICONTROL Fragmentos de experiência]**:
 
 >[!VIDEO](https://video.tv.adobe.com/v/34848?captions=por_br)
 

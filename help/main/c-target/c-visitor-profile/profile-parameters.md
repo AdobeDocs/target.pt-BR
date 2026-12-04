@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2523'
-ht-degree: 86%
+source-wordcount: '2513'
+ht-degree: 87%
 ---
 # Atributos do perfil
 
@@ -51,7 +51,7 @@ Para configurar atributos do perfil:
 
    | Tipo do parâmetro | Descrição |
    |--- |--- |
-   | mbox | Passado diretamente pelo código de página ao criar a mbox. Consulte [Passar parâmetros para uma mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=pt-BR){target=_blank} no *Guia do desenvolvedor do Target*.<P>**Observação**: o [!DNL Target] tem um limite de 50 atributos de perfil exclusivos por chamada de mbox. Se você precisar passar mais de 50 atributos de perfil para [!DNL Target], passe-os usando o método [!UICONTROL API de Atualização de Perfil]. Para obter mais informações, consulte [Atualizar perfis](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=pt-BR){target=_blank} no *Guia do Desenvolvedor do Target*. |
+   | mbox | Passado diretamente pelo código de página ao criar a mbox. Consulte [Passar parâmetros para uma mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=pt-BR){target=_blank}.<P>**Observação**: o [!DNL Target] tem um limite de 50 atributos de perfil exclusivos por chamada de mbox. Se você precisar passar mais de 50 atributos de perfil para [!DNL Target], passe-os usando o método **[!UICONTROL API de Atualização de Perfil]**. Para obter mais informações, consulte [Atualizar perfis](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=pt-BR){target=_blank}. |
    | Perfil | Definido diretamente com um trecho de código JavaScript. Esses snippets podem armazenar totais em execução, como o dinheiro total gasto pelo consumidor, e são executados em cada solicitação mbox. Consulte *Atributos de script de perfil* abaixo. |
 
 ## Atributos de script de perfil {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,13 +64,13 @@ Os scripts de perfil não são os mesmos que os parâmetros de perfil. Os parâm
 
 ## Criar scripts de perfil {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-Os scripts de perfil estão disponíveis na guia [!UICONTROL Públicos-alvo] da interface [!DNL Target].
+Os scripts de perfil estão disponíveis na guia **[!UICONTROL Públicos-alvo]** da interface [!DNL Target].
 
 Para adicionar um script de perfil, clique na guia **[!UICONTROL Scripts de Perfil]**, **[!UICONTROL Criar Script]**, em seguida, escreva o script.
 
 Ou
 
-Para copiar um script de perfil existente, na lista [!UICONTROL Scripts de Perfil], clique no ícone de reticências do script desejado e clique em **[!UICONTROL Duplicar]**.
+Para copiar um script de perfil existente, na lista **[!UICONTROL Scripts de Perfil]**, clique no ícone de reticências do script desejado e clique em **[!UICONTROL Duplicar]**.
 
 Você pode editar o público-alvo para criar um público-alvo semelhante.
 
@@ -103,9 +103,9 @@ Lembre-se da seguinte informação:
 
 Você pode exibir os cartões pop-up com as informações do script de perfil de forma semelhante aos cartões com as informações da oferta. Esses cartões com as informações do script de perfil permitem exibir a lista de atividades que fazem referência ao script de perfil selecionado, juntamente com outros metadados úteis.
 
-Por exemplo, o cartão de informações do script de perfil a seguir é acessado clicando no ícone [!UICONTROL Informações] do script de perfil desejado na lista ([!UICONTROL Públicos-alvo] > [!UICONTROL Scripts de perfil]).
+Por exemplo, o cartão de informações do script de perfil a seguir é acessado clicando no ícone **[!UICONTROL Informações]** do script de perfil desejado na lista (**[!UICONTROL Públicos-alvo]** > **[!UICONTROL Scripts de perfil]**).
 
-A guia [!UICONTROL Informações do Script] contém as seguintes informações: Nome, Descrição e código de script.
+A guia **[!UICONTROL Informações do Script]** contém as seguintes informações: Nome, Descrição e código de script.
 
 ![Cartão de informações do script de perfil](assets/profile_script_info_card.png)
 
@@ -115,9 +115,9 @@ Clique em **[!UICONTROL Exibir detalhes completos]** para ver os públicos-alvo 
 
 >[!NOTE]
 >
->A guia [!UICONTROL Uso do script] não exibe atividades que referenciam o script de perfil selecionado nas seguintes situações:
+>A guia **[!UICONTROL Uso do script]** não exibe atividades que referenciam o script de perfil selecionado nas seguintes situações:
 >
-> * A atividade está no estado [!UICONTROL Rascunho].
+> * A atividade está no estado **[!UICONTROL Rascunho]**.
 > * O conteúdo ou a oferta usada na atividade utiliza variáveis de script (seja uma oferta na linha dentro da atividade ou dentro da biblioteca Oferta).
 
 ## O Target desativa os scripts de perfil em determinadas situações {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -182,7 +182,7 @@ Os métodos a seguir podem ser usados para depurar scripts de perfil:
 
 * **Use a ferramenta de depuração mboxTrace para depurar scripts de perfil.**
 
-  Este método requer um token de autorização que pode ser gerado clicando em **[!UICONTROL Destino]** > **[!UICONTROL Administração]** > **[!UICONTROL Implementação]** > **[!UICONTROL Gerar token de autorização]** na seção [!UICONTROL Ferramentas de depuração].
+  Este método requer um token de autorização que pode ser gerado clicando em **[!UICONTROL Destino]** > **[!UICONTROL Administração]** > **[!UICONTROL Implementação]** > **[!UICONTROL Gerar token de autorização]** na seção **[!UICONTROL Ferramentas de depuração]**.
 
   Em seguida, você adiciona esses dois parâmetros ao URL da página após o “?”: `mboxTrace=window&authorization=YOURTOKEN`.
 

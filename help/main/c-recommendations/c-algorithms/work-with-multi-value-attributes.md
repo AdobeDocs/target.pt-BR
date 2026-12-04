@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # Trabalhar com atributos de vários valores {#multi-value-attributes}
@@ -44,7 +44,7 @@ Para lidar com recomendações nesses cenários, dados de vários valores podem 
 
 Para permitir que [!DNL Recommendations] identifique dados de vários valores, eles devem ser enviados como uma matriz JSON.
 
-Para um parâmetro de vários valores no JavaScript (`targetPageParams`), consulte [Implementação de atributos de vários valores](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) em *Atributos de entidade personalizados*.
+Para um parâmetro de vários valores no JavaScript (`targetPageParams`), consulte [Implementação de atributos de vários valores](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14).
 
 Em um arquivo CSV, um atributo de entidade de vários valores é enviado como uma matriz JSON na célula do atributo, como na amostra a seguir.
 

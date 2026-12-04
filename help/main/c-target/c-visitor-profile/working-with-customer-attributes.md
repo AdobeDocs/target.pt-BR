@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1617'
-ht-degree: 29%
+source-wordcount: '1572'
+ht-degree: 30%
 ---
 # Atributos do cliente
 
@@ -49,8 +49,8 @@ Os dados incorporados à [!DNL Experience Cloud] estão disponíveis para todos 
 
 Considere as informações a seguir ao trabalhar com os atributos do cliente e o [!DNL Target]:
 
-* Você precisa atender alguns pré-requisitos para usar o recurso [!UICONTROL Atributos do Cliente] no serviço [!DNL People]. Para obter mais informações, consulte &quot;Pré-requisitos para o upload de atributos do cliente&quot; em [Atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=pt-BR#section_BD38693AFBF34926BA28E964963B4EA0) na *guia de interface e administração da Experience Cloud*.
-* Esteja ciente das limitações relacionadas aos uploads de arquivo, conforme documentado em [arquivos de dados e fontes de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR) na *interface e administração da Experience Cloud* guia. Como prática recomendada:
+* Você precisa atender alguns pré-requisitos para usar o recurso **[!UICONTROL Atributos do Cliente]** no serviço [!DNL People]. Para obter mais informações, consulte [Atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=pt-BR#section_BD38693AFBF34926BA28E964963B4EA0).
+* Esteja ciente das limitações relacionadas aos uploads de arquivo, conforme documentado em [arquivos de dados e fontes de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR). Como prática recomendada:
 
   * Carregar arquivos grandes únicos (dentro dos [limites especificados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR)). Arquivos grandes únicos são preferidos sobre vários arquivos menores.
   * Se você precisar dividir o upload em vários arquivos, verifique se os arquivos estão totalmente processados antes de enviar novos arquivos. Certifique-se de que cada arquivo em um lote seja totalmente processado antes de submeter o próximo arquivo no lote.
@@ -79,7 +79,7 @@ Conclua as etapas a seguir para usar os dados do CRM no [!DNL Target], conforme 
 
 ![fluxo de trabalho do crm](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-As instruções detalhadas para concluir cada uma das seguintes tarefas podem ser encontradas em [Criar uma fonte de atributo do cliente e carregar o arquivo de dados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=pt-BR) na *guia de interface e administração da Experience Cloud*.
+As instruções detalhadas para concluir cada uma das seguintes tarefas podem ser encontradas em [Criar uma fonte de atributo do cliente e carregar o arquivo de dados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=pt-BR).
 
 1. Criar um arquivo de dados.
 
@@ -138,7 +138,7 @@ Você pode usar os atributos do cliente no [!DNL Target] das seguintes maneiras:
 
 ### Criar públicos-alvo de direcionamento
 
-No [!DNL Target], você pode selecionar um atributo do cliente na seção [!UICONTROL Perfil do Visitante] ao criar um público-alvo. Todos os atributos do cliente têm o prefixo &lt; data_source_name > na lista. Combine esses atributos como necessário a outros atributos de dados para construir públicos-alvo.
+No [!DNL Target], você pode selecionar um atributo do cliente na seção **[!UICONTROL Perfil do Visitante]** ao criar um público-alvo. Todos os atributos do cliente têm o prefixo &lt; data_source_name > na lista. Combine esses atributos como necessário a outros atributos de dados para construir públicos-alvo.
 
 ![Público-alvo](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 
@@ -162,11 +162,11 @@ Passe `mbox3rdPartyId` como parâmetro para a mbox global dentro do método `tar
 
 ### Usar o serviço da Experience Cloud ID
 
-Se você estiver usando o serviço da Experience Cloud ID, é necessário definir uma ID do cliente e um Estado de autenticação para usar os atributos do cliente no direcionamento. Para obter mais informações, consulte [IDs do cliente e Estado de autenticação](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=pt-BR) no guia do *Serviço da Experience Cloud ID*.
+Se você estiver usando o serviço da Experience Cloud ID, é necessário definir uma ID do cliente e um Estado de autenticação para usar os atributos do cliente no direcionamento. Para obter mais informações, consulte [IDs do cliente e Estado de autenticação](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=pt-BR).
 
 Para obter mais informações sobre o uso de Atributos do cliente no [!DNL Target], consulte os seguintes recursos:
 
-* [Criar e carregar dados de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=pt-BR) na *guia de interface e administração da Experience Cloud*
+* [Criar e carregar dados de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=pt-BR)
 
 ## Problemas encontrados com frequência pelos clientes {#section_BE0F70E563F64294B17087DE2BC1E74C}
 

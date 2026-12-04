@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -29,7 +29,7 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** saiba como os seletores de elementos funcionam no [!UICONTROL Visual Experience Composer] (VEC), como escolher quais seletores serão usados e como o [!DNL Target] gera um seletor para um elemento.
+**Nesta página:** saiba como os seletores de elementos funcionam no **[!UICONTROL Visual Experience Composer]** (VEC), como escolher quais seletores serão usados e como o [!DNL Target] gera um seletor para um elemento.
 
 >[!ENDSHADEBOX]
 

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como carregar imagens para a biblioteca [!UICONTROL Ofertas de imagem] do [!DNL Adobe Target] para usá-las como ofertas de imagem em atividades, e como excluir ofertas de imagem ou pastas que não são mais necessárias.
+**Nesta página:** Saiba como carregar imagens para a biblioteca **[!UICONTROL Ofertas de imagem]** do [!DNL Adobe Target] para usá-las como ofertas de imagem em atividades, e como excluir ofertas de imagem ou pastas que não são mais necessárias.
 
 >[!ENDSHADEBOX]
 
-As imagens carregadas para a biblioteca [!UICONTROL Ofertas de imagem] se tornam ofertas de imagem, que as atividades podem usar. Ofertas de imagem de que as atividades não precisam mais podem ser excluídas.
+As imagens carregadas para a biblioteca **[!UICONTROL Ofertas de imagem]** se tornam ofertas de imagem, que as atividades podem usar. Ofertas de imagem de que as atividades não precisam mais podem ser excluídas.
 
 ## Adicionar ofertas de imagem à lista
 
@@ -47,11 +47,11 @@ Fazer upload de uma imagem a adiciona à biblioteca como uma oferta de imagem. P
 
 A exclusão remove uma oferta de imagem ou uma pasta da biblioteca. Para excluir uma oferta de imagem ou uma pasta:
 
-1. (Condicional) Para alternar entre a [!UICONTROL Exibição de Cartão] e a [!UICONTROL Exibição de Lista], clique no ícone [!UICONTROL Exibição de Cartão] ( ![ícone Exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone [!UICONTROL Exibição de Lista] ( ![ícone Exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca de conteúdo.
-1. Selecione a oferta ou pasta de imagem:
+1. (Condicional) Para alternar entre a **[!UICONTROL Exibição de Cartão]** e a **[!UICONTROL Exibição de Lista]**, clique no ícone **[!UICONTROL Exibição de Cartão]** ( ![ícone Exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone **[!UICONTROL Exibição de Lista]** ( ![ícone Exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca de conteúdo.
+1. Select a oferta ou pasta de imagem:
 
-   * Na [!UICONTROL Exibição de Cartão], passe o mouse sobre a oferta ou pasta de imagem e clique no ícone **[!UICONTROL Selecionar]** ( ![Ícone Selecionar](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
-   * Na [!UICONTROL Exibição de Lista], clique na miniatura no lado esquerdo da lista.
+   * Na **[!UICONTROL Exibição de Cartão]**, passe o mouse sobre a oferta ou pasta de imagem e clique no ícone do **[!UICONTROL Select]** ( ![ícone do Select](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * Na **[!UICONTROL Exibição de Lista]**, clique na miniatura no lado esquerdo da lista.
 
 1. Clique no ícone **[!UICONTROL Excluir]** ( ![Ícone Excluir](/help/main/assets/icons/DeleteOutline.svg) ).
 

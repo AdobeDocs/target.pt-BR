@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 51%
+source-wordcount: '999'
+ht-degree: 49%
 ---
 # Rastreamento de cliques {#click-tracking}
 
@@ -98,7 +98,7 @@ Se você já conhece o caminho DOM para o seletor, poderá adicioná-lo manualme
 
   ![Seletor de caminho DOM](../assets/click-tracking-5.png)
 
-  Para obter mais informações, consulte [Navegar pelos elementos usando o caminho DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) nas *Opções do Visual Experience Composer*.
+  Para obter mais informações, consulte [Navegar pelos elementos usando o caminho DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path).
 
 * É possível navegar para uma página diferente para rastrear cliques em uma página em que talvez você não esteja alterando o conteúdo. Esta página diferente deve ser incluída na atividade usando o [recurso multipáginas](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) e [!DNL at.js] deve ser implementada nela.
 * Certifique-se de selecionar o nível do elemento que deseja rastrear. Por exemplo, ao especificar um botão, certifique-se de selecionar o link e não o texto do botão.

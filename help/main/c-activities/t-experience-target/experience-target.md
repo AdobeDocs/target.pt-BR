@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -40,19 +40,19 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-O [!UICONTROL Direcionamento de experiência] (XT) fornece conteúdo a um público-alvo específico com base em um conjunto de regras e critérios definidos pelo profissional de marketing. É importante para definir regras, incluindo o [geolocalização](/help/main/c-target/c-audiences/c-target-rules/geo.md), que direcione uma experiência ou conteúdo específico para um público em particular. Várias regras podem ser definidas em uma única atividade para fornecer diferentes variações de conteúdo para públicos-alvo diferentes.
+O **[!UICONTROL Direcionamento de experiência]** (XT) fornece conteúdo a um público-alvo específico com base em um conjunto de regras e critérios definidos pelo profissional de marketing. É importante para definir regras, incluindo o [geolocalização](/help/main/c-target/c-audiences/c-target-rules/geo.md), que direcione uma experiência ou conteúdo específico para um público em particular. Várias regras podem ser definidas em uma única atividade para fornecer diferentes variações de conteúdo para públicos-alvo diferentes.
 
-Quando visitantes acessam o seu site, o [!UICONTROL Direcionamento de experiência] avalia esses visitantes para determinar se eles atendem aos critérios que você definiu. Se atenderem aos critérios, eles entrarão na atividade e será exibida a experiência projetada para o público-alvo qualificado.
+Quando visitantes acessam o seu site, o **[!UICONTROL Direcionamento de experiência]** avalia esses visitantes para determinar se eles atendem aos critérios que você definiu. Se atenderem aos critérios, eles entrarão na atividade e será exibida a experiência projetada para o público-alvo qualificado.
 
-O [!UICONTROL Direcionamento de experiência] é uma primeira etapa no mundo da personalização e geralmente começa com testes A/B. Um profissional de marketing executa um teste A/B e, ao usar públicos-alvo de relatórios, descobre que experiências diferentes refletem em públicos-alvo diferentes. O [!UICONTROL direcionamento de experiência] permite que o profissional de marketing use essa descoberta e alterne para o direcionamento de conteúdo a longo prazo para esses diferentes segmentos de público-alvo.
+O **[!UICONTROL Direcionamento de experiência]** é uma primeira etapa no mundo da personalização e geralmente começa com testes A/B. Um profissional de marketing executa um teste A/B e, ao usar públicos-alvo de relatórios, descobre que experiências diferentes refletem em públicos-alvo diferentes. O **[!UICONTROL direcionamento de experiência]** permite que o profissional de marketing use essa descoberta e alterne para o direcionamento de conteúdo a longo prazo para esses diferentes segmentos de público-alvo.
 
 ## Cenário: de teste A/B para direcionamento de experiência {#xt-scenario}
 
 Suponha que seu site tenha equipamentos para atividades externas. Os relatórios do teste A/B indicam que você tem três experiências que refletem em públicos-alvo diferentes. Para aplicar essa descoberta, você deseja exibir uma imagem principal diferente na página inicial para atrair cada público, dependendo da localização ou dos hobbies dos visitantes. Você deseja exibir uma imagem de caminhada para os visitantes de Nova Jersey, uma imagem de surfe para os visitantes do Havaí e uma terceira imagem para um público que gosta de ciclismo.
 
-Uma atividade de [!UICONTROL Direcionamento de experiência] permite direcionar esses três públicos-alvo com uma imagem principal diferente para cada um. O vídeo a seguir descreve como elevar o teste A/B ao próximo nível com o [!UICONTROL Direcionamento de experiência]. Ele mostra como:
+Uma atividade de **[!UICONTROL Direcionamento de experiência]** permite direcionar esses três públicos-alvo com uma imagem principal diferente para cada um. O vídeo a seguir descreve como elevar o teste A/B ao próximo nível com o **[!UICONTROL Direcionamento de experiência]**. Ele mostra como:
 
-* Configure uma atividade de [!UICONTROL Direcionamento de experiência] usando o fluxo de trabalho guiado de três etapas.
+* Configure uma atividade de **[!UICONTROL Direcionamento de experiência]** usando o fluxo de trabalho guiado de três etapas.
 * Forneça conteúdo específico de localização para públicos em diferentes áreas geográficas, criando experiências direcionadas para ambos os estados e uma terceira experiência direcionada para os fãs de ciclismo.
 * Reordene as três experiências para garantir que o conteúdo correto seja entregue ao público certo.
 

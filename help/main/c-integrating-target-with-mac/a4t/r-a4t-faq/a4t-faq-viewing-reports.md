@@ -25,16 +25,16 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2641'
+source-wordcount: '2627'
 ht-degree: 14%
 ---
 # Exibição de relatórios - Perguntas frequentes sobre o A4T {#a4t-faq-viewing-reports}
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** saiba mais sobre as respostas às perguntas frequentes sobre a exibição de relatórios quando [!DNL Analytics] é usado como fonte de relatórios para [!DNL Target] (A4T), incluindo [!DNL Analysis Workspace], contagem e atribuição, persistência e [!UICONTROL Direcionamento automático].
+**Nesta página:** saiba mais sobre as respostas às perguntas frequentes sobre a exibição de relatórios quando [!DNL Analytics] é usado como fonte de relatórios para [!DNL Target] (A4T), incluindo [!DNL Analysis Workspace], contagem e atribuição, persistência e **[!UICONTROL Direcionamento automático]**.
 
 >[!ENDSHADEBOX]
 
@@ -46,7 +46,7 @@ Esta página responde perguntas frequentes sobre como visualizar relatórios qua
 
 [!DNL Analysis Workspace] pode ser usado para analisar [!DNL Target] atividades e experiências. O [painel Analytics for Target](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=pt-BR) mostra o aumento e a confiança de até três métricas de sucesso. Tabelas e visualizações podem ser usadas para analisar mais detalhadamente os dados.
 
-Para obter informações e exemplos detalhados, abra o [tutorial do Analytics &amp; Target: práticas recomendadas para análise](https://express.adobe.com/page/Lo3Spm4oBOvwF/), fornecido pelo [!UICONTROL Adobe Experience League].
+Para obter informações e exemplos detalhados, abra o [tutorial do Analytics &amp; Target: práticas recomendadas para análise](https://express.adobe.com/page/Lo3Spm4oBOvwF/), fornecido pelo **[!UICONTROL Adobe Experience League]**.
 
 +++
 
@@ -84,7 +84,7 @@ As impressões da atividade são contadas com precisão em [!DNL Analysis Worksp
 
 1. Clique em **[!UICONTROL Usar modelo de atribuição não padrão]**.
 
-1. Selecione **[!UICONTROL Mesmo modelo de toque]** > **[!UICONTROL Aplicar]**.
+1. Select **[!UICONTROL Mesmo Modelo De Toque]** > **[!UICONTROL Aplicar]**.
 
 +++
 
@@ -105,7 +105,7 @@ Considere o seguinte:
 * As métricas anteriores são acionadas quando um usuário se qualifica para uma atividade e o conteúdo é retornado de [!DNL Target]. Isso não significa necessariamente que o usuário viu a oferta. Se uma experiência de atividade estiver abaixo da dobra e o usuário não rolar a página para baixo, a oferta foi distribuída por [!DNL Target], mas não foi vista pelo usuário.
 * **[!UICONTROL Impressões de Atividade]** (medidas por [!DNL Target]) e **[!UICONTROL Instâncias]** (medidas por [!DNL Analytics]) são iguais, a menos que haja várias chamadas de mbox na mesma página e na mesma atividade. Isso faz com que várias impressões de atividade sejam contadas, mas somente uma única instância.
 
-Para obter mais informações, consulte [Como configurar relatórios do A4T no Analysis Workspace para atividades de Direcionamento automático](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=pt-BR) em *Tutoriais do Adobe Target*.
+Para obter mais informações, consulte [Como configurar relatórios do A4T no Analysis Workspace para atividades de Direcionamento automático](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=pt-BR).
 
 +++
 
@@ -113,7 +113,7 @@ Para obter mais informações, consulte [Como configurar relatórios do A4T no A
 
 [!DNL Reports & Analytics] aplica um modelo de atribuição do mesmo toque a &quot;impressões de atividade&quot; e &quot;conversões de atividade&quot;, enquanto [!DNL Analysis Workspace] exibe as métricas brutas, que podem parecer infladas devido à persistência da dimensão [!DNL Target].
 
-Para avaliar métricas **[!UICONTROL Impressões de Atividade]** e **[!UICONTROL Conversões de Atividade]** precisas em [!DNL Analysis Workspace], verifique se ambas as métricas aplicaram o modelo de atribuição **[!UICONTROL Mesmo toque]**. Os modelos podem ser aplicados clicando na engrenagem das configurações de coluna, habilitando **[!UICONTROL Modelos de atribuição não padrão]** e selecionando **[!UICONTROL Mesmo toque]**. Para obter mais informações sobre atribuição, consulte [visão geral do Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=pt-BR) no *Guia de Ferramentas do Analytics*.
+Para avaliar métricas **[!UICONTROL Impressões de Atividade]** e **[!UICONTROL Conversões de Atividade]** precisas em [!DNL Analysis Workspace], verifique se ambas as métricas aplicaram o modelo de atribuição **[!UICONTROL Mesmo toque]**. Os modelos podem ser aplicados clicando na engrenagem das configurações de coluna, habilitando **[!UICONTROL Modelos de atribuição não padrão]** e selecionando **[!UICONTROL Mesmo toque]**. Para obter mais informações sobre atribuição, consulte [visão geral do Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=pt-BR).
 
 +++
 
@@ -200,7 +200,7 @@ O usuário volta em 1 de abril, visualiza outras cinco páginas e faz uma compra
 
 Ambas as experiências foram vistas antes da conversão, para que ambas recebam &quot;crédito&quot; pelo pedido. No entanto, apenas um pedido ocorreu no sistema, e o total reflete isso. Para os relatórios de [!DNL Target], uma atividade [!DNL Target] não é colocada em relação a outra atividade para ver qual é mais bem-sucedida, portanto, não importa se todas as atividades que o usuário viu receberam crédito. Os resultados de dois itens dentro da única atividade são comparados. Não é possível para um usuário ver experiências diferentes na mesma atividade, portanto, a contaminação cruzada do crédito de pedido não é uma preocupação.
 
-Para obter mais informações, consulte [Variáveis de conversão (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=pt-BR) no *Guia de administração do Analytics*.
+Para obter mais informações, consulte [Variáveis de conversão (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=pt-BR).
 
 +++
 
@@ -244,7 +244,7 @@ Lembre-se dos pontos a seguir ao exibir [!DNL Analytics] relatórios:
 
 * Em geral, como prática recomendada, a janela de relatórios deve começar a partir da data de início da atividade.
 * Se ocorrer uma conversão fora da janela do relatório, ela não estará visível em [!DNL Analytics].
-* Quando estiver na parte &quot;direcionada&quot; do tráfego para atividades de [!UICONTROL Direcionamento automático], os visitantes poderão ver experiências diferentes de uma sessão para outra. Por exemplo, o perfil ou o contexto de um visitante pode ter mudado, e os algoritmos de aprendizado de máquina do [!DNL Target] decidem que o visitante tem mais probabilidade de se converter em uma nova experiência. À medida que os visitantes mudam de experiência para experiência, a contagem de visitas é incrementada para cada experiência vista. Isso é diferente das atividades normais de Teste A/B, onde as experiências são fixadas para um visitante nas visitas.
+* Quando estiver na parte &quot;direcionada&quot; do tráfego para atividades de **[!UICONTROL Direcionamento automático]**, os visitantes poderão ver experiências diferentes de uma sessão para outra. Por exemplo, o perfil ou o contexto de um visitante pode ter mudado, e os algoritmos de aprendizado de máquina do [!DNL Target] decidem que o visitante tem mais probabilidade de se converter em uma nova experiência. À medida que os visitantes mudam de experiência para experiência, a contagem de visitas é incrementada para cada experiência vista. Isso é diferente das atividades normais de Teste A/B, onde as experiências são fixadas para um visitante nas visitas.
 * Se um visitante visualizar várias experiências nas visitas, qualquer conversão será sempre atribuída à última experiência que o visitante viu. Como mencionado, a contagem de visitas aumenta para cada experiência que o visitante viu. Isso pode reduzir artificialmente as taxas de conversão por experiência ao visualizar experiências na dimensão **[!UICONTROL Direcionado]** nos relatórios [!DNL Adobe Analytics].
 
 +++

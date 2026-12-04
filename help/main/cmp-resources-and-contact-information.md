@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1335'
 ht-degree: 76%
 ---
 # Recursos e informações de contato
@@ -42,9 +42,9 @@ Informações sobre recursos adicionais para ajudá-lo a aprender sobre os recur
 
 ## [!UICONTROL Fórum da comunidade do Target] {#concept_9C203A8AED054DFFA9A504811DB6BA42}
 
-Descubra a [!UICONTROL Comunidade Adobe Target]: seu hub para obter insights e colaboração.
+Descubra a **[!UICONTROL Comunidade Adobe Target]**: seu hub para obter insights e colaboração.
 
-O [!UICONTROL Fórum da Comunidade Adobe Target]é o seu destino principal para tudo [!DNL Adobe Targe]t. Quer você esteja apenas começando ou seja um profissional experiente, a comunidade oferece oportunidades valiosas para:
+O **[!UICONTROL Fórum da Comunidade Adobe Target]** é o seu destino para tudo [!DNL Adobe Targe]t. Quer você esteja apenas começando ou seja um profissional experiente, a comunidade oferece oportunidades valiosas para:
 
 * **Explore os recursos do [!DNL Target]**: conheça as práticas recomendadas e descubra novas maneiras de usar o [!DNL Target].
 * **Conecte-se e colabore**: interaja com colegas e especialistas do [!DNL Adobe] para compartilhar insights e resolver desafios juntos.
@@ -57,7 +57,7 @@ Visite o [Fórum da comunidade do Target](https://experienceleaguecommunities.ad
 ## Série de webinars de Noções básicas do Target {#concept_11902FAC95C64479AABE020557A7EEE4}
 
 +++Ver detalhes
-Explore a [[Série de webinários de Noções básicas do Target]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, uma iniciativa de Sucesso do cliente disponibilizada para você pela [!UICONTROL Comunidade da Adobe Target]. Acesse os detalhes de inscrição das próximas sessões e navegue por gravações de webinários anteriores para aprofundar sua compreensão dos recursos do [!DNL Target], das práticas recomendadas e dos casos de uso reais.
+Explore a [[Série de webinários de Noções básicas do Target]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}, uma iniciativa de Sucesso do cliente disponibilizada para você pela **[!UICONTROL Comunidade da Adobe Target]**. Acesse os detalhes de inscrição das próximas sessões e navegue por gravações de webinários anteriores para aprofundar sua compreensão dos recursos do [!DNL Target], das práticas recomendadas e dos casos de uso reais.
 
 +++
 
@@ -142,7 +142,7 @@ Dependendo da configuração de sua solução, talvez algumas opções descritas
 
 ### Feedback {#section_8154D6D712054220A90D85FA8E92933E}
 
-Agradecemos suas sugestões ou comentários sobre esta solução. Ideias e sugestões de aprimoramento podem ser adicionadas à [Comunidade da Experience League do Adobe Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=pt). Clique na guia [!UICONTROL Ideias].
+Agradecemos suas sugestões ou comentários sobre esta solução. Ideias e sugestões de aprimoramento podem ser adicionadas à [Comunidade da Experience League do Adobe Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=pt). Clique na guia **[!UICONTROL Ideias]**.
 
 ### Legal {#section_A6E1844D4AC2485CADBF6D05116E3D59}
 

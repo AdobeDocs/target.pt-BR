@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ A tabela a seguir lista os parâmetros que podem ser classificados em seu domín
 | `at_preview_evaluate_as_true_audience_ids` | String | Empty | Lista de IDs de segmento separadas por sublinhado (&quot;_&quot;) que devem sempre (em nível de direcionamento e relatórios) ser avaliadas como &quot;true&quot; no escopo da solicitação [!DNL Target]. |
 | `_AT_Debug` | String | Janela ou console | Logon no console ou nova janela. |
 | `adobe_mc_ref` |  |  | Passa o URL de referência da página padrão para a nova página. Quando usado com a versão 2.1 (ou posterior) do `AppMeasurement.js`, o [!DNL Adobe Analytics] usa esse valor de parâmetro como o URL de referência na nova página. |
-| `adobe_mc_sdid` |  |  | Passa a [!DNL Supplemental Data Id] (SDID) e a [!DNL Experience Cloud Org Id] da página padrão para a nova página. Transmitir essas IDs permite que o [!UICONTROL Analytics for Target] (A4T) &quot;junte&quot; a solicitação do [!DNL Target] na página padrão com a solicitação do [!DNL Analytics] na nova página. |
+| `adobe_mc_sdid` |  |  | Passa a [!DNL Supplemental Data Id] (SDID) e a [!DNL Experience Cloud Org Id] da página padrão para a nova página. Transmitir essas IDs permite que o **[!UICONTROL Analytics for Target]** (A4T) &quot;junte&quot; a solicitação do [!DNL Target] na página padrão com a solicitação do [!DNL Analytics] na nova página. |
 
 +++
 
@@ -214,12 +214,12 @@ A tabela a seguir lista os vários tipos de atividades e indica se o modo **[!UI
 
 | Tipo de atividade | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL Teste A/B] | Sim | Sim | Sim |
-| [!UICONTROL Alocação automática] | Sim | Sim | Sim |
-| [!UICONTROL Direcionamento automático] | Sim | Sim | Sim |
-| [!UICONTROL Automated Personalization] (AP) | Sim | Sim | Sim |
-| [!UICONTROL Direcionamento de experiência] (XT) | Sim | Sim | Sim |
-| [!UICONTROL Teste multivariado] (MVT) | Sim | Sim | Sim |
-| [!UICONTROL Recomendações] | Sim | Sim | Sim |
+| **[!UICONTROL Teste A/B]** | Sim | Sim | Sim |
+| **[!UICONTROL Alocação automática]** | Sim | Sim | Sim |
+| **[!UICONTROL Direcionamento automático]** | Sim | Sim | Sim |
+| **[!UICONTROL Automated Personalization]** (AP) | Sim | Sim | Sim |
+| **[!UICONTROL Direcionamento de experiência]** (XT) | Sim | Sim | Sim |
+| **[!UICONTROL Teste multivariado]** (MVT) | Sim | Sim | Sim |
+| **[!UICONTROL Recomendações]** | Sim | Sim | Sim |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

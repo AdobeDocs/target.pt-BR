@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '496'
+source-wordcount: '490'
 ht-degree: 6%
 ---
 # Exclusões {#exclusions}
@@ -58,7 +58,7 @@ As regras de exclusão são definidas uma vez e depois se aplicam a cada ativida
 
    >[!NOTE]
    >
-   >O &quot;Número de Itens&quot; relatado para cada exclusão na exibição de lista **[!UICONTROL Exclusões]** é o número de produtos que correspondem às regras da exclusão no [grupo de hosts](/help/main/administrating-target/hosts.md) (ambiente) padrão configurado no Recommendations. Consulte [Planejar e implementar [!DNL Recommendations]](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/recommendations){target=_blank} no *Guia do Desenvolvedor do Adobe Target* para obter informações sobre como alterar o grupo de hosts padrão.
+   >O &quot;Número de Itens&quot; relatado para cada exclusão na exibição de lista **[!UICONTROL Exclusões]** é o número de produtos que correspondem às regras da exclusão no [grupo de hosts](/help/main/administrating-target/hosts.md) (ambiente) padrão configurado no Recommendations. Consulte [Planejar e implementar [!DNL Recommendations]](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/recommendations){target=_blank} para obter informações sobre como alterar o grupo de hosts padrão.
 
 
 1. Clique no ícone **[!UICONTROL Mostrar Filtros]** ( ![Mostrar ícone Filtros](/help/main/assets/icons/Filter.svg) ) e escolha o [ambiente](/help/main/administrating-target/environments.md) desejado na lista suspensa **[!UICONTROL Ambiente]** para visualizar o conteúdo da exclusão nesse ambiente. Por padrão, os resultados do grupo de hosts padrão são exibidos.

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '373'
 ht-degree: 0%
@@ -28,15 +28,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** saiba como pesquisar ofertas de código e de imagens por palavra-chave na biblioteca [!UICONTROL Ofertas] do [!DNL Adobe Target] e como refinar os resultados com filtros.
+**Nesta página:** saiba como pesquisar ofertas de código e de imagens por palavra-chave na biblioteca **[!UICONTROL Ofertas]** do [!DNL Adobe Target] e como refinar os resultados com filtros.
 
 >[!ENDSHADEBOX]
 
-A biblioteca [!UICONTROL Ofertas] de [!DNL Adobe Target] pode ser pesquisada por palavra-chave para localizar ofertas de código e de imagem. Os filtros refinam os resultados.
+A biblioteca **[!UICONTROL Ofertas]** de [!DNL Adobe Target] pode ser pesquisada por palavra-chave para localizar ofertas de código e de imagem. Os filtros refinam os resultados.
 
 ## Pesquisar ofertas de código por palavra-chave
 
-Uma pesquisa por palavra-chave na página [!UICONTROL Ofertas de código] localiza as ofertas de código por nome ou por seus caminhos e marcas da AEM.
+Uma pesquisa por palavra-chave na página **[!UICONTROL Ofertas de código]** localiza as ofertas de código por nome ou por seus caminhos e marcas da AEM.
 
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
 1. Digite as palavras-chave na caixa **[!UICONTROL Pesquisar em]**.
@@ -49,10 +49,10 @@ Uma pesquisa por palavra-chave na página [!UICONTROL Ofertas de código] locali
 
 ## Pesquisar ofertas de imagem por palavra-chave {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-Uma pesquisa por palavra-chave na página [!UICONTROL Ofertas de imagem] localiza ofertas de imagem e os filtros do painel de pesquisa restringem os resultados por propriedades de arquivo, status e pontuações.
+Uma pesquisa por palavra-chave na página **[!UICONTROL Ofertas de imagem]** localiza ofertas de imagem e os filtros do painel de pesquisa restringem os resultados por propriedades de arquivo, status e pontuações.
 
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de imagem]**.
-1. (Opcional) Para alternar entre a [!UICONTROL Exibição de Cartão] e a [!UICONTROL Exibição de Lista], clique no ícone [!UICONTROL Exibição de Cartão] ( ![ícone de exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone [!UICONTROL Exibição de Lista] ( ![ícone de exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca [!UICONTROL Ofertas].
+1. (Opcional) Para alternar entre a **[!UICONTROL Exibição de Cartão]** e a **[!UICONTROL Exibição de Lista]**, clique no ícone **[!UICONTROL Exibição de Cartão]** ( ![ícone de exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone **[!UICONTROL Exibição de Lista]** ( ![ícone de exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca **[!UICONTROL Ofertas]**.
 1. Clique no ícone **[!UICONTROL Somente conteúdo]** ( ![Ícone Somente conteúdo](/help/main/assets/icons/RailLeft.svg) ) no canto superior esquerdo para exibir a caixa de pesquisa.
 1. Na caixa de pesquisa, digite uma palavra-chave para os ativos a serem localizados e pressione **[!UICONTROL Enter]**.
 1. (Condicional) Para refinar a pesquisa, use o painel **[!UICONTROL Filtros e opções]** no lado esquerdo.

@@ -24,254 +24,234 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '1937'
-ht-degree: 43%
+source-wordcount: '1932'
+ht-degree: 14%
 ---
-# Introdução às configurações de relatório
+# Introdução às configurações de relatório {#report-settings}
 
-Informações para ajudar a definir os elementos que você deseja que apareçam em seu relatório no [!DNL Adobe Target]. As definições de relatório podem ser salvas para uso posterior.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como salvar predefinições de relatório, escolher a métrica, o público-alvo e o intervalo de datas de um relatório e usar as configurações, o modo de exibição de tabela e as opções de modo de exibição de gráfico.
+
+>[!ENDSHADEBOX]
+
+As configurações de relatório determinam os elementos que aparecem em um relatório em [!DNL Adobe Target], como a métrica, o público-alvo, o intervalo de datas, a metodologia de contagem e a exibição. As configurações do relatório podem ser salvas como predefinições para uso posterior.
 
 Para exibir um relatório:
 
 1. Clique em **[!UICONTROL Atividades]** e depois clique na atividade desejada na lista.
+
 1. Clique na guia **[!UICONTROL Relatórios]**.
 
    ![Interface de relatórios](/help/main/c-reports/c-report-settings/assets/report-ui-refresh.png)
 
 ## Predefinição do Target {#section_51F67341465045BEB4F1A2FB638A8EB1}
 
-Você pode salvar até dez predefinições diferentes de um relatório de atividade individual, após configurá-lo como desejado (métricas, intervalos de datas, públicos-alvo, configurações avançadas e assim por diante). Todos os usuários do [!DNL Target] podem exibir, editar e excluir as várias predefinições, independentemente de quem as criou.
+Após configurar o relatório de uma atividade individual como desejado (métricas, intervalos de datas, públicos-alvo, configurações avançadas e assim por diante), é possível salvar até dez predefinições diferentes. Todos os usuários do [!DNL Target] podem exibir, editar e excluir as predefinições, independentemente de quem as criou.
 
-Você também pode configurar um relatório de atividade individual, como desejado, e depois salvar essa configuração como sua predefinição padrão/favorita. A partir de agora, esta será a exibição apresentada sempre que você visualizar o relatório dessa atividade.
+Você também pode salvar a configuração como sua predefinição padrão (favorita). Essa é a exibição exibida sempre que você exibe o relatório dessa atividade.
 
-### Criar uma predefinição ou uma predefinição padrão
+### Criar e gerenciar predefinições
 
-1. Configure o relatório de atividade conforme desejado.
+1. Configure o relatório da atividade conforme desejado.
 
-   As configurações disponíveis, incluindo métricas, intervalos de datas, públicos-alvo, configurações avançadas e assim por diante, são explicadas abaixo.
+   As configurações disponíveis são descritas nas seções a seguir.
 
 1. Ao lado de **[!UICONTROL Predefinição do Target]**, clique no ícone **[!UICONTROL Mais Opções]** ( ![Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Salvar como Novo]**.
 
-   A caixa de diálogo [!UICONTROL Criar predefinição] é exibida.
+   A caixa de diálogo **[!UICONTROL Criar predefinição]** é exibida.
 
    ![Caixa de diálogo Nova predefinição](/help/main/c-reports/c-report-settings/assets/report_preset_dialog-new.png)
 
-1. Revise as informações nas seções **[!UICONTROL Filtros]** para garantir que o relatório esteja configurado como desejado e especifique o **[!UICONTROL Nome de Predefinição]** (até 50 caracteres).
-1. (Condicional) Se desejar que isso seja o modo de exibição de relatório padrão/favorito, deslize o botão **[!UICONTROL Definir como predefinição padrão]** para a posição Ativado.
+1. Adicione um **[!UICONTROL Nome de predefinição]** e revise as informações na seção **[!UICONTROL Filtros]** para garantir que o relatório esteja configurado como desejado.
+
+1. (Condicional) Para tornar essa predefinição sua exibição de relatório padrão, deslize a opção **[!UICONTROL Definir como predefinição padrão]** para a posição Ativado.
+
 1. Clique em **[!UICONTROL Criar]**.
 
-### Selecionar uma predefinição diferente
+1. Para trabalhar com uma predefinição existente, siga um destes procedimentos:
 
-Selecione a predefinição desejada na lista suspensa **[!UICONTROL Predefinição do Target]**.
+   * **Select uma predefinição:** Select a predefinição desejada da lista suspensa **[!UICONTROL Predefinição do Target]**.
+   * **Edite uma predefinição:** aplique a predefinição ao Select e edite a configuração do relatório conforme desejado. Após editar a configuração e clicar em **[!UICONTROL Salvar]**, um asterisco ( &#42; ) será exibido depois do nome predefinido para indicar que a predefinição foi alterada. Para criar uma nova predefinição a partir das alterações, clique no ícone **[!UICONTROL Mais Opções]** ( ![Ícone Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Atualizar]**.
 
-### Editar uma predefinição
+     ![Caixa de diálogo Nova predefinição](/help/main/c-reports/c-report-settings/assets/report_preset.png)
 
-1. Selecione a predefinição que deseja editar.
-1. Edite a configuração do relatório como desejado (métricas, intervalos de datas, públicos-alvo, configurações avançadas e assim por diante).
-
-   Depois de clicar em [!UICONTROL Salvar] depois de editar a configuração do relatório, um asterisco ( &#42; ) será exibido depois do nome predefinido para indicar que a predefinição foi alterada.
-
-1. Clique no ícone **[!UICONTROL Mais Opções]** ( ![Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Salvar como Novo]** para criar uma nova predefinição.
-
-### Excluir uma predefinição
-
-1. Selecione a predefinição que deseja excluir.
-1. Clique no ícone **[!UICONTROL Mais Opções]** ( ![Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Excluir]**.
-
-1. Clique novamente em **[!UICONTROL Excluir]** para confirmar a exclusão (as predefinições excluídas não podem ser recuperadas).
+   * **Excluir uma predefinição:** no Select, clique no ícone **[!UICONTROL Mais Opções]** ( ![Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) > **[!UICONTROL Excluir]** e em **[!UICONTROL Excluir]** novamente para confirmar. As predefinições excluídas não podem ser recuperadas.
 
 ### Tratamento de erros de predefinição
 
-Alertas e mensagens dentro de relatórios informam se uma predefinição se tornar inválida. O alerta ou a mensagem instrui a escolher outro público-alvo, métrica, grupo de hosts ou experiência para tornar uma predefinição válida.
+Alertas e mensagens dentro de relatórios indicam quando uma predefinição se torna inválida. O alerta ou a mensagem instrui a escolher outro público-alvo, métrica, grupo de hosts ou experiência para tornar uma predefinição válida.
 
-A lista a seguir descreve algumas das situações que podem fazer com que uma predefinição se torne inválida:
+Uma predefinição pode se tornar inválida nas seguintes situações:
 
 * Um público-alvo do relatório foi removido da atividade, mas é referenciado na definição predefinida.
-* Uma (ou mais) métrica foi excluída, mas referenciada na definição predefinida. Por exemplo, você pode excluir uma ou mais métricas da atividade e, em seguida, adicionar novas métricas.
-* Um (ou mais) grupo de hosts (ambiente) não existe, mas é referenciado na definição predefinida.
-* Uma (ou mais) experiência foi excluída depois que a predefinição foi criada, mas é referenciada na definição predefinida.
-* Uma predefinição é semanticamente inválida, pois as entidades referenciadas ainda existem, mas foram atualizadas de forma a alterar a definição semântica da predefinição. Por exemplo, suponha que você crie inicialmente uma predefinição chamada &quot;Receita no Chrome&quot;. Posteriormente, você atualiza a atividade para medir a Métrica de conversão, em vez da Receita. Essa atualização na definição de atividade invalida semanticamente a definição da predefinição.
+* Uma ou mais métricas foram excluídas, mas são mencionadas na definição predefinida. Por exemplo, você pode excluir uma ou mais métricas da atividade e, em seguida, adicionar novas métricas.
+* Um ou mais grupos de hosts (ambientes) não existem, mas são referenciados na definição predefinida.
+* Uma ou mais experiências foram excluídas após a criação da predefinição, mas são mencionadas na definição da predefinição.
+* As entidades referenciadas ainda existem, mas foram atualizadas de forma a alterar o significado da definição predefinida. Por exemplo, suponha que você crie uma predefinição chamada &quot;Receita no Chrome&quot; e atualize posteriormente a atividade para medir a métrica **[!UICONTROL Conversão]** em vez de **[!UICONTROL Receita]**. Essa atualização invalida a definição da predefinição semanticamente.
 
-## [!UICONTROL Métrica de relatório] {#section_894ABD7148244806B7CE556EBBA2AD62}
+## Barra de ferramentas Relatório {#report-toolbar}
 
-Clique na lista suspensa **[!UICONTROL Métrica do relatório]** para selecionar outra [métrica de sucesso](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) ou várias métricas para exibir no gráfico.
+A barra de ferramentas do relatório permite escolher o que o relatório exibe e como é salvo, atualizado ou baixado.
 
-Por padrão, a métrica principal é determinada na configuração de métricas de sucesso ao criar a atividade. Se você alterar a configuração e salvar novamente a atividade, a métrica principal da geração de relatórios será atualizada.
+![Barra de ferramentas de relatórios](/help/main/c-reports/c-report-settings/assets/report-toolbar.png)
 
-Para obter mais informações sobre como selecionar várias métricas para exibir em relatórios, consulte [Exibir Várias Métricas em um Relatório](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#concept_9E3C3F6F3EC1412FAF252975AC0720B7).
+| # | Campo | Detalhes |
+|--- |--- |--- |
+| 1 | **[!UICONTROL Predefinições]** | O Select cria uma predefinição salva na lista suspensa. Consulte [Criar e gerenciar predefinições](#create-and-manage-presets). |
+| 2 | **[!UICONTROL Mais Opções]** ( ![ícone Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) | Acesse as opções **[!UICONTROL Salvar como Novo]** e **[!UICONTROL Excluir]**. |
+| 3 | **[!UICONTROL Métrica de relatório]** | Select uma [métrica de sucesso](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) diferente ou várias métricas para exibir no gráfico. Por padrão, a métrica primária é aquela determinada na configuração de métricas de sucesso ao criar a atividade. Se você alterar a configuração e salvar a atividade novamente, a métrica principal do relatório será atualizada. Para obter mais informações sobre como selecionar várias métricas, consulte [Exibir várias métricas em um relatório](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
+| 4 | **[!UICONTROL Público-alvo]** | Alterar o público exibido no relatório. Para obter mais informações, consulte [Públicos-alvo](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 5 | **[!UICONTROL Intervalo de datas predefinido]** | Escolha um intervalo de datas predefinido. Consulte [Intervalo de datas](#date-range). |
+| 6 | **[!UICONTROL Data inicial]** | Exibe a data de início do intervalo de datas atual do relatório. |
+| 7 | **[!UICONTROL Data de término]** | Exibe a data final do intervalo de datas atual do relatório. Clique no ícone **[!UICONTROL Calendário]** ( ![Ícone de calendário](/help/main/assets/icons/Calendar.svg) ) para selecionar novas datas de **[!UICONTROL Início]** e **[!UICONTROL Término]**. |
+| 8 | **[!UICONTROL Configurações de Relatório]** ( ![ícone de Configurações de Relatório](/help/main/assets/icons/Setting.svg) ) | Configure a metodologia de contagem, o controle, o ambiente e muito mais. Consulte [Configurações do relatório](#section_D99CE462107D45CABE0960F820E1E972). |
+| 9 | **[!UICONTROL Baixar]** ( ![Ícone de download](/help/main/assets/icons/Download.svg) ) | Baixe os dados do relatório no formato [!DNL .csv] para permitir uma importação rápida para Excel, Access ou outros programas de análise de dados. Para obter mais informações, consulte [Fazendo download de dados em um arquivo CSV](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md). |
+| 10 | **[!UICONTROL Atualizar]** ( ![Ícone Atualizar](/help/main/assets/icons/Refresh.svg) ) | Atualizar a tabela e a exibição de gráfico do relatório sem atualizar a página inteira, sua configuração ou seu intervalo de datas. |
 
-## [!UICONTROL Público-alvo] {#section_70926EB4618945D9AFF2B0564FF3717B}
+### Intervalo de data {#section_A410A768403C4E01891F95CB357E63ED}
 
-Clique na lista suspensa **[!UICONTROL Público-alvo]** para alterar o público-alvo exibido no relatório.
-
-Para obter mais informações, consulte [Públicos-alvo](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522).
-
-## [!UICONTROL Intervalo de datas predefinido]
-
-Clique na lista suspensa **[!UICONTROL Intervalo de datas predefinido]** para escolher intervalos de datas predefinidos.
-
-Selecione as datas **[!UICONTROL Iniciais]** e **[!UICONTROL Finais]** para o relatório. Você também pode usar os intervalos **[!UICONTROL Início da atividade]** e **[!UICONTROL Início da atividade - Fim da atividade]**.
-
-Os intervalos de datas predefinidos incluem: Últimos 7 dias, Últimos 15 dias ou Últimos 30 dias. Esses intervalos de datas predefinidos são intervalos acumulados. Se a data inicial for menor que o número de dias escolhido, o calendário exibirá o intervalo da data inicial, mas será aplicado assim que a data inicial for mais antiga que o número de dias escolhido à medida que a duração da atividade aumentar.
+Você pode selecionar o intervalo **[!UICONTROL Últimos 7 Dias]**, **[!UICONTROL Últimos 15 Dias]**, **[!UICONTROL Últimos 30 Dias]** ou os intervalos **[!UICONTROL Início da Atividade]** e **[!UICONTROL Início da Atividade - Fim da Atividade]**. Esses intervalos são contínuos: se a data de início da atividade for anterior ao número de dias escolhido, o calendário exibirá o intervalo a partir da data de início. O intervalo é rolado para a frente assim que a data de início se torna mais antiga que o número de dias escolhido à medida que a duração da atividade aumenta.
 
 Os relatórios têm as seguintes restrições de data:
 
-* A data de início do relatório deve ficar dentro dos últimos dois anos.
-* Os relatórios do grupo de ofertas são limitados a 99 dias a partir do dia atual.
-* Os relatórios por hora estão limitados a 15 dias.
+| Relatório | Restrição |
+|--- |--- |
+| Todos os relatórios | A data de início deve estar nos últimos dois anos. |
+| Relatórios do grupo de ofertas | Limitado a 99 dias a partir da data atual. |
+| Relatórios por hora | Limitado a 15 dias. |
 
-## Intervalo de datas {#section_A410A768403C4E01891F95CB357E63ED}
+### Configurações do relatório {#section_D99CE462107D45CABE0960F820E1E972}
 
-A caixa [!UICONTROL Intervalo de datas] exibe o intervalo de datas atual do relatório. Clique no ícone **[!UICONTROL Calendário]** ( ![Ícone de calendário](/help/main/assets/icons/Calendar.svg) ) para exibir um calendário que permita alterar o intervalo de datas do relatório.
+As opções disponíveis variam de acordo com o tipo de atividade selecionado. Para definir as configurações do relatório:
 
-## Configurações {#section_D99CE462107D45CABE0960F820E1E972}
+1. Clique no ícone **[!UICONTROL Configurações do Relatório]** ( ![Ícone Configurações do Relatório](/help/main/assets/icons/Setting.svg) ) (**8** na ilustração).
 
-Para definir configurações de relatório:
+1. Faça as alterações desejadas, conforme descrito nas seguintes opções:
 
-1. Clique no ícone **[!UICONTROL Configurações do Relatório]** ( ![ícone Configurações do Relatório](/help/main/assets/icons/Setting.svg) ) e faça as alterações desejadas (conforme explicado abaixo).
+   +++ Metodologia de contagem
+
+   Select a metodologia desejada: **[!UICONTROL Visitantes]**, **[!UICONTROL Visitas]** ou **[!UICONTROL Impressões de Atividade]**.
+
+   A metodologia de contagem também pode ser escolhida para o gráfico do relatório, ao exibir um relatório no modo de gráfico. Para fazer isso, clique na lista suspensa **[!UICONTROL Minha meta primária]** e selecione a metodologia de contagem. A metodologia é a mesma que a selecionada na caixa de diálogo **[!UICONTROL Configurações do Relatório]**. A metodologia de contagem para gráficos não tem suporte para atividades de **[!UICONTROL Automated Personalization]** (AP).
+
+   Considere os seguintes avisos:
+
+   * Para [**[!UICONTROL atividades de Direcionamento automático &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), não há opção para selecionar&#x200B;**[!UICONTROL &#x200B; Visitantes &#x200B;]**&#x200B;como a metodologia de contagem.**[!UICONTROL &#x200B; Direcionamento automático &#x200B;]**&#x200B;é o único tipo de atividade que você não pode plotar por visitantes.
+   * Para atividades que usam o [Analytics como fonte de relatórios (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), não é possível plotar visitantes, visitas ou impressões cumulativamente.
+
+   +++
+
+   +++ Controle
+
+   Select a experiência de controle a ser usada ao calcular e comparar aumentos.
+
+   +++
+
+   +++ Ambiente
+
+   Select o ambiente (grupo de hosts) a ser usado para o relatório. Para obter mais informações, consulte [Hosts](/help/main/administrating-target/hosts.md#hosts).
+
+   Se sua organização usar o [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=pt-BR){target=_blank} (AEP) para enviar dados de métricas para [!DNL Target], o ambiente na sequência de dados do AEP deverá corresponder ao ambiente nas configurações de relatório do [!DNL Target].
+
+   +++
+
+   +++ Excluir valores extremos
+
+   A opção **[!UICONTROL Excluir Valores Extremos]** aplica-se apenas a atividades com tipos de métricas **[!UICONTROL Receita]** e **[!UICONTROL Envolvimento]**. Para obter mais informações, consulte [Exceto pedidos extremos](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values).
+
+   +++
+
+   +++ Redefinir dados do relatório
+
+   Clique em **[!UICONTROL Redefinir dados de relatório]** para remover dados de relatórios antigos. Os visitantes atuais permanecem na atividade. Esta opção está disponível somente para usuários com permissões de **[!UICONTROL Aprovador]**.
+
+   >[!IMPORTANT]
+   >
+   >Essa é uma ação permanente que não pode ser desfeita.
+
+   +++
+
+   +++ Dimensão
+
+   Select a dimensão: Receita por visitante (RPV), Taxa de pedido, Valor médio de pedido (AOV) ou Vendas totais.
+
+   +++
+
 1. Clique em **[!UICONTROL Salvar]** ao concluir.
-
-Dependendo do tipo de atividade selecionada, as opções variam:
-
-### Metodologia de contagem
-
-Selecione a metodologia desejada:
-
-* Visitantes
-* Visitas
-* Impressões de atividade
-
-### Controle
-
-Selecione a experiência de controle a ser usada ao calcular e comparar o aumento.
-
-### Ambiente {#environment}
-
-Selecione o ambiente (grupo de hosts) a ser usado para o relatório. Para obter mais informações, consulte [Hosts](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E).
-
->[!NOTE]
->
->Se sua organização estiver usando o [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=pt-BR){target=_blank} (AEP) para enviar dados de métricas para [!DNL Target], o ambiente na sequência de dados do AEP deverá corresponder ao ambiente nas configurações de relatório do [!DNL Target].
-
-### Redefinir dados do relatório
-
-Clique em [!UICONTROL Redefinir dados de relatório]. Redefina os dados de relatórios para remover os dados antigos. Os visitantes atuais permanecem na atividade.  Esta opção está disponível somente para aqueles com permissões de [!UICONTROL Aprovador].
-
->[!IMPORTANT]
->
->Essa é uma ação permanente que não pode ser desfeita.
-
-Excluir valores extremos
-
-A opção [!UICONTROL Excluir valores extremos] aplica-se somente a atividades com métricas do tipo receita e envolvimento. Para obter mais informações, consulte [Exceto pedidos extremos](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#task_2AE7743FFCDD466DAEEB720BE5F33DAA).
-
-## Baixar {#section_77E65C50BAAF4AB79242DB3A8778ADEF}
-
-Clique no ícone **[!UICONTROL Baixar]** ( ![Ícone Baixar](/help/main/assets/icons/Download.svg) ) para baixar dados de relatório em um formato [!DNL .csv] e permitir uma importação rápida para Excel, Access ou outros programas de análise de dados.
-
-Para obter mais informações, consulte [Fazendo download de dados em um arquivo CSV](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md).
-
-## Atualizar {#section_E203729F2F314DF3856D2EE67C60B370}
-
-Clique no ícone **[!UICONTROL Atualizar]** ( ![Ícone Atualizar](/help/main/assets/icons/Refresh.svg) ) para atualizar a tabela e a exibição em gráfico de um relatório sem atualizar a página inteira, sua configuração ou seu intervalo de datas.
-
-## Mais opções {#section_AB1B5C695D7045A0A0AC0E2698D2E7DE}
-
-Clique no ícone **[!UICONTROL Mais Opções]** ( ![Ícone Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) para acessar as opções [!UICONTROL Salvar como Novo] e [!UICONTROL Excluir].
 
 ## Exibir opções
 
-É possível exibir o relatório em vários formatos, dependendo do tipo de atividade. Selecione a opção desejada.
+Dependendo do tipo de atividade, é possível exibir o relatório em vários formatos. Select o ícone desejado:
 
-* **Exibição em tabela**: clique no ícone **[!UICONTROL Exibição em tabela]** ( ![ícone de Exibição em tabela](/help/main/assets/icons/Table.svg) ) para exibir o relatório como uma tabela.
-* **Exibição em gráfico**: clique no ícone **[!UICONTROL Exibição em gráfico]** ( ![Ícone de exibição em gráfico](/help/main/assets/icons/GraphTrend.svg) ) para exibir o relatório como um gráfico.
-* **Segmentos automatizados**:(Disponível somente para atividades de [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Direcionamento automático] (AT).) Clique no ícone **[!UICONTROL Segmentos automatizados] ( ![Ícone de Segmentos automatizados](/help/main/assets/icons/AutomatedSegment.svg) ) para exibir o [relatório de Segmentos automatizados](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md).
-* **Atributos importantes**: (Disponível somente para atividades de [!DNL Automated Personalization] (AP) e [!UICONTROL Direcionamento automático] (AT).) Clique no ícone de **[!UICONTROL Atributos importantes]** ( ![ícone de Atributos importantes](/help/main/assets/icons/ViewList.svg) ) para exibir o [relatório de Atributos importantes](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md).
+| Exibir | Detalhes |
+|--- |--- |
+| **[!UICONTROL Modo de Exibição de Tabela]** ( ![ícone do Modo de Exibição de Tabela](/help/main/assets/icons/Table.svg) ) | Exibe o relatório como uma tabela. |
+| **[!UICONTROL Exibição em gráfico]** ( ![ícone de Exibição em gráfico](/help/main/assets/icons/GraphTrend.svg) ) | Exibe o relatório como um gráfico. |
+| **[!UICONTROL Segmentos automatizados]** ( ![ícone de Segmentos automatizados](/help/main/assets/icons/AutomatedSegment.svg) ) | Exibe o [relatório de Segmentos automatizados](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). Disponível somente para atividades de **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Direcionamento automático]** (AT). |
+| **[!UICONTROL Atributos importantes]** ( ![ícone de Atributos importantes](/help/main/assets/icons/ViewList.svg) ) | Exibe o [relatório de Atributos Importantes](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Disponível somente para atividades de **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Direcionamento automático]** (AT). |
 
-## Média de aumento, Limites de aumento e Intervalo de confiança {#section_0D87615B1D3344B3858BA494EEBC16FB}
+## Opções de exibição de tabela
 
-Os relatórios incluem vários pontos de dados e representações de visualização que entendem os limites de aumento e o nível de confiança associados à sua atividade. Isso ajuda você a determinar um vencedor com mais precisão.
+### Média de aumento, Limites de aumento e Intervalo de confiança {#section_0D87615B1D3344B3858BA494EEBC16FB}
 
-Para obter mais informações, consulte [Cálculos estatísticos em testes A/Bn](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
+Os relatórios incluem vários pontos de dados e visualizações que mostram os limites de aumento e o nível de confiança associado à sua atividade. Esses elementos ajudam a determinar um vencedor com mais precisão. Para obter mais informações, consulte [Cálculos estatísticos em testes A/Bn](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
 
 Considere o seguinte:
 
-* Disponível somente ao exibir relatórios na [!UICONTROL Exibição de tabela].
+* Este recurso está disponível somente quando você exibe relatórios em **[!UICONTROL Exibição de Tabela]**.
 * Este recurso não está disponível para atividades que usam o [Analytics como fonte de relatórios (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-## Contribuição de localização {#section_5832F126AC114AE1ABFFF4D9B904393B}
+### Contribuição de localização {#section_5832F126AC114AE1ABFFF4D9B904393B}
 
-Clique no ícone da [[!UICONTROL Contribuição de localização]](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) ( ![Contribuição de localização](/help/main/assets/icons/LocationContribution.svg) ) para que o relatório mostre a contribuição por localização para as atividades de Teste multivariado (MVT).
+Clique no ícone de [**[!UICONTROL Contribuição de localização]**](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) ( ![Contribuição de localização](/help/main/assets/icons/LocationContribution.svg) ) para que o relatório mostre a contribuição por localização para as atividades de Teste Multivariado (MVT).
 
-## Experiências {#section_3A450DE1FA7E43F0AAB73165EC3D1C34}
+## Opções de exibição de gráfico
 
-Disponível somente ao exibir o relatório na [!UICONTROL Exibição em gráfico].
+As opções a seguir estão disponíveis somente quando você exibe o relatório em **[!UICONTROL Exibição em Gráfico]**.
 
-Marque ou desmarque as experiências à esquerda do gráfico para exibir ou ocultar as experiências correspondentes no gráfico.
+### Experiências {#section_3A450DE1FA7E43F0AAB73165EC3D1C34}
 
-## Média móvel {#section_59066693158C4433B87D07402C2BC6CD}
+Select ou desmarque experiências no lado esquerdo do gráfico para exibir ou ocultar as experiências correspondentes no gráfico.
 
-Disponível somente ao exibir o relatório na [!UICONTROL Exibição em gráfico].
+### Média móvel {#section_59066693158C4433B87D07402C2BC6CD}
 
-&quot;Média de execução&quot; reflete as conversões cumulativas (do início da janela de relatórios para a data representada no gráfico) divididas pelos visitantes cumulativos.
+A média em execução reflete as conversões cumulativas (do início da janela de relatórios até a data representada no gráfico) divididas pelos visitantes cumulativos.
 
-Selecione a exibição de gráfico desejada:
+Select a visualização de gráfico desejada na lista suspensa. O nome dessa lista suspensa varia dependendo da exibição selecionada, e é um dos seguintes:
 
-* Média móvel
-* Executar aumento médio
-* Diariamente
-* Aumento diário
+* **[!UICONTROL Média móvel]**
+* **[!UICONTROL Aumento Médio de Execução]**
+* **[!UICONTROL Diariamente]**
+* **[!UICONTROL Aumento Diário]**
 
-O nome dessa lista suspensa varia dependendo da exibição selecionada, mas será uma das exibições listadas acima.
+Como padrão, o gráfico é criado em modo **[!UICONTROL Diário]**. Para alterar o modo, clique na lista suspensa **[!UICONTROL Diariamente]** e selecione uma opção cumulativa. O nome dessa lista suspensa varia dependendo do modo selecionado.
 
-## Metodologia de contagem {#section_01B0ED5665C74AE1AE97259800190C3E}
+Há quatro modos para atividades de **[!UICONTROL Direcionamento automático]**: **[!UICONTROL Controle diário]**, **[!UICONTROL Direcionado diário]**, **[!UICONTROL Controle cumulativo]** e **[!UICONTROL Direcionado cumulativo]**.
 
-Disponível somente ao exibir o relatório na [!UICONTROL Exibição em gráfico].
+### Ordem de plotagem
 
-É possível escolher a metodologia de contagem de gráficos nos relatórios. Observe que isso não é suportado para atividades de [!UICONTROL Automated Personalization] (AP).
+A ordem padrão na qual o gráfico é plotado depende do tipo de atividade:
 
-Para acessar a opção [!UICONTROL Metodologia de contagem], ao exibir um relatório em modo de gráfico, clique na lista suspensa **[!UICONTROL Minha meta primária]**, em seguida, selecione a metodologia de contagem.
+| Tipo de atividade | Pedido |
+|--- |--- |
+| **[!UICONTROL Teste A/B]** (incluindo **[!UICONTROL Alocação automática]** e **[!UICONTROL Automated Personalization]**) | Ordem de criação da experiência, em ordem decrescente. |
+| **[!UICONTROL Direcionamento de experiência]** (XT) | Ordem das experiências na atividade. |
+| **[!UICONTROL Teste multivariado]** (MVT) | Em ordem alfabética por nome de experiência. |
+| **[!UICONTROL Recomendações]** | Ordem de criação da experiência, em ordem decrescente. |
 
-A metodologia de contagem será a mesma que a selecionada na caixa de diálogo [!UICONTROL Configurações], descrita acima.
-
-Como padrão, o gráfico é criado em modo [!UICONTROL Diário].
-
-Você pode alterar o modo clicando na lista suspensa [!UICONTROL Diariamente] e selecionando uma opção cumulativa.
-
->[!NOTE]
->
->O nome dessa lista suspensa varia dependendo do modo selecionado.
-
-Há quatro modos para atividades de [!UICONTROL Direcionamento automático]: [!UICONTROL Controle diário], [!UICONTROL Direcionado diário], [!UICONTROL Controle cumulativo] e [!UICONTROL Direcionado cumulativo].
-
-A seguir, a ordem padrão na qual o gráfico é criado:
-
-* **[!UICONTROL Teste A/B] (incluindo [!UICONTROL Alocação automática] e [!UICONTROL Automated Personalization])**: ordem da criação da experiência, em ordem decrescente.
-* **[!UICONTROL Direcionamento de experiência] (XT)**: ordem das experiências na atividade.
-* **[!UICONTROL Teste multivariado] (MVT)**: alfabético por nome de experiência.
-* **[!UICONTROL Recomendações]**: ordem da criação da experiência, em ordem decrescente.
-
-Ao trabalhar com as opções da [!UICONTROL Metodologia de contagem], considere as seguintes limitações:
-
-* Para [[!UICONTROL atividades de Direcionamento automático]](/help/main/c-activities/auto-target/auto-target-to-optimize.md), não há opção para selecionar &quot;Visitantes&quot; como a metodologia de contagem. [!UICONTROL Direcionamento automático] é o único tipo de atividade que você não pode plotar por visitantes.
-* Para atividades que usam o [Analytics como fonte de relatórios (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), não é possível plotar Visitante, Visita ou Impressão cumulativamente.
-
-## Trabalhar com gráficos com mais de 16 experiências na atividade
+### Gráficos com mais de 16 experiências
 
 Se uma atividade tem menos de 16 experiências, cada experiência é representada em uma cor diferente no gráfico.
 
-Se uma atividade tiver mais de 16 experiências, as linhas coloridas das primeiras 16 são exibidas no gráfico. As experiências restantes estão cinzas no painel Experiências à esquerda e nenhuma linha de gráfico correspondente é exibida no gráfico. As linhas para somente 16 experiências podem ser mostradas em qualquer momento.
+Se uma atividade tiver mais de 16 experiências, as linhas coloridas para as primeiras 16 experiências serão exibidas no gráfico (algumas linhas se sobrepõem, portanto, parece que há menos de 16 linhas). As linhas para somente 16 experiências podem ser mostradas em qualquer momento. Um ponto colorido ao lado de cada nome de experiência no painel **[!UICONTROL Experiências]**, no lado esquerdo, indica que a linha de plotagem da experiência é exibida na cor correspondente.
 
-Se você passa o cursor do mouse sobre as experiências em cinza, uma nova linha de gráfico cinza, correspondente à tais experiências, é exibida temporariamente no gráfico. Para exibir em cores a linha de gráfico de uma experiência cinza, você pode desmarcar uma experiência colorida, ao clicar no nome dela, e, em seguida, selecionar a experiência em cinza desejada ao clicar no nome dela.
+As experiências restantes estão esmaecidas no painel **[!UICONTROL Experiências]** e nenhuma linha de plotagem correspondente é exibida no gráfico. Ao rolar para baixo no painel **[!UICONTROL Experiências]**, os nomes das experiências de 17 a 26 ficam esmaecidos, conforme mostrado na seguinte ilustração:
 
-O gráfico exibe as linhas para as primeiras 16 experiências (algumas se sobrepõem, então parece que há menos de 16 linhas). O ponto colorido no painel Experiências à esquerda, perto de cada nome da experiência, indica que a linha do gráfico da experiência é exibida na cor correspondente.
+Se você passar o mouse sobre uma experiência acinzentada, uma nova linha cinza correspondente a essa experiência será exibida temporariamente no gráfico.
 
-Ao rolar para baixo no painel Experiências, você observará que os nomes das experiências de 17 a 26 estão esmaecidos, como mostrado na ilustração a seguir:
-
-Se você passa o cursor do mouse sobre uma experiência em cinza, uma nova linha de gráfico cinza, correspondente à tal experiência, é exibida temporariamente no gráfico.
-
-Suponha que você deseja exibir a linha de plotagem para a Experiência R e não deseja ver a linha para a Experiência P. Você pode clicar no nome da Experiência P para desmarcá-la e, em seguida, clicar no nome da Experiência R para selecioná-la, conforme mostrado abaixo:
+Para exibir a linha de plotagem de uma experiência acinzentada em cores, desmarque uma experiência que é exibida em cores clicando no nome e selecione a experiência acinzentada desejada clicando no nome. Por exemplo, suponha que você deseja exibir a linha de plotagem para a Experiência R e não deseja ver a linha para a Experiência P. Clique no nome da Experiência P para desmarcá-la e clique no nome da Experiência R para selecioná-la, conforme mostrado abaixo:
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

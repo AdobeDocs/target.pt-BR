@@ -37,31 +37,31 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1391'
+source-wordcount: '1372'
 ht-degree: 4%
 ---
 # Suporte do A4T para atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático] {#a4t-auto-allocate-auto-target}
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como configurar as atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático] que usam [!DNL Analytics] como fonte de relatórios (A4T), quais métricas de meta são suportadas e quais limitações se aplicam.
+**Nesta página:** Saiba como configurar as atividades de **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]** que usam [!DNL Analytics] como fonte de relatórios (A4T), quais métricas de meta são suportadas e quais limitações se aplicam.
 
 >[!ENDSHADEBOX]
 
-A integração [!DNL Adobe Target] para [!DNL Adobe Analytics], conhecida como [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), oferece suporte às atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático]. A integração A4T possibilita o seguinte:
+A integração [!DNL Adobe Target] para [!DNL Adobe Analytics], conhecida como [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), oferece suporte às atividades de **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**. A integração A4T possibilita o seguinte:
 
 * O recurso de bandit com vários braços do [Alocação automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) direciona o tráfego para experiências vencedoras.
-* O algoritmo de aprendizado de máquina do conjunto [Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md) escolhe a melhor experiência para cada visitante. O [!UICONTROL Direcionamento automático] escolhe a melhor experiência com base no perfil, comportamento e contexto de cada usuário, ao usar uma métrica de meta [!DNL Adobe Analytics] e os recursos de relatório e análise de [!DNL Adobe Analytics].
+* O algoritmo de aprendizado de máquina do conjunto [Direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md) escolhe a melhor experiência para cada visitante. O **[!UICONTROL Direcionamento automático]** escolhe a melhor experiência com base no perfil, comportamento e contexto de cada usuário, ao usar uma métrica de meta [!DNL Adobe Analytics] e os recursos de relatório e análise de [!DNL Adobe Analytics].
 
 ## Antes de começar {#before-you-begin}
 
-O A4T deve ser [implementado para uso com atividades de Teste A/B e Direcionamento de experiência](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Quando `analyticsLogging = client_side` é usado, o valor `sessionId` também deve ser passado para [!DNL Analytics]. Para obter mais informações, consulte [Relatórios do Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=pt-BR){target=_blank} no *Guia do Desenvolvedor do Adobe Target*.
+O A4T deve ser [implementado para uso com atividades de Teste A/B e Direcionamento de experiência](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Quando `analyticsLogging = client_side` é usado, o valor `sessionId` também deve ser passado para [!DNL Analytics]. Para obter mais informações, consulte [Relatórios do Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=pt-BR){target=_blank}.
 
 ## Configurar a atividade {#set-up-activity}
 
-As etapas a seguir criam uma atividade de [!UICONTROL Alocação automática] ou [!UICONTROL Direcionamento automático] que usa [!DNL Analytics] como fonte de relatórios.
+As etapas a seguir criam uma atividade de **[!UICONTROL Alocação automática]** ou **[!UICONTROL Direcionamento automático]** que usa [!DNL Analytics] como fonte de relatórios.
 
 1. Ao [criar uma atividade de **[!UICONTROL Teste A/B]**](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md), clique no controle **[!UICONTROL Alocação de tráfego]** na página **[!UICONTROL Direcionamento]** e escolha **[!UICONTROL Alocar Automaticamente para a melhor experiência]** ou **[!UICONTROL Direcionamento Automático para experiências personalizadas]** no painel direito.
 
@@ -82,13 +82,13 @@ As etapas a seguir criam uma atividade de [!UICONTROL Alocação automática] ou
 
 1. Salve e ative a atividade.
 
-   A [!UICONTROL Alocação automática] usa a métrica selecionada para otimizar a atividade, direcionando os visitantes para a experiência que maximiza a métrica de meta. O [!UICONTROL Direcionamento automático] usa a métrica selecionada para otimizar a atividade, direcionando os visitantes para uma melhor experiência personalizada.
+   A **[!UICONTROL Alocação automática]** usa a métrica selecionada para otimizar a atividade, direcionando os visitantes para a experiência que maximiza a métrica de meta. O **[!UICONTROL Direcionamento automático]** usa a métrica selecionada para otimizar a atividade, direcionando os visitantes para uma melhor experiência personalizada.
 
 1. Use a guia **[!UICONTROL Relatórios]** para exibir os relatórios da atividade pelas métricas [!DNL Adobe Analytics] escolhidas. Clique em **[!UICONTROL Exibir no Analytics]** para analisar mais detalhadamente os dados e segmentar os dados do relatório.
 
 ## Métricas de meta compatíveis {#supported}
 
-O [!UICONTROL A4T] para a [!UICONTROL Alocação automática] e o [!UICONTROL Direcionamento automático] permite qualquer um dos seguintes tipos de métricas como a métrica de meta principal para otimização:
+O **[!UICONTROL A4T]** para a **[!UICONTROL Alocação automática]** e o **[!UICONTROL Direcionamento automático]** permite qualquer um dos seguintes tipos de métricas como a métrica de meta principal para otimização:
 
 * [!DNL Adobe Target] métricas de conversão
 * [!DNL Adobe Analytics] métricas de conversão
@@ -98,7 +98,7 @@ O [!UICONTROL A4T] para a [!UICONTROL Alocação automática] e o [!UICONTROL Di
 >
 >Depois que **[!UICONTROL Usar uma métrica do Analytics]** for selecionada, selecione **[!UICONTROL Maximizar taxa de conversão de visitante único]** para exibir as [!DNL Adobe Analytics] métricas de conversão disponíveis e **[!UICONTROL Maximizar valor de métrica por visitante]** para explorar [!DNL Adobe Analytics] eventos personalizados.
 
-[!DNL Target] permite métricas baseadas em eventos binomiais ou em eventos contínuos quando o [!UICONTROL A4T] é usado para atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático].
+[!DNL Target] permite métricas baseadas em eventos binomiais ou em eventos contínuos quando o **[!UICONTROL A4T]** é usado para atividades de **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**.
 
 | Tipo de métrica | Descrição | Exemplos |
 |---|---|---|
@@ -115,16 +115,16 @@ O [!UICONTROL A4T] para a [!UICONTROL Alocação automática] e o [!UICONTROL Di
 
 | Nome da métrica | Não é mais compatível com: |
 | --- | --- |
-| [!UICONTROL averagepagedepth] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL averagetimespentonsite] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL bouncerate] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL rejeições] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL entradas] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL saídas] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL visualizações de página] | Maximizar valor de métrica |
-| [!UICONTROL recarregamentos] | Maximizar valor de métrica |
-| [!UICONTROL visitantes] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL visitas] | Maximizar valor de métrica |
+| **[!UICONTROL averagepagedepth]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL averagetimespentonsite]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL bouncerate]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL rejeições]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL entradas]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL saídas]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL visualizações de página]** | Maximizar valor de métrica |
+| **[!UICONTROL recarregamentos]** | Maximizar valor de métrica |
+| **[!UICONTROL visitantes]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL visitas]** | Maximizar valor de métrica |
 
 +++
 
@@ -132,20 +132,20 @@ O [!UICONTROL A4T] para a [!UICONTROL Alocação automática] e o [!UICONTROL Di
 
 | Nome da métrica | Não é mais compatível com: |
 | --- | --- |
-| [!UICONTROL cartremovals] | Maximizar valor de métrica |
-| [!UICONTROL visualizações de página] | Maximizar valor de métrica |
-| [!UICONTROL visitantes] | Taxa de conversão, maximizar valor da métrica |
-| [!UICONTROL visitas] | Maximizar valor de métrica |
+| **[!UICONTROL cartremovals]** | Maximizar valor de métrica |
+| **[!UICONTROL visualizações de página]** | Maximizar valor de métrica |
+| **[!UICONTROL visitantes]** | Taxa de conversão, maximizar valor da métrica |
+| **[!UICONTROL visitas]** | Maximizar valor de métrica |
 
 +++
 
 ## Limitações e observações {#limitations}
 
-Algumas limitações e observações se aplicam às atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático]. Outras limitações e observações se aplicam a um tipo de atividade ou a outro.
+Algumas limitações e observações se aplicam às atividades de **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**. Outras limitações e observações se aplicam a um tipo de atividade ou a outro.
 
 ### Alocação automática e Direcionamento automático {#both}
 
-* Quando [!DNL Adobe Analytics] é a fonte de relatórios para [!UICONTROL Alocação automática] ou [!UICONTROL Direcionamento automático], os relatórios devem ser sempre exibidos em [!DNL Analytics].
+* Quando [!DNL Adobe Analytics] é a fonte de relatórios para **[!UICONTROL Alocação automática]** ou **[!UICONTROL Direcionamento automático]**, os relatórios devem ser sempre exibidos em [!DNL Analytics].
 * A fonte de relatórios não pode ser alterada de [!DNL Analytics] para [!DNL Target], ou o inverso, após a ativação de uma atividade.
 * Métricas calculadas não são suportadas como métricas de meta principal, mas o resultado pretendido geralmente pode ser alcançado selecionando um evento personalizado como a métrica de meta principal. Por exemplo, para otimizar para uma métrica como &quot;conclusões de formulário por visitante&quot;, selecione um evento personalizado que corresponda a &quot;conclusões de formulário&quot; como a métrica de meta principal. O [!DNL Target] normaliza automaticamente as métricas de conversão por visita para levar em conta a distribuição desigual do tráfego, de modo que uma métrica calculada não é necessária para executar a normalização.
 
@@ -153,25 +153,25 @@ Algumas limitações e observações se aplicam às atividades de [!UICONTROL Al
 
 +++ Frequência do treinamento
 
-[!UICONTROL Alocação automática] modelos continuam sendo treinados a cada hora, como de costume.
+**[!UICONTROL Alocação automática]** modelos continuam sendo treinados a cada hora, como de costume.
 
 +++
 
 +++ Modelos de atribuição
 
-[!DNL Target] usa o modelo de atribuição padrão [!DNL Adobe Analytics] para atividades de [!UICONTROL Alocação automática] que usam o A4T.
+[!DNL Target] usa o modelo de atribuição padrão [!DNL Adobe Analytics] para atividades de **[!UICONTROL Alocação automática]** que usam o A4T.
 
 +++
 
 +++ Confiança
 
-A fórmula de confiança usada pelas atividades de [!UICONTROL Alocação Automática] é diferente da fórmula mostrada por padrão no painel [!DNL Adobe Analytics] [!UICONTROL A4T]. [Conforme descrito aqui](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), a [!UICONTROL Alocação automática] usa intervalos de confiança mais conservadores do que as atividades [!UICONTROL Teste A/B] comuns. Esses níveis de confiança conservadores compensam avaliações repetidas (picos) nos dados. Como resultado, o relatório padrão em [!DNL Adobe Analytics] mostra intervalos de confiança mais estreitos do que os intervalos que o algoritmo [!UICONTROL Alocação automática] usa. A experiência que os algoritmos favorecem ainda pode ser determinada a partir da experiência que recebe mais visitantes únicos.
+A fórmula de confiança usada pelas atividades de **[!UICONTROL Alocação Automática]** é diferente da fórmula mostrada por padrão no painel [!DNL Adobe Analytics] **[!UICONTROL A4T]**. [Conforme descrito aqui](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), a **[!UICONTROL Alocação automática]** usa intervalos de confiança mais conservadores do que as atividades **[!UICONTROL Teste A/B]** comuns. Esses níveis de confiança conservadores compensam avaliações repetidas (picos) nos dados. Como resultado, o relatório padrão em [!DNL Adobe Analytics] mostra intervalos de confiança mais estreitos do que os intervalos que o algoritmo **[!UICONTROL Alocação automática]** usa. A experiência que os algoritmos favorecem ainda pode ser determinada a partir da experiência que recebe mais visitantes únicos.
 
 +++
 
 +++ Status do vencedor
 
-Atualmente, os emblemas [&quot;Ainda não há vencedor&quot; e &quot;Vencedor&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) não estão disponíveis no painel [!UICONTROL A4T] em [!DNL Analysis Workspace]. Essas medalhas também não estão disponíveis quando o mesmo relatório é visualizado em [!DNL Target]. Um emblema de &quot;estrela&quot; vencedor mostrado em um relatório [!DNL Target] para uma atividade de [!UICONTROL Alocação automática] que usa o A4T deve ser ignorado. Este selo reflete cálculos de confiança regulares, não os cálculos que [!UICONTROL Alocação automática] usa.
+Atualmente, os emblemas [&quot;Ainda não há vencedor&quot; e &quot;Vencedor&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) não estão disponíveis no painel **[!UICONTROL A4T]** em [!DNL Analysis Workspace]. Essas medalhas também não estão disponíveis quando o mesmo relatório é visualizado em [!DNL Target]. Um emblema de &quot;estrela&quot; vencedor mostrado em um relatório [!DNL Target] para uma atividade de **[!UICONTROL Alocação automática]** que usa o A4T deve ser ignorado. Este selo reflete cálculos de confiança regulares, não os cálculos que **[!UICONTROL Alocação automática]** usa.
 
 +++
 
@@ -179,27 +179,27 @@ Atualmente, os emblemas [&quot;Ainda não há vencedor&quot; e &quot;Vencedor&qu
 
 +++ Frequência do treinamento e atraso dos dados
 
-Os modelos de [!UICONTROL Direcionamento automático] continuam a ser treinados a cada 24 horas, como de costume. No entanto, os dados do evento de conversão provenientes de [!DNL Analytics] são atrasados em seis a 24 horas adicionais. Como resultado, a distribuição do tráfego por [!DNL Target] rastreia os eventos mais recentes registrados em [!DNL Analytics]. Esse atraso tem o maior efeito nas primeiras 48 horas após uma atividade ser ativada inicialmente. Depois de cinco dias, o desempenho da atividade reflete mais o comportamento de conversão [!DNL Analytics].
+Os modelos de **[!UICONTROL Direcionamento automático]** continuam a ser treinados a cada 24 horas, como de costume. No entanto, os dados do evento de conversão provenientes de [!DNL Analytics] são atrasados em seis a 24 horas adicionais. Como resultado, a distribuição do tráfego por [!DNL Target] rastreia os eventos mais recentes registrados em [!DNL Analytics]. Esse atraso tem o maior efeito nas primeiras 48 horas após uma atividade ser ativada inicialmente. Depois de cinco dias, o desempenho da atividade reflete mais o comportamento de conversão [!DNL Analytics].
 
-Considere usar a [!UICONTROL Alocação automática] em vez do [!UICONTROL Direcionamento automático] para atividades de curta duração nas quais a maioria do tráfego ocorre nos primeiros cinco dias da atividade.
+Considere usar a **[!UICONTROL Alocação automática]** em vez do **[!UICONTROL Direcionamento automático]** para atividades de curta duração nas quais a maioria do tráfego ocorre nos primeiros cinco dias da atividade.
 
 +++
 
 +++ Duração da sessão
 
-Quando [!DNL Analytics] é a fonte de dados para uma atividade de [!UICONTROL Direcionamento automático], as sessões terminam após seis horas. As conversões que ocorrem após seis horas não são contadas.
+Quando [!DNL Analytics] é a fonte de dados para uma atividade de **[!UICONTROL Direcionamento automático]**, as sessões terminam após seis horas. As conversões que ocorrem após seis horas não são contadas.
 
-Para obter mais informações, consulte [Modelos de atribuição e janelas de pesquisa](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=pt-BR) no *Guia de Ferramentas do Analytics*.
+Para obter mais informações, consulte [Modelos de atribuição e janelas de pesquisa](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=pt-BR).
 
 +++
 
 ## Tutoriais {#tutorials}
 
-O [!DNL Adobe Analytics] [!UICONTROL Analysis Workspace] fornece recursos de análise abrangentes, mas são necessárias algumas modificações no painel [!UICONTROL Analytics for Target] padrão para interpretar corretamente as atividades de [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático]. As modificações são necessárias devido às diferenças entre as atividades de experimentação (A/B manual e [!UICONTROL Alocação automática]) e as atividades de personalização ([!UICONTROL Direcionamento automático]). Cada um dos seguintes tutoriais aborda as modificações recomendadas para analisar as atividades no [!DNL Analysis Workspace].
+O [!DNL Adobe Analytics] **[!UICONTROL Analysis Workspace]** fornece recursos de análise abrangentes, mas são necessárias algumas modificações no painel **[!UICONTROL Analytics for Target]** padrão para interpretar corretamente as atividades de **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**. As modificações são necessárias devido às diferenças entre as atividades de experimentação (A/B manual e **[!UICONTROL Alocação automática]**) e as atividades de personalização (**[!UICONTROL Direcionamento automático]**). Cada um dos seguintes tutoriais aborda as modificações recomendadas para analisar as atividades no [!DNL Analysis Workspace].
 
 | Tipo de atividade | Tutorial |
 |---|---|
-| [!UICONTROL Alocação automática] | [Como configurar relatórios do A4T no Analysis Workspace para atividades de Alocação automática](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=pt-BR){target=_blank} em *Tutoriais do Adobe Target* |
-| [!UICONTROL Direcionamento automático] | [Como configurar relatórios do A4T no Analysis Workspace para atividades de Direcionamento automático](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=pt-BR){target=_blank} em *Tutoriais do Adobe Target* |
+| **[!UICONTROL Alocação automática]** | [Como configurar relatórios do A4T no Analysis Workspace para atividades de Alocação automática](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=pt-BR){target=_blank} |
+| **[!UICONTROL Direcionamento automático]** | [Como configurar relatórios do A4T no Analysis Workspace para atividades de Direcionamento automático](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=pt-BR){target=_blank} |
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

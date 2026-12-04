@@ -36,336 +36,277 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
+source-git-commit: d0d868ba40d84043a1ca27146e363cc9c2675baf
 workflow-type: tm+mt
-source-wordcount: '1772'
-ht-degree: 73%
+source-wordcount: '1814'
+ht-degree: 28%
 ---
-# Limites
 
-Limites de caracteres e outros limites (tamanho da oferta, públicos, valores, parâmetros etc.) que afetam as atividades e outros elementos em [!DNL Adobe Target].
+# Limites {#target-limits}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** localize os limites de caracteres e outros limites (tamanho da oferta, públicos, perfis, valores, parâmetros, etc.) que afetam as atividades e outros elementos em [!DNL Adobe Target], agrupados por área.
+
+>[!ENDSHADEBOX]
+
+Conhecer os limites do [!DNL Adobe Target] ajuda a projetar atividades, públicos e implementações que funcionam como esperado. Nas tabelas, a coluna **Type** mostra se um limite é rígido ou recomendado.
 
 >[!NOTE]
 >
->Os limites listados abaixo devem ser considerados limites &quot;rígidos&quot;, a menos que especificados como &quot;recomendados&quot;.
+>Os limites listados nesta página são limites rígidos, a menos que sejam especificados conforme recomendado.
 >
->Quando os limites designados como &quot;recomendados&quot; forem atingidos ou ultrapassados, o desempenho poderá ficar lento. A redução do tempo de carregamento da interface também pode ser causada por uma atividade bastante complexa, como muitos públicos-alvo, destinos e experiências em uma mesma atividade.
+>Quando um limite recomendado é atingido ou excedido, o desempenho pode ficar lento. A redução do tempo de carregamento da interface também pode ser causada por uma atividade bastante complexa, como muitos públicos-alvo, destinos e experiências em uma mesma atividade.
 >
->Atividades altamente complexas devem ser analisadas com a consultoria da [!DNL Adobe] e testadas em um ambiente restrito antes de serem liberadas para produção.
-
-## Atividades
-
-### Nomes de atividade
-
-* **Limite**: 250 caracteres.
-
-### Número de atividades por conta
-
-* **Limite recomendado**: 10.000 atividades ativas.
-
-* **Limite recomendado**: 10.000 atividades ativas salvas (e não finalizadas).
-
-## Chamadas de API do Target
-
-* **Limite**: 50 chamadas por minuto para as APIs de Administração, Relatórios e atualização de perfil em massa. Esse limite não se aplica às APIs de entrega e atualização de perfil único.
-
-  Se você fizer mais de 50 chamadas de API por minuto, o [!DNL Target] retornará uma mensagem de erro &quot;Status HTTP 503&quot;.
-
-## Públicos-alvo
-
-### Nomes do público-alvo
-
-* **Limite**: 255 caracteres.
-
-### Públicos-alvo, reutilizáveis por conta
-
-* **Limite recomendado**: 20,000 públicos-alvo.
-
-### Número de públicos-alvo por mbox, métrica e experiência
-
-* **Limite**: 50 públicos-alvo
-
-## parâmetro categoryId
-
-* **Limite**: 256 caracteres.
-
-## Entrega de conteúdo {#content-delivery}
-
-* **Limite**: 100 solicitações simultâneas [!DNL Target] de entrega de conteúdo por sessão de usuário.
-
-  Se um cliente exceder 100 solicitações simultâneas de entrega de conteúdo [!DNL Target] para determinada sessão de usuário, todas as solicitações subsequentes para essa sessão de usuário serão bloqueadas. Duas ou mais solicitações serão consideradas simultâneas se todas forem enviadas ao servidor [!DNL Target] antes que a resposta seja recebida para qualquer uma delas. [!DNL Target] processa solicitações simultâneas para a mesma sessão sequencialmente.
-
-  * **Comportamento de erro**:
-
-    * API de entrega e mBox de lote v2:
-      * Código de erro: HTTP 420 Demasiadas solicitações
-      * Mensagem de erro: &quot;Muitas solicitações com a mesma ID de sessão&quot;
-
-    * API mBox herdada:
-      * Conteúdo padrão com comentário &quot;Muitas solicitações com a mesma ID de sessão&quot;
-
-    * at.js:
-      * Conteúdo padrão exibido
-
-* **Limite**: 50 mboxes por [!DNL Target] solicitação de mbox de lote de entrega de conteúdo.
-
-  Exceder 50 mboxes por [!DNL Target] solicitação de mbox em lote de entrega de conteúdo resulta em um código de erro de resposta `HTTP 400` com a mensagem de erro `size must be between 0 and 50`.
-
-  As solicitações de mbox de lote são processadas sequencialmente, aumentando o tempo de resposta geral com cada iteração. Quanto mais mboxes na solicitação em lote, mais latência de resposta pode ser esperada e, portanto, há potencial para tempos limite. Se a renderização da experiência estiver bloqueada nessas solicitações em lote de alta latência, a latência pode resultar em uma experiência do usuário degradada, à medida que os usuários aguardam a renderização das experiências.
-
-* **Limite**: tamanho do corpo POST HTTP de 60 MB para [!DNL Target] solicitações de entrega de conteúdo.
-
-  Exceder 60 MB no tamanho do corpo HTTP POST de uma solicitação de entrega de conteúdo [!DNL Target] resulta em um código de erro de resposta `HTTP 413 Request Entity Too Large`.
-
-* **Limite recomendado**: 50 notificações por [!DNL Target] solicitação de lote de entrega.
-
-  Exceder 50 notificações por [!DNL Target] solicitação de lote de entrega provavelmente resulta em maior latência de resposta e tempos limite.
-
-  As solicitações de notificação em lote são processadas sequencialmente, aumentando o tempo de resposta geral com cada iteração. Quanto mais notificações na solicitação em lote, mais latência de resposta pode ser esperada e, portanto, há potencial para tempos limite. Algumas latências adicionais nas solicitações de notificação em lote podem ser aceitáveis para alguns clientes, mas esteja ciente de que tempos limite e quaisquer tentativas subsequentes podem causar ainda mais latência.
-
-## Atributos do cliente
-
-### Nomes do atributo do cliente
-
-* **Limite**: 250 caracteres por meio de feed ou API.
-
-### ID de alias do atributo do cliente
-
-* **Limite** 50 caracteres.
-
-### Atributos do cliente, upload
-
-* **O tamanho máximo de arquivo para cada upload usando o método de HTTP**: 100 MB.
-* **Tamanho máximo de arquivo para cada upload usando o método de FTP**: 4 GB.
-* **O número de atributos permitidos para a inscrição**: 5 para o [!DNL Target Standard] e 200 para o [!DNL Target Premium].
-
-## Entidades
-
-### Número de entidades
-
-* A quantidade máxima de entidades que podem ser referenciadas em um design, seja em código fixo ou via loops, é de 99.
-* O limite recomendado para obter o melhor desempenho é manter o catálogo com menos de um milhão de itens por ambiente e menos de dez milhões de itens em todos os ambientes.
-* O limite máximo é de dez milhões de itens por ambiente e 100 milhões de itens em todos os ambientes. Se você tiver entre um milhão e dez milhões de itens por ambiente, o desempenho da interface do [!UICONTROL Pesquisa no catálogo] será afetado. No entanto, o [!DNL Target Recommendations] continua a produzir e fornecer recomendações.
-
-### Atributos personalizados da entidade
-
-* **Atributos de entidades personalizados**: 100.
-
-* **Limite de caracteres**: o tamanho máximo depende do idioma.
-
-  * 15.000 caracteres (idiomas de valor único, de um e dois bytes)
-  * 500 valores, 100 caracteres por valor (vários valores)
-
-  O tamanho máximo dos atributos personalizados da entidade de valor único é de 15.000 caracteres (para idiomas codificados de um e dois bytes UTF -8, como inglês e outros alfabetos de script latinos) ou 10.000 caracteres (para idiomas codificados em três bytes UTF-8, como chinês, japonês e coreano).
-
-  Os atributos personalizados de entidade de vários valores não podem conter mais de 500 valores. Cada valor individual é limitado a 100 caracteres. O número total de caracteres em todos os valores deve estar em conformidade com o limite de tamanho máximo dos atributos personalizados da entidade de valor único (veja acima).
-
-### entity.id
-
-* **Limite para implementações que exigem a captura de informações de compra**: 50 caracteres.
-
-  Esse limite é aplicado porque o parâmetro da mBox `productPurchasedId` captura entity.ids, o que limita a contagem de caracteres a 50.
-
-* **Limite para implementações que exigem apenas algoritmos baseados em visualização**: 1.000 caracteres.
-
-  Os algoritmos baseados em visualização incluem visualização/visualização, a mais exibida, a mais exibida recentemente e assim por diante.
-
-## excludedIds {#excludedid}
-
-* **Limite**: 5 KB para solicitações POST. 2.083 caracteres menos o comprimento do URL para solicitações GET.
-
-  Para solicitações GET, embora o limite no back end seja de 5 KB, devido ao limite de 2.083 caracteres do URL do Microsoft Internet Explorer, o limite realista é de 2.083 caracteres menos o comprimento atual do URL.
-
-## Experiências
-
-### Nomes de experiência
-
-* **Limite**: 50 caracteres.
-
-### Experiências por atividade
-
-* **Limite**: 2.000 experiências por [!UICONTROL Direcionamento de experiência] (XT), [!UICONTROL Teste A/B], [!UICONTROL Teste multivariado] (MVT) e [!UICONTROL Atividade de Direcionamento automático].
-
-  30.000 experiências por atividade de Automated Personalization (AP).
-
-### Modificações por experiência
-
-* **Limite**: 50 por experiência em qualquer atividade
-
-## mboxes
-
-### Valor do atributo de perfil da in-mbox {#in-mbox}
-
-* **Limite**: 256 caracteres.
-
-  Valores com mais de 256 caracteres são truncados ao usar a at.js 1.*x*. Você recebe uma mensagem de erro ao enviar valores com mais de 256 caracteres ao usar o at.js 2.*x* ou o [!DNL Adobe Experience Platform Web SDK]. Os valores não são truncados automaticamente.
-
-### Nomes de perfil da in-mbox
-
-* **Limite**: 128 caracteres.
+>Revise atividades altamente complexas com a Consultoria do [!DNL Adobe] e teste-as em um ambiente limitado antes de liberá-las para produção.
+
+## Atividades e experiências
+
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| Nomes de atividade | 250 caracteres | Permanente | |
+| Atividades ativas por conta | 10,000 | Recomendado | |
+| Atividades salvas (e não encerradas) ativas por conta | 10,000 | Recomendado | |
+| Nomes de experiência | 50 caracteres | Permanente | |
+| Experiências por **[!UICONTROL Direcionamento de experiência]** (XT), **[!UICONTROL Teste A/B]**, **[!UICONTROL Teste multivariado]** (MVT) e atividade do **[!UICONTROL Direcionamento automático]** | 2,000 | Permanente | |
+| Experiências por atividade de Automated Personalization (AP) | 30,000 | Permanente | |
+| Modificações por experiência | 50 | Permanente | Aplica-se a qualquer atividade. |
+| Métricas de sucesso por atividade | 200 | Permanente | |
+
+## Públicos, direcionamento e relatórios
+
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| Nomes do público-alvo | 255 caracteres | Permanente | |
+| Públicos-alvo reutilizáveis por conta | 20,000 | Recomendado | |
+| Públicos-alvo por mbox, métrica ou experiência | 50 | Permanente | |
+| Relatórios de públicos-alvo/segmentos por atividade | 50 | Permanente | |
+| Valores de condição de destino | 1,000 | Recomendado | O número de valores separados por linha na área de texto para construção do target, por exemplo, inserir 1.000 códigos postais em um target de código postal. |
+
+### Regras de direcionamento {#targeting-rules}
+
+| Item | Limite | Tipo |
+|---|---|---|
+| Caracteres por valor de regra de direcionamento | 2,500 | Recomendado |
+| Valores únicos por público nas regras de direcionamento | 50,000 | Recomendado |
+| Valores únicos de regras de direcionamento por atividade | 100,000 | Recomendado |
+
+## Mboxes e parâmetros
+
+| Item | Limite | Tipo |
+|---|---|---|
+| Nomes de perfil da in-mbox | 128 caracteres | Permanente |
+| URLs de solicitação de mbox | 2.083 caracteres | Permanente |
+| parâmetro mbox3rdPartyId | 256 caracteres | Permanente |
 
 ### nomes de mbox {#mbox-names}
 
-* **Limite**: 250 caracteres.
+O limite para nomes de mbox é de 250 caracteres (limite rígido).
 
-  Para integrações [!DNL Delivery API] (at.js 2.*x*), Batch mbox V2 e [!DNL Adobe Experience Platform Web SDK] (alloy.js), os nomes de mbox *can* contêm caracteres alfanuméricos (A-Z, a-z, 0-9) e qualquer um dos seguintes caracteres:
+Para integrações [!DNL Delivery API] (at.js 2.*x*), Batch mbox V2 e [!DNL Adobe Experience Platform Web SDK] (alloy.js), os nomes de mbox *can* contêm caracteres alfanuméricos (A-Z, a-z, 0-9) e qualquer um dos seguintes caracteres:
 
-  ```
-  - , . _ / = ` : ; & ! @ # $ % ^ & * ( ) _ + | ? ~ [ ] { }
-  ```
+```
+- , . _ / = ` : ; & ! @ # $ % ^ & * ( ) _ + | ? ~ [ ] { }
+```
 
-  Para integrações at.js 1.*x*, os nomes de mbox *não podem* conter nenhum dos seguintes caracteres:
+Para integrações at.js 1.*x*, os nomes de mbox *não podem* conter nenhum dos seguintes caracteres:
 
-  ```
-  ' " %22 %27 < > %3C %3E 
-  ```
+```
+' " %22 %27 < > %3C %3E 
+```
+
+### Valor do atributo de perfil da in-mbox {#in-mbox}
+
+O limite para valores de atributo de perfil na mbox é de 256 caracteres (limite rígido).
+
+Valores com mais de 256 caracteres são truncados ao usar a at.js 1.*x*. Ao usar at.js 2.*x* ou [!DNL Adobe Experience Platform Web SDK], o envio de valores com mais de 256 caracteres retorna uma mensagem de erro. Os valores não são truncados automaticamente.
 
 ### parâmetros de mbox {#mbox-parameters}
 
-* **Limite**: os seguintes limites se aplicam aos parâmetros da mbox:
+Os limites a seguir se aplicam aos parâmetros da mbox (limites rígidos).
 
-  Para chamadas de mbox padrão:
++++ Para chamadas de mbox padrão
 
-  * Parâmetros da mbox: 500 parâmetros por mbox.
-  * Parâmetros do perfil: 500 parâmetros do perfil por mbox.
-  * Outros parâmetros (URL, URL de referência etc.): 50 por mbox para cada tipo de parâmetro.
+| Tipo de parâmetro | Limite |
+|---|---|
+| parâmetros de mbox | 500 por mbox |
+| Parâmetros do perfil | 500 por mbox |
+| Outros parâmetros (URL, URL de referência etc.) | 50 por mbox para cada tipo de parâmetro |
 
-  Esses limites se aplicam a menos que a solicitação seja diminuída devido a limitações do navegador da Web.
+Esses limites se aplicam a menos que a solicitação seja diminuída devido a limitações do navegador da Web.
 
-  Se estiver usando a API de entrega em lote, o limite será de 50 mboxes por solicitação em lote.
++++
 
-  Se estiver usando a API de entrega em lote no SDK do Mobile Services, os limites de 50 parâmetros de mbox, 50 parâmetros de perfil e 50 para outros tipos de parâmetros são limitações da própria API. Não é possível enviar uma solicitação que contém mais que esses números usando a API de entrega em lote. Se uma solicitação contém mais que esses limites, a API retornará a seguinte mensagem de erro:
++++ Para a API de entrega em lote
 
-  &quot;O número de mboxParameters não pode exceder 50.&quot;
+Para a API de entrega em lote, os seguintes limites são aplicáveis:
 
-  Limites definidos para endpoints:
+| Solicitação | Limite |
+|---|---|
+| API de entrega em lote | 50 mboxes por solicitação em lote |
+| API de entrega em lote no SDK do Mobile Services | 50 parâmetros de mbox, 50 parâmetros de perfil e 50 para cada tipo de parâmetro |
 
-  **Batch mbox v2**:
+Os limites do SDK do Mobile Services são limitações da própria API, portanto, não é possível enviar uma solicitação que contenha mais que esses números. Se uma solicitação excede esses limites, a API retorna a seguinte mensagem de erro:
 
-  * 100 parâmetros de mbox
-  * tamanho máx. do nome do parâmetro da mbox 128
-  * O valor do parâmetro da mbox não pode ser nulo
-  * valor do parâmetro da mbox 5000
-  * parâmetros de perfil 50
-  * tamanho máx. do nome do parâmetro do perfil 128
-  * O valor do parâmetro do perfil não pode ser nulo
-  * tamanho máximo do valor do parâmetro do perfil 256
+&quot;O número de mboxParameters não pode exceder 50.&quot;
++++
 
-  **Endpoint da API de entrega**:
++++ Para os pontos de extremidade de **Batch mbox v2** e **API de Entrega**
 
-  * 100 parâmetros de mbox
-  * tamanho máx. do nome do parâmetro da mbox 128
-  * O valor do parâmetro da mbox não pode ser nulo
-  * valor do parâmetro da mbox 5000
-  * parâmetros de perfil 50
-  * tamanho máx. do nome do parâmetro do perfil 128
-  * O valor do parâmetro do perfil não pode ser nulo
-  * tamanho máximo do valor do parâmetro do perfil 256
+Os seguintes limites estão definidos para os pontos de extremidade da **Mbox de lote v2** e da **API de entrega** (os limites são idênticos para ambos):
 
-### URLs de solicitação de mbox
+| Parâmetro | Limite |
+|---|---|
+| parâmetros de mbox | 100 |
+| nome do parâmetro da mbox | Tamanho máximo de 128 |
+| valor do parâmetro da mbox | Não pode ser nulo. Limite de 5000. |
+| Parâmetros do perfil | 50 |
+| Nome do parâmetro do perfil | Tamanho máximo de 128 |
+| Valor do parâmetro de perfil | Não pode ser nulo. Comprimento máximo de 256. |
 
-* **Limite**: 2.083 caracteres.
++++
 
-  Esse limite é devido a restrições de tamanho de URL do Microsoft Internet Explorer.
+### sessionID
 
-### parâmetro mbox3rdPartyId
+A ID da sessão pode ser qualquer string imprimível, exceto um espaço, um ponto de interrogação ( ? ), chaves ( { } ) ou uma barra ( / ). O comprimento deve ter entre 1 e 128 caracteres.
 
-* **Limite**: 256 caracteres.
+## Entrega de conteúdo e chamadas de API
+
+### Chamadas de API do Target
+
+O limite é de 50 chamadas por minuto para as APIs de Administração, Relatórios e atualização de perfil em massa (limite rígido). Esse limite não se aplica às APIs de entrega e atualização de perfil único.
+
+Se você fizer mais de 50 chamadas de API por minuto, o [!DNL Target] retornará uma mensagem de erro &quot;Status HTTP 503&quot;.
+
+### Entrega de conteúdo {#content-delivery}
+
+| Item | Limite | Tipo |
+|---|---|---|
+| [!DNL Target] solicitações simultâneas de entrega de conteúdo por sessão de usuário | 100 | Permanente |
+| mboxes por [!DNL Target] solicitação de mbox em lote de entrega de conteúdo | 50 | Permanente |
+| Tamanho do corpo POST do HTTP para [!DNL Target] solicitações de entrega de conteúdo | 60 MB | Permanente |
+| Notificações por [!DNL Target] solicitação de lote de entrega | 50 | Recomendado |
+
+#### Solicitações simultâneas
+
+Se mais de 100 solicitações simultâneas de entrega de conteúdo [!DNL Target] forem enviadas para determinada sessão de usuário, todas as solicitações subsequentes para essa sessão de usuário serão bloqueadas. Duas ou mais solicitações serão consideradas simultâneas se todas forem enviadas ao servidor [!DNL Target] antes que a resposta seja recebida para qualquer uma delas. [!DNL Target] processa solicitações simultâneas para a mesma sessão sequencialmente.
+
+O comportamento de erro depende da integração:
+
+| Integração | Comportamento de erro |
+|---|---|
+| API de entrega e mBox de lote v2 | Código de erro: HTTP 420 Demasiadas Solicitações<br>Mensagem de erro: &quot;Demasiadas solicitações com a mesma ID de sessão&quot; |
+| API mbox herdada | Conteúdo padrão com comentário &quot;Muitas solicitações com a mesma ID de sessão&quot; |
+| at.js | Conteúdo padrão exibido |
+
+#### Solicitações de mbox de lote
+
+Exceder 50 mboxes por [!DNL Target] solicitação de mbox em lote de entrega de conteúdo resulta em um código de erro de resposta `HTTP 400` com a mensagem de erro `size must be between 0 and 50`.
+
+As solicitações de mbox de lote são processadas sequencialmente, aumentando o tempo de resposta geral com cada iteração. Quanto mais mboxes na solicitação em lote, mais latência de resposta pode ser esperada e, portanto, mais potencial para tempos limite. Se a renderização da experiência estiver bloqueada nessas solicitações em lote de alta latência, a latência pode resultar em uma experiência do usuário degradada, à medida que os usuários aguardam a renderização das experiências.
+
+#### Tamanho do corpo da solicitação
+
+Exceder 60 MB no tamanho do corpo HTTP POST de uma solicitação de entrega de conteúdo [!DNL Target] resulta em um código de erro de resposta `HTTP 413 Request Entity Too Large`.
+
+#### Notificações em lote
+
+Exceder 50 notificações por [!DNL Target] solicitação de lote de entrega provavelmente resulta em maior latência de resposta e tempos limite.
+
+As solicitações de notificação em lote são processadas sequencialmente, aumentando o tempo de resposta geral com cada iteração. Quanto mais notificações na solicitação em lote, mais latência de resposta pode ser esperada e, portanto, mais potencial de tempos limite. Algumas latências adicionais nas solicitações de notificação em lote podem ser aceitáveis para alguns clientes, mas esteja ciente de que tempos limite e quaisquer tentativas subsequentes podem causar ainda mais latência.
 
 ## Ofertas
 
-### Nomes da oferta
-
-* **Limite**: 250 caracteres.
-
-### Número de ofertas
-
-* **Limite**: 150.000 ofertas totais.
-
-  Erros de sincronização de atividade ocorrem se o limite de 150.000 ofertas for excedido.
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| Nomes da oferta | 250 caracteres | Permanente | |
+| Número de ofertas | 150.000 ofertas totais | Permanente | Erros de sincronização de atividade ocorrem se o limite de 150.000 ofertas for excedido. |
 
 ### Tamanho da oferta {#offer-size}
 
-Os seguintes limites de tamanho se aplicam às ofertas:
+Os seguintes limites de tamanho se aplicam a ofertas (limites rígidos):
 
 * 1024 KB para ofertas HTML.
 * 1024 KB (para cada experiência) para ofertas visuais da interface do usuário.
 * 1024 KB da API.
 
-  Se estiver usando uma mbox global, o limite será para todo o conjunto de conteúdo retornado para a página. A limitação do tamanho da oferta melhora o tempo de carregamento da página. Se o limite for excedido, a seguinte mensagem será exibida:
+Se estiver usando uma mbox global, o limite será para todo o conjunto de conteúdo retornado para a página. A limitação do tamanho da oferta melhora o tempo de carregamento da página. Se o limite for excedido, a seguinte mensagem será exibida:
 
-  &quot;O conteúdo da experiência é grande demais para entrega. Modifique a experiência para afetar menos o código da página.&quot;
+&quot;O conteúdo da experiência é grande demais para entrega. Modifique a experiência para afetar menos o código da página.&quot;
 
-## parâmetro orderId
+## Perfis e scripts
 
-* **Limite recomendado**: 120 caracteres.
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| Scripts de perfil ativos (aqueles que estão ativados) | 300 | Recomendado | |
+| Total de scripts de perfil por conta | 2,000 | Recomendado | |
+| Caixa de entrada de perfil de script na interface do [!DNL Target] | 2.000 caracteres | Recomendado | O limite depende do tamanho da string codificada, que pode ser muito maior do que a string bruta. Se a cadeia de caracteres for muito grande, ela falhará antes de chegar a [!DNL Adobe Target]. |
+| Nomes de perfil de script | 50 caracteres | Permanente | |
+| Valores de perfil de script | 2.048 caracteres | Permanente | Consulte a seção a seguir. |
 
-## parâmetro orderTotal
-
-* **Limite recomendado**: 120 caracteres.
-
-## parâmetro productPurchasedId
-
-* **Limite**: 50 caracteres por valor separado por vírgulas e 250 caracteres no total. Valores individuais com mais de 50 caracteres são truncados pelo sistema. Um tamanho total superior a 250 caracteres pode resultar em um erro 400.
-
-## Scripts de perfil
-
-* **Limite recomendado de scripts de perfil ativos (aqueles que estão habilitados)**: 300
-
-* **Limite recomendado do total de scripts de perfil por conta**: 2.000
-
-* **Recomendações para limitar a complexidade do script de perfil**: os scripts de perfil podem executar um número limitado de instruções. Para obter mais informações, consulte [Práticas recomendadas](/help/main/c-target/c-visitor-profile/profile-parameters.md#best) em *Atributos do perfil*.
-
-## Propriedades
-
-* **Limite recomendado**: 5.000 propriedades.
-
-## Segmentos/públicos-alvo dos relatórios
-
-* **Limite**: 50 públicos-alvos/segmentos por atividade.
-
-## sessionID
-
-A ID da sessão pode ser qualquer string imprimível, exceto um espaço, um ponto de interrogação ( ? ), chaves ( { } ) ou uma barra ( / ). Deve ter entre 1 e 128 caracteres de comprimento.
-
-## Caixa de entrada de perfil de script na interface do [!DNL Target]
-
-* **Limite recomendado**: 2.000 caracteres.
-
-  Depende do tamanho da cadeia de caracteres codificada, que pode ser muito maior que a cadeia bruta. Se a cadeia de caracteres for muito grande, ela falhará antes de chegar a [!DNL Adobe Target].
-
-## Perfis de script
-
-### Nomes de perfil de script
-
-* **Limite**: 50 caracteres.
+Os scripts de perfil podem executar um número limitado de instruções. Para obter mais informações sobre como limitar a complexidade do script de perfil, consulte [Práticas recomendadas](/help/main/c-target/c-visitor-profile/profile-parameters.md#best).
 
 ### Valores de perfil de script
 
-* **Limite**: 2.048 caracteres.
+Por motivos de desempenho, recomenda-se um valor de retorno que não ultrapasse 256 caracteres.
 
-  Por motivos de desempenho, recomendamos retornar um valor que não ultrapasse 256 caracteres.
+* Para um valor de retorno de string, se o tamanho do valor de retorno exceder 2.048 caracteres, o script será desativado pelo sistema.
+* Para um valor de retorno de matriz, se o tamanho dos valores concatenados da matriz exceder 2.048 caracteres, o script será desativado pelo sistema.
 
-  Para um valor de retorno de Sequência de caracteres, se o tamanho do valor de retorno exceder 2.048 caracteres, o script será desativado pelo sistema.
+## Recomendações
 
-  Para um valor de retorno de matriz, se o tamanho dos valores concatenados da matriz exceder 2.048 caracteres, o script será desativado pelo sistema.
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| parâmetro categoryId | 256 caracteres | Permanente | |
+| parâmetro orderId | 120 caracteres | Recomendado | |
+| parâmetro orderTotal | 120 caracteres | Recomendado | |
+| parâmetro productPurchasedId | 50 caracteres por valor separado por vírgulas e 250 caracteres no total | Permanente | Valores individuais com mais de 50 caracteres são truncados pelo sistema. Um tamanho total superior a 250 caracteres pode resultar em um erro 400. |
 
-## Métricas de sucesso
+### Número de entidades
 
-* **Limite**: 200 por atividade.
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| Entidades referenciadas em um design, codificadas ou por meio de loops | 99 | Máximo | |
+| Tamanho do catálogo para obter o melhor desempenho | Menos de um milhão de itens por ambiente e menos de dez milhões em todos os ambientes | Recomendado | |
+| Tamanho do catálogo | Dez milhões de itens por ambiente e 100 milhões de itens em todos os ambientes | Máximo | Se você tiver entre um milhão e dez milhões de itens por ambiente, o desempenho da interface do **[!UICONTROL Pesquisa no catálogo]** será afetado. No entanto, o [!DNL Target Recommendations] continua a produzir e fornecer recomendações. |
 
-## Direcionamento
+### Atributos personalizados da entidade
 
-### Condições do Target
+O número máximo de atributos de entidade personalizados é 100. O tamanho máximo depende do tipo de atributo e do idioma.
 
-* **Limite recomendado**: 1.000 valores.
+| Tipo de atributo | Limite |
+|---|---|
+| Valor único | 15.000 caracteres para idiomas codificados de um e dois bytes UTF-8, como inglês e outros alfabetos de script latinos<br>10.000 caracteres para idiomas codificados em três bytes UTF-8, como chinês, japonês e coreano |
+| Multivalor | 500 valores, com 100 caracteres por valor |
 
-  Isso se refere ao número de valores separados por linha na área de texto de definição de metas. Por exemplo, inserir 1.000 códigos postais em uma meta de código postal.
+O número total de caracteres em todos os valores de um atributo de vários valores deve estar em conformidade com os limites do comprimento máximo dos atributos personalizados da entidade de valor único.
 
-### Regras de direcionamento {#targeting-rules}
+### entity.id
 
-* **Limite recomendado**: 2.500 caracteres por valor de regra de direcionamento.
-* **Limite recomendado**: 50.000 valores únicos por público-alvo nas regras de direcionamento.
-* **Limite recomendado**: 100.000 valores únicos de regras de direcionamento por atividade.
+| Implementação | Limite |
+|---|---|
+| Implementações que exigem a captura de informações de compra | 50 caracteres |
+| Implementações que exigem apenas algoritmos baseados em visualização | 1.000 caracteres |
+
+O limite de 50 caracteres é aplicado porque o parâmetro da mbox `productPurchasedId` captura entity.ids, o que limita a contagem de caracteres a 50.
+
+Os algoritmos baseados em visualização incluem visualização/visualização, a mais exibida, a mais exibida recentemente e assim por diante.
+
+### excludedIds {#excludedid}
+
+O limite é de 5 KB para solicitações POST e 2.083 caracteres menos o comprimento do URL para solicitações GET.
+
+Para solicitações GET, embora o limite no back end seja de 5 KB, o Microsoft Internet Explorer limita o URL a 2.083 caracteres, portanto, o limite realista é de 2.083 caracteres menos o comprimento atual do URL.
+
+## Atributos e propriedades do cliente
+
+| Item | Limite | Tipo | Detalhes |
+|---|---|---|---|
+| Nomes do atributo do cliente | 250 caracteres | Permanente | Por meio de feed ou API. |
+| ID de alias do atributo do cliente | 50 caracteres | Permanente | |
+| Tamanho máximo de arquivo para cada upload de atributo do cliente usando o método HTTP | 100 MB | Permanente | |
+| Tamanho máximo de arquivo para cada upload de atributo do cliente usando o método de FTP | 4 GB | Permanente | |
+| Atributos do cliente com permissão para inscrição | 5 para [!DNL Target Standard] e 200 para [!DNL Target Premium] | Permanente | |
+| Propriedades | 5,000 | Recomendado | |
 
 {{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

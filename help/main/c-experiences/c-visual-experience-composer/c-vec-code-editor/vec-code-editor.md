@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como exibir, editar, excluir e adicionar modificações no painel **[!UICONTROL Modificações]** do [!UICONTROL Visual Experience Composer] (VEC) e como usar código personalizado.
+**Nesta página:** Saiba como exibir, editar, excluir e adicionar modificações no painel **[!UICONTROL Modificações]** do **[!UICONTROL Visual Experience Composer]** (VEC) e como usar código personalizado.
 
 >[!ENDSHADEBOX]
 
-O painel **[!UICONTROL Modificações]** em [!DNL Adobe Target] mostra todas as alterações feitas na página no [!UICONTROL Visual Experience Composer] (VEC) e permite alterações adicionais clicando em cada elemento da página e [selecionando uma ação](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Cada alteração aparece como uma ação ou elemento separado na lista **[!UICONTROL Modificações]**. As modificações também podem ser adicionadas diretamente, dentre os seguintes tipos: Seletor de CSS, Mbox e Código personalizado.
+O painel **[!UICONTROL Modificações]** em [!DNL Adobe Target] mostra todas as alterações feitas na página no **[!UICONTROL Visual Experience Composer]** (VEC) e permite alterações adicionais clicando em cada elemento da página e [selecionando uma ação](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Cada alteração aparece como uma ação ou elemento separado na lista **[!UICONTROL Modificações]**. As modificações também podem ser adicionadas diretamente, dentre os seguintes tipos: Seletor de CSS, Mbox e Código personalizado.
 
 ## Visão geral das modificações {#modifications-overview}
 

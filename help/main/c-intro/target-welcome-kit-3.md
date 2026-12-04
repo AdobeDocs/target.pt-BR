@@ -1,7 +1,7 @@
 ---
 keywords: kit de boas-vindas;kit de boas-vindas do target;introdução;introdução do
 description: Aprenda seis etapas que descrevem um processo comprovado para melhorar suas ideias de teste e personalização antes de criar atividades no Adobe Target.
-title: Como posso desenvolver minhas ideias de teste e personalização?
+title: 'Capítulo 3: desenvolver ideias de teste e personalização'
 feature: Overview
 role: User
 level: Beginner
@@ -31,86 +31,81 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '726'
-ht-degree: 88%
+source-wordcount: '731'
+ht-degree: 32%
 ---
-# Capítulo 3: desenvolver ideias de teste e personalização
 
-Para sua primeira atividade, você pode testar algo muito simples, como alterar a cor ou o texto em um botão de chamada para ação. Só para começar. Em longo prazo, convém estabelecer um processo formal e repetível para desenvolver ideias de testes e atividades de personalização que ajude a amadurecer o programa de otimização e personalização. As seis etapas a seguir descrevem um processo comprovado para fazer exatamente isso, bem como detalhes sobre o que fazer em cada etapa.
+# Capítulo 3: desenvolver ideias de teste e personalização {#welcome-kit-3}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Aprenda um processo de seis etapas para desenvolver e melhorar ideias de teste e personalização antes de criar atividades no [!DNL Target].
+
+>[!ENDSHADEBOX]
+
+Uma primeira atividade pode ser um teste simples, como alterar a cor ou a cópia de um botão do call to action. A longo prazo, um processo formal e repetível para desenvolver ideias de testes e atividades de personalização ajuda a amadurecer um programa de otimização e personalização. As seis etapas a seguir descrevem um processo comprovado, com detalhes sobre o que fazer em cada etapa.
 
 ![Diagrama da estratégia de execução iterativa de otimização e personalização](/help/main/c-intro/assets/six-steps.png)
 
 ## Etapa 1: criar a estratégia
 
-Identifique oportunidades para atividades que se alinham aos objetivos de negócios.
-
-Faça isso das seguintes maneiras:
+Identifique oportunidades para atividades que se alinham aos objetivos de negócios. As principais ações são:
 
 * Elabore atividades potenciais do [!DNL Target] com base em dados de desempenho do site, análise de concorrentes e resultados de testes anteriores.
 * Desenvolva ideias de atividades para análise, feedback e aprovação.
 
-Por exemplo, procure uma página em seu site com alta taxa de rejeição, considere o que pode estar causando o problema e elabore maneiras de reduzir a taxa de rejeição.
+Por exemplo, procure uma página no site com alta taxa de rejeição, considere o que pode estar causando o problema e elabore maneiras de reduzir a taxa de rejeição.
 
 ## Etapa 2: priorizar
 
-Classifique e programe atividades com base no alinhamento dos negócios, no nível de esforço e no impacto potencial.
+Classifique e programe atividades com base no alinhamento dos negócios, no nível de esforço e no impacto potencial. As principais ações são:
 
-Faça isso das seguintes maneiras:
-
-* Classificação de atividades potenciais com base em vários critérios para aumentar as chances de sucesso e alinhar-se às metas de negócios.
-* Pesquisa de resultados de experiências anteriores de testes para determinar o potencial do teste de acompanhamento.
+* Classificação de atividades potenciais com base em vários critérios para aumentar as chances de sucesso e se alinhar às metas de negócios.
+* Pesquisa dos resultados de testes anteriores para determinar o potencial do teste de acompanhamento.
 * Revisão e compartilhamento do roteiro de testes priorizado com participantes internos.
 
-Por exemplo, priorize uma atividade fácil de implementar que possa fornecer bons resultados com base em atividades semelhantes anteriores, em vez de uma atividade que possa fornecer bons resultados, mas exija esforço significativo e recursos técnicos ou que possa ser rejeitada pelos participantes.
+Por exemplo, priorize uma atividade que seja fácil de implementar e possa fornecer bons resultados, com base em atividades semelhantes anteriores, em vez de uma atividade que possa fornecer bons resultados, mas exija esforço significativo e recursos técnicos ou que possa ser rejeitada pelas partes interessadas.
 
 ## Etapa 3: design
 
-Projete e desenvolva um plano de atividade com informações detalhadas e visuais de experiência aprovados.
+Projete e desenvolva o plano de atividade com informações detalhadas e visuais de experiência aprovados. As principais ações são:
 
-Faça isso das seguintes maneiras:
+* Finalização dos critérios de entrada da atividade e das métricas necessárias para determinar o desempenho da atividade.
+* Concluir e aprovar os designs finais das experiências da atividade.
+* Documentação dos requisitos da atividade [!DNL Target], incluindo critérios de entrada de teste, métricas de relatórios e alterações da experiência.
 
-* Finalização de critérios e métricas de entrada de atividade necessários para determinar o desempenho da atividade.
-* Conclusão e aprovação de designs finais para as experiências da atividade.
-* Requisitos de documentação da atividade [!DNL Target], incluindo critérios de entrada de teste, métricas de relatórios e alterações da experiência.
-
-Use o Planejador de atividades, fornecido posteriormente no kit de boas-vindas, para documentar os detalhes da atividade, incluindo as métricas que você usará para medir o desempenho da atividade, como cliques em um botão do call to action, inicializações de vídeo ou receita gerada. Inclua capturas de tela ou imagens dos designs de experiência que você planeja testar ou personalizar.
+Use o Planejador de atividades, descrito em [Capítulo 7: criar e executar sua primeira atividade do Target](/help/main/c-intro/target-welcome-kit-7.md), para documentar os detalhes da atividade, incluindo as métricas que medem o desempenho da atividade, como cliques em um botão do call to action, inicializações de vídeo ou receita gerada. Inclua capturas de tela ou imagens dos designs de experiência a serem testados ou personalizados.
 
 ## Etapa 4: criar e executar
 
-Crie e execute a atividade no [!DNL Target], desenvolva qualquer código, se necessário, faça testes de controle de qualidade e inicie a atividade.
+Crie e execute a atividade no [!DNL Target], desenvolva qualquer código, se necessário, faça testes de controle de qualidade e inicie a atividade. As principais ações são:
 
-Faça isso das seguintes maneiras:
-
-* Criação de uma atividade, aplicação de qualquer público-alvo, desenvolvimento de qualquer código, se necessário, e aplicação de métricas à atividade.
+* Criação de uma atividade, aplicação de qualquer público, desenvolvimento de qualquer código, se necessário, e aplicação de métricas à atividade.
 * Garantia da aprovação de todos os participantes necessários.
 * Início da atividade e revisão de métricas em uma hora, 24 horas e periodicamente pela duração da atividade.
 
-Por exemplo, se você quiser direcionar novos visitantes com uma oferta de lightbox para 10% de desconto em seu primeiro pedido, os criadores desenvolverão o design e a cópia do lightbox, os participantes aprovarão o design, os desenvolvedores escreverão o código, realizarão o controle de qualidade em um ambiente de preparo e lançarão a atividade. Em seguida, você monitorará a atividade para garantir que ela não cause impacto negativo importante.
+Por exemplo, para direcionar novos visitantes com uma oferta de lightbox para 10% de desconto em seu primeiro pedido, os criadores desenvolvem o design e a cópia do lightbox, as partes interessadas aprovam o design, os desenvolvedores escrevem o código e a atividade é testada em um ambiente de preparo e depois lançada. A atividade é monitorada para garantir que não cause impacto negativo importante.
 
 ## Etapa 5: analisar
 
-Analise o desempenho da atividade e resuma os resultados, os insights e as recomendações da atividade.
+Analise o desempenho da atividade e resuma os resultados, os insights e as recomendações da atividade. As principais ações são:
 
-Faça isso das seguintes maneiras:
-
-* Aproveitar a análise de dados e as práticas recomendadas para entender os resultados da atividade.
+* Utilização de análise de dados e práticas recomendadas para entender os resultados da atividade.
 * Analisar o desempenho do público-alvo para encontrar segmentos de visitantes valiosos.
 * Documentação de insights, resultados e recomendações.
 
-Por exemplo, você pode descobrir que seus visitantes recorrentes preferem uma experiência diferente de seus novos visitantes.
+Por exemplo, a análise pode mostrar que os visitantes recorrentes preferem uma experiência diferente dos novos visitantes.
 
 ## Etapa 6: agir e iterar
 
-Operacionalize experiências vencedoras para obter valor comercial e iterar utilizando insights.
-
-Faça isso das seguintes maneiras:
+Operacionalize experiências vencedoras para obter valor comercial e iterar utilizando insights. As principais ações são:
 
 * Informar sobre insights, resultados e recomendações de atividades às partes interessadas.
 * Obter aprovação da parte interessada para executar utilizando as recomendações de atividade.
 * Definir e executar o plano para implementar a experiência vencedora.
 
-Por exemplo, se a atividade do lightbox tiver êxito em aumentar as compras de visitantes pela primeira vez, você poderá manter essa atividade em andamento. Certifique-se de comunicar o valor que o teste levou às partes interessadas e executivos usando o modelo de resumo executivo incluído no kit de boas-vindas. Considere como é possível reaplicar este aprendizado; talvez você possa direcionar uma segunda oferta às pessoas que compram pela primeira vez, para obter mais valor de cada cliente.
+Por exemplo, se a atividade do lightbox tiver êxito em aumentar as compras de visitantes pela primeira vez, pode ser útil manter a atividade em andamento. Comunique o valor que o teste levou às partes interessadas e executivos usando o modelo de resumo executivo descrito em [Capítulo 8: comunique os resultados da atividade](/help/main/c-intro/target-welcome-kit-8.md). Considere também como reaplicar o aprendizado: talvez os compradores pela primeira vez possam ser direcionados com uma segunda oferta para obter mais valor de cada cliente.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

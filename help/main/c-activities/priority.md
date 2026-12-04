@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -64,7 +64,7 @@ Se sua empresa usa o VEC exclusivamente, o conteúdo de várias atividades pode 
 
 ## [!UICONTROL Experience Composer baseado em formulário] e VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-Se sua empresa usa o [!UICONTROL Experience Composer baseado em formulário] *e* o VEC, o conteúdo de vários [!UICONTROL Experience Composer baseado em formulário] e atividades de VEC poderá ser entregue. Anteriormente, somente uma atividade do fluxo de trabalho baseado em formulário podia fornecer. Não há mais um limite para o número de atividades baseadas em formulário que podem ser entregues.
+Se sua empresa usa o **[!UICONTROL Experience Composer baseado em formulário]** *e* o VEC, o conteúdo de vários **[!UICONTROL Experience Composer baseado em formulário]** e atividades de VEC poderá ser entregue. Anteriormente, somente uma atividade do fluxo de trabalho baseado em formulário podia fornecer. Não há mais um limite para o número de atividades baseadas em formulário que podem ser entregues.
 
 A entrega da atividade é determinada por meio do seguinte fluxo de decisão:
 
@@ -74,7 +74,7 @@ A entrega da atividade é determinada por meio do seguinte fluxo de decisão:
 
    {{visitor-matching}}
 
-1. O [!DNL Target] verifica qual das atividades correspondentes tem a prioridade mais alta e se essa atividade foi criada no [!UICONTROL Experience Composer baseado em formulário] ou no VEC.
+1. O [!DNL Target] verifica qual das atividades correspondentes tem a prioridade mais alta e se essa atividade foi criada no **[!UICONTROL Experience Composer baseado em formulário]** ou no VEC.
 1. Se uma atividade baseada em formulário tiver a prioridade mais alta, seu conteúdo será retornado junto com o conteúdo de todas as atividades de VEC correspondentes.
 1. Se uma atividade do VEC tiver a prioridade mais alta, o conteúdo de todas as atividades do VEC correspondentes será retornado, mas nenhum conteúdo de atividade baseada em formulário será retornado.
 1. Os resultados de todas as atividades executadas na página são contados e refletidos nos relatórios.

@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
-ht-degree: 48%
+source-wordcount: '2034'
+ht-degree: 49%
 ---
 # Dados usados por algoritmos de aprendizado de máquina do [!DNL Target] {#ap-data}
 
@@ -81,7 +81,7 @@ A tabela a seguir mostra os dados fornecidos pelo cliente coletados pelas ativid
 
 Os recursos podem ser bloqueados de [!DNL Target] algoritmos de aprendizado de máquina, impedindo que sejam usados em qualquer modelo ou atividade do **[!UICONTROL Automated Personalization]** ou do **[!UICONTROL Direcionamento automático]**.
 
-Para obter mais informações, consulte [Visão geral da API de modelos ()](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=pt-BR){target=_blank} no *[!DNL Adobe Target]Guia do Desenvolvedor*.
+Para obter mais informações, consulte [Visão geral da API de modelos ()](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=pt-BR){target=_blank}.
 
 ## Dispositivo e dados móveis {#device-mobile}
 

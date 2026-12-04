@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -46,7 +46,7 @@ ht-degree: 40%
 
 >[!ENDSHADEBOX]
 
-## Visão geral {#overview}
+## Visão Geral {#overview}
 
 Integrada na [!DNL Adobe Experience Platform], a [!DNL Real-Time Customer Data Platform] (RTCDP) ajuda as empresas a unir dados conhecidos e anônimos de várias fontes corporativas. O RTCDP possibilita a criação de perfis de clientes que podem ser usados para fornecer experiências personalizadas em todos os canais e dispositivos em tempo real.
 
@@ -68,13 +68,13 @@ A tabela a seguir mostra que tipo de caso de uso de personalização (próxima s
 
 | Implementação | Soluções | Caso de uso ativado |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) e [!DNL Target] | Personalização da próxima sessão |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium ou Ultimate) e [!DNL Target] | Personalização da próxima sessão |
-| [!UICONTROL at.js] | [!DNL RTCDP] (qualquer SKU), [!DNL AAM] e [!DNL Target] | Personalização da próxima sessão |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) e [!DNL Target] | Personalização da próxima sessão |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium ou Ultimate) e [!DNL Target] | Personalização da próxima sessão |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (qualquer SKU), [!DNL AAM] e [!DNL Target] | Personalização da próxima sessão |
 | [!DNL Adobe Experience Platform Web SDK] ou [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (qualquer SKU) e [!DNL Target] | <ul><li>Personalização da próxima sessão</li><li>Personalização da mesma página pela borda</li><li>Governança aplicada ao compartilhar segmentos</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] ou [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (qualquer SKU), [!DNL AAM] e [!DNL Target] | <ul><li>Personalização da próxima sessão<ul><li>Segmentos do [!DNL AAM]</li><li>Segmentos de terceiros por meio do [!DNL AAM]</li></ul></li><li>Personalização da mesma página pela borda<ul><li>Segmentos da [!DNL RTCDP]</li><li>Governança aplicada ao compartilhar segmentos</li></ul></li></ul> |
-| Combinação de [!UICONTROL at.js] e [!DNL Platform Web SDK] | [!DNL RTCDP] (qualquer SKU) e [!DNL Target] | <ul><li>Personalização da próxima sessão<ul><li>Para todas as páginas com [!UICONTROL at.js]</li></ul></li><li>Personalização da mesma página<ul><li>Para todas as páginas com o [!DNL Platform Web SDK]</li></ul></li></ul> |
-| Combinação de [!UICONTROL at.js] e [!DNL Platform Web SDK] | [!DNL RTCDP] (qualquer SKU), [!DNL AAM] e [!DNL Target] | <ul><li>Personalização da próxima sessão<ul><li>Para todas as páginas com [!UICONTROL at.js]</li><li>Segmentos do [!DNL AAM]</li><li>Segmentos de terceiros por meio do [!DNL AAM]</li></ul></li></ul> |
+| Combinação de **[!UICONTROL at.js]** e [!DNL Platform Web SDK] | [!DNL RTCDP] (qualquer SKU) e [!DNL Target] | <ul><li>Personalização da próxima sessão<ul><li>Para todas as páginas com **[!UICONTROL at.js]**</li></ul></li><li>Personalização da mesma página<ul><li>Para todas as páginas com o [!DNL Platform Web SDK]</li></ul></li></ul> |
+| Combinação de **[!UICONTROL at.js]** e [!DNL Platform Web SDK] | [!DNL RTCDP] (qualquer SKU), [!DNL AAM] e [!DNL Target] | <ul><li>Personalização da próxima sessão<ul><li>Para todas as páginas com **[!UICONTROL at.js]**</li><li>Segmentos do [!DNL AAM]</li><li>Segmentos de terceiros por meio do [!DNL AAM]</li></ul></li></ul> |
 
 ## Tempo de avaliação do segmento {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ A tabela a seguir mostra o tempo de avaliação do segmento para eventos proveni
 | Cenário | Segmento de borda (avaliação por milissegundos) | Segmento de transmissão (avaliação por minuto) | Avaliação de segmento em lote |
 | --- | --- | --- | --- |
 | Eventos/dados de SDKs da [!DNL Adobe Experience Platform] | Sim | Sim | N/A |
-| Eventos da [!UICONTROL at.js] | Não | Sim | N/A |
+| Eventos da **[!UICONTROL at.js]** | Não | Sim | N/A |
 | Eventos de SDKs do [!DNL Target Mobile] | Não | Sim | N/A |
 | Eventos de upload em lote | Não | Não | Sim |
 | Eventos de dados offline (fluxo) | Não | Sim | Sim |

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -25,15 +25,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como o [!UICONTROL Visual Experience Composer] (VEC) atualizado introduzido na versão [!DNL Adobe Target Standard/Premium] 25.2.1 é diferente da versão anterior.
+**Nesta página:** Saiba como o **[!UICONTROL Visual Experience Composer]** (VEC) atualizado introduzido na versão [!DNL Adobe Target Standard/Premium] 25.2.1 é diferente da versão anterior.
 
 >[!ENDSHADEBOX]
 
-A versão [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de fevereiro de 2025) apresenta o [!UICONTROL Visual Experience Composer] (VEC) atualizado. Este artigo explica as diferenças entre as versões anteriores e atualizadas do VEC.
+A versão [!DNL Adobe Target Standard/Premium] 25.2.1 (17 de fevereiro de 2025) apresenta o **[!UICONTROL Visual Experience Composer]** (VEC) atualizado. Este artigo explica as diferenças entre as versões anteriores e atualizadas do VEC.
 
 >[!IMPORTANT]
 >
->O [!UICONTROL Visual Experience Composer] atualizado requer a [!DNL Adobe Experience Cloud] [**[!UICONTROL extensão de Auxiliar de Edição Visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponível no [!DNL Chrome Web Store].
+>O **[!UICONTROL Visual Experience Composer]** atualizado requer a [!DNL Adobe Experience Cloud] [**[!UICONTROL extensão de Auxiliar de Edição Visual &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponível no [!DNL Chrome Web Store].
 
 O VEC é exibido quando uma atividade é criada ou uma atividade existente é editada.
 
@@ -133,7 +133,7 @@ A ilustração a seguir mostra as alterações da interface do usuário de alto 
 
 ## Mais informações sobre a interface atualizada
 
-* Notas de versão do [[!DNL Target Standard/Premium] 25.2.1 (17 de fevereiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para **[!UICONTROL Atividades]**, **[!UICONTROL Recomendações]** e o [!UICONTROL Visual Experience Composer] (VEC).
+* Notas de versão do [[!DNL Target Standard/Premium] 25.2.1 (17 de fevereiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para **[!UICONTROL Atividades]**, **[!UICONTROL Recomendações]** e o **[!UICONTROL Visual Experience Composer]** (VEC).
 
 * Notas de versão do [[!DNL Target Standard/Premium] 25.1.1 (9 de janeiro de 2025)](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): fornece um resumo das principais alterações na interface do usuário do [!DNL Target] para a **[!UICONTROL Biblioteca de Ofertas]**.
 
@@ -141,6 +141,6 @@ A ilustração a seguir mostra as alterações da interface do usuário de alto 
 
 * [[!UICONTROL Opções do Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): explica a interface do VEC atualizada e suas opções.
 
-* [[!DNL Target] Perguntas frequentes sobre atualização da interface do usuário](/help/main/c-intro/updated-ui-faq.md): aborda perguntas comuns sobre a nova interface do usuário do [!DNL Target] e o [!UICONTROL Visual Experience Composer] (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário.
+* [[!DNL Target] Perguntas frequentes sobre atualização da interface do usuário](/help/main/c-intro/updated-ui-faq.md): aborda perguntas comuns sobre a nova interface do usuário do [!DNL Target] e o **[!UICONTROL Visual Experience Composer]** (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # Criar uma atividade de Teste A/B {#create-ab-activity}
@@ -46,7 +46,7 @@ Aproveite o **[!UICONTROL Visual Experience Composer]** (VEC) no [!DNL Adobe Tar
 >
 >Além da atividade **[!UICONTROL Manual]** (Padrão) **[!UICONTROL Teste A/B]** (discutida neste artigo), o [!DNL Target] fornece dois tipos adicionais de atividades de **[!UICONTROL Teste A/B]**: **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**.
 >
->Consulte [Tipos de atividades de teste A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) na *Visão geral do teste A/B*.
+>Consulte [Tipos de atividades de teste A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 A atividade segue o fluxo de trabalho guiado de três etapas no VEC:
 

@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 19%
@@ -37,7 +37,7 @@ ht-degree: 19%
 >
 >A equipe [!DNL Target] está atualizando os endereços de gateway NAT para baixar os feeds [!DNL Recommendations]. Quando o incluir na lista de permissões de IP estiver implementado, inclua na lista de permissões os novos hosts do AWS a seguir. Os hosts existentes estão programados para serem desativados em 30 de junho de 2024. Para garantir uma transição suave, inclua na lista de permissões todos os nove endereços. Não há urgência para remover os endereços existentes.
 
-As atividades do [!DNL Target] [!UICONTROL Recommendations] usam os seguintes hosts da AWS ao acessar os servidores FTP dos clientes.
+As atividades do [!DNL Target] **[!UICONTROL Recommendations]** usam os seguintes hosts da AWS ao acessar os servidores FTP dos clientes.
 
 **Novos hosts**:
 
@@ -58,4 +58,4 @@ As atividades do [!DNL Target] [!UICONTROL Recommendations] usam os seguintes ho
 | Oregon | `44.232.167.82` |
 | Oregon | `52.41.252.205` |
 
-As APIs do [!DNL Target] [!UICONTROL Recommendations] também usam os mesmos hosts do AWS.
+As APIs do [!DNL Target] **[!UICONTROL Recommendations]** também usam os mesmos hosts do AWS.

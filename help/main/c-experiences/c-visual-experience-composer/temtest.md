@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como usar as regras de entrega de página no [!UICONTROL Visual Experience Composer] (VEC) para incluir a mesma experiência em páginas com estrutura semelhante.
+**Nesta página:** Saiba como usar as regras de entrega de página no **[!UICONTROL Visual Experience Composer]** (VEC) para incluir a mesma experiência em páginas com estrutura semelhante.
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ As páginas em que uma experiência é exibida são especificadas com as regras 
 
 1. Crie ou edite uma atividade conforme descrito em [Atividades](/help/main/c-activities/activities.md).
 
-1. No [!UICONTROL Visual Experience Composer] (VEC), clique no ícone **[!UICONTROL Configurar]** ( ![ícone Configurar](/help/main/assets/icons/Setting.svg) ) e selecione **[!UICONTROL Entrega de página]**.
+1. No **[!UICONTROL Visual Experience Composer]** (VEC), clique no ícone **[!UICONTROL Configurar]** ( ![ícone Configurar](/help/main/assets/icons/Setting.svg) ) e selecione **[!UICONTROL Entrega de página]**.
 
    ![Atividades](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ As regras de modelo podem renderizar a mesma atividade em todo o domínio, por e
 
 1. Crie ou edite uma atividade conforme descrito em [Atividades](/help/main/c-activities/activities.md).
 
-1. Para especificar o domínio onde a experiência aparece, no [!UICONTROL Visual Experience Composer], clique no ícone **[!UICONTROL Configurar]** ( ![ícone Configurar](/help/main/assets/icons/Setting.svg) ) e selecione **[!UICONTROL Entrega de página]**.
+1. Para especificar o domínio onde a experiência aparece, no **[!UICONTROL Visual Experience Composer]**, clique no ícone **[!UICONTROL Configurar]** ( ![ícone Configurar](/help/main/assets/icons/Setting.svg) ) e selecione **[!UICONTROL Entrega de página]**.
 
 1. Clique em **[!UICONTROL Adicionar regra]** > **[!UICONTROL domínio]**.
 

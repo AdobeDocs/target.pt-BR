@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ O **[!UICONTROL Avaliador de Tráfego]** determina se há tráfego suficiente pa
 
 Enquanto você cria uma atividade do **[!UICONTROL Automated Personalization]**, o **[!UICONTROL Avaliador de Tráfego]** permite que você verifique se o tráfego para a sua página é suficiente para que os modelos personalizados estejam prontos a tempo. Executar essa verificação antes de iniciar a atividade ajuda a evitar um teste que não pode alcançar visitantes suficientes para fornecer conteúdo personalizado e mostra como ajustar o número de combinações de ofertas ou a duração da atividade se o tráfego não for suficiente.
 
-1. Na atividade do **[!UICONTROL Automated Personalization]**, acesse a página **[!UICONTROL Experiências]** do **[!UICONTROL Visual Experience Composer].
+1. Na atividade do **[!UICONTROL Automated Personalization]**, acesse a página **[!UICONTROL Experiências]** do **[!UICONTROL Visual Experience Composer]**.
 
 1. Clique no ícone **[!UICONTROL Tráfego]** (![ícone Estimador de tráfego](/help/main/assets/icons/Gauge2.svg)).
 

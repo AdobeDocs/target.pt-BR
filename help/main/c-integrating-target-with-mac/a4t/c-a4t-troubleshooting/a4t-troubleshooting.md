@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Solução de problemas da integração do Analytics e do [!DNL Target] (A4T) {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ Se a linha &quot;não especificado&quot; for dividida pela dimensão **[!UICONTR
 
 **Isso é esperado com métricas que não são específicas de [!DNL Target].**
 
-Uma linha de eventos &quot;[!UICONTROL Não especificado]&quot; pode ser mostrada em um relatório, dependendo da métrica usada para exibir os dados.
+Uma linha de eventos **[!UICONTROL Não especificado]** pode ser mostrada em um relatório, dependendo da métrica usada para exibir os dados.
 
-Normalmente, esta linha é exibida quando uma métrica comum que não é específica de [!DNL Target] é escolhida no relatório (por exemplo, **[!UICONTROL Exibições de página]**, **[!UICONTROL Visitas]** ou **[!UICONTROL Visitantes únicos]**). Nesse caso, a linha &quot;[!UICONTROL Não especificado]&quot; inclui todas as exibições de página, visitas e visitantes únicos que não estão associados às atividades [!DNL Target].
+Normalmente, esta linha é exibida quando uma métrica comum que não é específica de [!DNL Target] é escolhida no relatório (por exemplo, **[!UICONTROL Exibições de página]**, **[!UICONTROL Visitas]** ou **[!UICONTROL Visitantes únicos]**). Nesse caso, a linha **[!UICONTROL Não especificado]** inclui todas as exibições de página, visitas e visitantes únicos que não estão associados às atividades [!DNL Target].
 
-Essa linha não tem nenhuma informação associada a [!DNL Target] (por exemplo, nenhum visitante, visita ou impressão). Para obter mais informações, consulte [“Não especificados”, “Nenhum”, “Outros” e “Desconhecidos” nos relatórios](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=pt-BR) nas *notas técnicas do Analytics*.
+Essa linha não tem nenhuma informação associada a [!DNL Target] (por exemplo, nenhum visitante, visita ou impressão). Para obter mais informações, consulte [&quot;Não especificado&quot;, &quot;Nenhum&quot;, &quot;Outros&quot; e &quot;Desconhecido&quot; nos relatórios](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=pt-BR).
 
-Quando uma métrica específica [!DNL Target] é escolhida no relatório, a linha &quot;[!UICONTROL Não especificado]&quot; não é exibida. A única maneira de evitar a linha no relatório completamente é definir uma chamada do [!DNL Target] em cada solicitação enviada dessa página, o que não é comum ou necessário.
+Quando uma métrica específica [!DNL Target] é escolhida no relatório, a linha **[!UICONTROL Não especificada]** não é exibida. A única maneira de evitar a linha no relatório completamente é definir uma chamada do [!DNL Target] em cada solicitação enviada dessa página, o que não é comum ou necessário.
 
 +++
 

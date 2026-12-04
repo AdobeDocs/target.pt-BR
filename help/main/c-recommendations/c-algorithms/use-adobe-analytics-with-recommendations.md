@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # Usar [!DNL Adobe Analytics] com [!DNL Recommendations] {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ Implemente variáveis de produto em [!DNL Analytics] com os atributos necessári
 >
 >Se for um site de conteúdo, as respectivas partes de conteúdo deverão ser tratadas como &quot;produtos&quot; e os atributos associados desse conteúdo deverão ser passados como atributos. Esses atributos podem incluir nome do autor, data de publicação, título do conteúdo, mês de lançamento e assim por diante. A empresa deve decidir a granularidade do nível de categoria ou dos tipos de categoria com base nos requisitos do caso de uso.
 
-Para obter mais detalhes sobre como configurar variáveis de produto, consulte [produtos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=pt-BR) no guia *Implementar o Adobe Analytics*. Algumas das observações nessa documentação, por exemplo, sobre Categoria, exigem o julgamento da equipe que a implanta. É recomendável consultar [!DNL Adobe] antes desta atividade.
+Para obter mais detalhes sobre como configurar variáveis de produto, consulte [produtos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=pt-BR). Algumas das observações nessa documentação, por exemplo, sobre Categoria, exigem o julgamento da equipe que a implanta. É recomendável consultar [!DNL Adobe] antes desta atividade.
 
 ### Considerações {#considerations}
 

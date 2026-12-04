@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -28,17 +28,17 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como criar pastas na biblioteca [!UICONTROL Ofertas] do [!DNL Adobe Target] para organizar ofertas de código, ofertas de imagem e outras pastas.
+**Nesta página:** Saiba como criar pastas na biblioteca **[!UICONTROL Ofertas]** do [!DNL Adobe Target] para organizar ofertas de código, ofertas de imagem e outras pastas.
 
 >[!ENDSHADEBOX]
 
-As pastas na biblioteca [!UICONTROL Ofertas] mantêm ofertas de código e de imagem. Uma pasta também pode conter outras pastas, o que cria uma estrutura de subpastas.
+As pastas na biblioteca **[!UICONTROL Ofertas]** mantêm ofertas de código e de imagem. Uma pasta também pode conter outras pastas, o que cria uma estrutura de subpastas.
 
 As ofertas de código e de imagem usam etapas ligeiramente diferentes, descritas nas seções a seguir.
 
 ## Pastas de [!UICONTROL Oferta de código]
 
-As pastas de oferta de código organizam as ofertas de código da guia [!UICONTROL Ofertas de código]. Para criar uma:
+As pastas de oferta de código organizam as ofertas de código da guia **[!UICONTROL Ofertas de código]**. Para criar uma:
 
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]**.
 1. Clique em **[!UICONTROL Criar Pasta]**.
@@ -46,14 +46,14 @@ As pastas de oferta de código organizam as ofertas de código da guia [!UICONTR
    ![Página de ofertas](assets/offers-1.png)
 
 1. Insira um nome que descreva a pasta.
-1. (Condicional) Quando a conta é [Target Premium](/help/main/c-intro/intro.md#premium) e usa [espaços de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), selecione o espaço de trabalho da pasta.
+1. (Condicional) Quando a conta é [Target Premium](/help/main/c-intro/intro.md#premium) e usa [espaços de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace), selecione o espaço de trabalho da pasta.
 1. Clique em **[!UICONTROL Criar]**.
 
 Para as tarefas disponíveis em ofertas e pastas, consulte [Trabalhar com conteúdo na biblioteca](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Oferta de imagem] pastas
 
-As pastas de ofertas de imagens organizam as ofertas de imagens da guia [!UICONTROL Ofertas de imagens]. Para criar uma:
+As pastas de ofertas de imagens organizam as ofertas de imagens da guia **[!UICONTROL Ofertas de imagens]**. Para criar uma:
 
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de imagem]**.
 1. Clique em **[!UICONTROL Criar]** > **[!UICONTROL Pasta]**.
@@ -63,7 +63,7 @@ As pastas de ofertas de imagens organizam as ofertas de imagens da guia [!UICONT
 
 1. (Opcional) Digite um **[!UICONTROL Nome]** para a pasta.
 1. (Opcional) Selecione **[!UICONTROL Particular]** para tornar a pasta e seu conteúdo visíveis somente para seu criador.
-1. (Opcional) Selecione **[!UICONTROL Reorganizável na Exibição de Lista]** para permitir que seu criador e outros alterem a posição da pasta na [!UICONTROL Exibição de Lista].
+1. (Opcional) Selecione **[!UICONTROL Reorganizável na Exibição de Lista]** para permitir que seu criador e outros alterem a posição da pasta na **[!UICONTROL Exibição de Lista]**.
 1. Clique em **[!UICONTROL Criar]**.
 
 >[!NOTE]

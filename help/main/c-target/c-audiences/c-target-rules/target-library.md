@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 33%
@@ -27,7 +27,7 @@ ht-degree: 33%
 
 Use [!DNL Adobe Target] para direcionar usuários com base em regras de direcionamento pré-criadas.
 
-Os públicos-alvo pré-criados na categoria [!UICONTROL Biblioteca de Destino] são públicos-alvo herdados e existem em outras categorias. Para obter mais informações e práticas recomendadas, consulte [perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
+Os públicos-alvo pré-criados na categoria **[!UICONTROL Biblioteca de Destino]** são públicos-alvo herdados e existem em outras categorias. Para obter mais informações e práticas recomendadas, consulte [perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D).
 
 1. Na interface [!DNL Target], clique em **[!UICONTROL Públicos-alvo]** > **[!UICONTROL Criar público]**.
 1. Nomeie o público-alvo e adicione uma descrição opcional.
@@ -37,9 +37,9 @@ Os públicos-alvo pré-criados na categoria [!UICONTROL Biblioteca de Destino] s
 
 1. Clique em **[!UICONTROL Selecionar]**, em seguida selecione uma regra de direcionamento pré-criada.
 
-   As regras de direcionamento pré-criadas incluem [!UICONTROL Sistema operacional Windows], [!UICONTROL Dispositivo de tablet], [!UICONTROL Navegador Safari], [!UICONTROL Visitantes recorrentes], [!UICONTROL Referenciados pelo Google] e muito mais.
+   As regras de direcionamento pré-criadas incluem **[!UICONTROL Sistema operacional Windows]**, **[!UICONTROL Dispositivo de tablet]**, **[!UICONTROL Navegador Safari]**, **[!UICONTROL Visitantes recorrentes]**, **[!UICONTROL Referenciados pelo Google]** e muito mais.
 
-   O público-alvo predefinido &quot;[!UICONTROL Dispositivo de tablet]&quot; já qualifica quando o agente do usuário contém uma das seguintes cadeias de caracteres (algumas delas são números de modelo de dispositivos). Você não precisa criar regras de direcionamento personalizado para esses dispositivos.
+   O público-alvo predefinido **[!UICONTROL Dispositivo de tablet]** já qualifica quando o agente do usuário contém uma das seguintes cadeias de caracteres (algumas das quais são números de modelo de dispositivos). Você não precisa criar regras de direcionamento personalizado para esses dispositivos.
 
    Kindle, Silk, iPad, Sony Tablet, TF101, GT-P1000, GT-P1000R, GT-P1000M, SGH-T849, SHW-M180S, GT-I9000T, BNTV250 e Tablet PC.
 

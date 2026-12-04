@@ -1,7 +1,7 @@
 ---
 keywords: aumento de receita, receita, estimativa de aumento de receita, calcular aumento, valor estimado
-description: Estime o aumento que você pode alcançar se cada visitante visualizar a experiência vencedora, se as tendências continuarem como durante o teste.
-title: O que devo estimar para o aumento da receita?
+description: Estime o aumento que pode ser alcançado se cada visitante visualizar a experiência vencedora, se as tendências continuarem como durante o teste.
+title: Aumento estimado na receita
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -23,45 +23,54 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '536'
-ht-degree: 84%
+source-wordcount: '510'
+ht-degree: 11%
 ---
-# Aumento estimado na receita
+# Aumento estimado na receita {#estimating-lift}
 
-Use [!DNL Adobe Target] para fazer uma estimativa do aumento de receita que você obterá se todos os usuários visualizarem a experiência vencedora.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como o [!DNL Target] estima o aumento de receita se todos os visitantes visualizarem a experiência vencedora e quando a estimativa não for exibida.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
->O aumento estimado não está disponível para atividades de [!UICONTROL Direcionamento de experiência] (XT) no momento.
+>O aumento estimado não está disponível para atividades de **[!UICONTROL Direcionamento de experiência]** (XT) no momento.
 
-Por padrão, o recurso de estimativa de aumento fica desativado. Isso pode ser ativado nas suas preferências de conta. Apenas usuários de Administração da Experience Cloud podem habilitar ou desabilitar esse recurso. Se uma estimativa de aumento for desabilitada, os campos correspondentes não aparecerão na interface. Desabilitar o recurso não resulta em perda de dados, inclusive os dados usados para as estimativas. As estimativas são baseadas em dados coletados independentemente de o recurso estar habilitado ou não.
+O [!DNL Adobe Target] pode fazer uma estimativa do aumento de receita que será obtido se todos os visitantes visualizarem a experiência vencedora e as tendências continuarem da mesma forma que durante o teste. A estimativa é baseada no aumento alcançado pela experiência vencedora e no número total de visitantes ao longo da vida da atividade.
 
 >[!IMPORTANT]
 >
->O aumento estimado é apenas uma estimativa. Sua exatidão depende de uma série de fatores, incluindo números projetados se as tendências atuais continuarem. Esses valores são estimativas baseadas no último desempenho e não devem ser usadas para orientação financeira. Os resultados futuros podem variar.
+>O aumento estimado é apenas uma estimativa. Sua exatidão depende de uma série de fatores, incluindo números projetados se as tendências atuais continuarem. Os valores são baseados no desempenho passado e não devem ser usados para orientação financeira. Os resultados futuros podem variar.
 
-Esta estimativa calcula a quantidade de aumento alcançado pela experiência vencedora e o seu número total de visitantes durante a atividade e mostra o aumento que você pode alcançar se todos os visitantes visualizarem a experiência vencedora, se as tendências continuarem sendo como durante o teste.
+Por padrão, o recurso de estimativa de aumento fica desativado. Somente [!DNL Experience Cloud] usuários administradores podem habilitá-lo ou desabilitá-lo nas preferências da conta. Para obter mais informações, consulte [Configurar relatórios](/help/main/administrating-target/reporting.md). Quando o recurso está desativado, os campos correspondentes não aparecem na interface. Desativá-la não resulta em perda de dados, incluindo os dados usados para as estimativas, pois esses dados são coletados independentemente de o recurso estar ou não ativado.
 
-O aumento estimado na receita é calculado com base na receita por visita (RPV) obtida da métrica da meta primária.
+## Como a estimativa é calculada
 
-O aumento estimado é calculado usando a seguinte fórmula: (&lt;RPV de experiência vencedora> - &lt;RPV de experiência de controle&lt;)&#42;&lt;número total de visitantes na atividade>
+O aumento estimado na receita é baseado na Receita por visita (RPV) da métrica **[!UICONTROL Meta principal]**, usando a seguinte fórmula:
 
-O número resultante será arredondado para a casa decimal máxima, se a forma condensada tiver apenas um único dígito antes do decimal. Por exemplo: US$ 1,6 milhões, US$ 60 mil, US$ 900, US$ 8,5 mil, US$ 205 mil
+`(<winning experience RPV> - <control experience RPV>) * <total number of visitors in the activity>`
 
-Por exemplo, se a sua experiência vencedora mostrar um aumento de US$ 0,59, e sua experiência de controle mostrar um aumento de US$ 0,15, a estimativa calculará um aumento de US$ 0,44 por visitante. Se você tivesse 75.000 visitantes, o aumento resultante na receita seria de US$ 33.000 se todos os visitantes visualizassem a experiência vencedora e se as tendências atuais continuassem.
+O resultado é condensado e arredondado para um máximo de uma casa decimal quando o formulário condensado tem apenas um dígito antes do decimal. Por exemplo: $ 1.6 milhão, $ 60 mil, $ 900, $ 8.5 mil, $ 205 mil.
 
-Da mesma forma, se a sua experiência vencedora mostrar um aumento de US$ 0,17 sobre a experiência de controle, e se você tiver 192.000 visitantes durante o teste, se as tendências atuais continuarem, você poderá esperar um aumento de receita de US$ 32.640.
+Considere os exemplos a seguir:
 
-O aumento estimado no campo de receita será mostrado como &quot;---&quot; nas seguintes circunstâncias:
+* A experiência vencedora mostra um aumento de US$ 0,59 e a experiência de controle mostra um aumento de US$ 0,15, uma diferença de US$ 0,44 por visitante. Com 75.000 visitantes, o aumento na receita será de US$ 33.000 se todos os visitantes visualizarem a experiência vencedora e as tendências atuais continuarem.
+* A experiência vencedora mostra um aumento de US$ 0,17 em relação à experiência de controle, e o teste teve 192.000 visitantes. O aumento de receita esperado é de US$ 32.640 se as tendências atuais continuarem.
 
-* Caso não tenha havido visitas suficientes para calcular uma estimativa razoável
-* Se o valor estimado da métrica não tiver sido fornecido na página de configuração da métrica
-* Se a melhor experiência de execução for o controle
+A receita estimada se 100% dos visitantes visualizarem a experiência vencedora aparecerá na parte superior dos relatórios do [!DNL Target].
 
-Ao configurar as metas de uma atividade, o campo Valor estimado fornece um valor para sua meta. Este valor permite que o Target calcule o aumento estimado da receita. Este campo é opcional, mas a receita incremental para qualquer métrica que não seja de receita não pode ser calculada sem ele. O tipo de dados é a moeda. Este campo é exibido progressivamente depois que o usuário indica a ação realizada para satisfazer o objetivo.
+## Valor estimado de uma meta
 
-A receita estimada se 100% dos visitantes visualizarem a experiência vencedora será mostrada na parte superior dos relatórios do Target.
+Ao configurar as metas de uma atividade, o campo **[!UICONTROL Valor Estimado]** fornece um valor monetário para a meta. Este valor habilita [!DNL Target] para calcular o aumento estimado na receita. O campo é opcional, mas a receita incremental de qualquer métrica não receita não pode ser calculada sem ele. O tipo de dados é moeda e o campo é exibido progressivamente depois que o usuário indica a ação tomada para atender à meta.
+
+O aumento estimado no campo de receita mostra &quot;—&quot; nas seguintes circunstâncias:
+
+* Não houve visitantes suficientes para calcular uma estimativa razoável.
+* Nenhum valor estimado foi fornecido para a métrica na página de configuração de métricas.
+* A experiência com melhor desempenho é o controle.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

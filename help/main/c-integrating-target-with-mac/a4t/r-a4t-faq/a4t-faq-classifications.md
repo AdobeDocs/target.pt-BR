@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Depois que o [!UICONTROL Importador de classificações] é usado para baixar classificações, o valor `post_tnt_action` pode ser combinado com um nome de atividade. Esta página explica como, e descreve o formato da string TNT.
+Depois que o **[!UICONTROL Importador de classificações]** é usado para baixar classificações, o valor `post_tnt_action` pode ser combinado com um nome de atividade. Esta página explica como, e descreve o formato da string TNT.
 
 ## Baixar as classificações
 
@@ -50,7 +50,7 @@ O formato da string TNT depende do tipo de atividade.
 | **[!UICONTROL Teste A/B padrão]** e **[!UICONTROL Direcionamento de experiência]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Os valores `targettype` e `algorithmId` são identificadores internos usados pelas atividades [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático].
+Os valores `targettype` e `algorithmId` são identificadores internos usados pelas atividades **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**.
 
 O valor `event` é um dos seguintes:
 

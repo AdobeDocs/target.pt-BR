@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -32,13 +32,13 @@ ht-degree: 43%
 
 Escolha uma métrica de sucesso que qualifique o usuário para o público-alvo de relatórios em [!DNL Adobe Target].
 
-Para todas as atividades, a lista suspensa [!UICONTROL Aplicado em] permite que você aplique um público-alvo a uma métrica de sucesso para exibir números de relatórios depois que a métrica tiver sido alcançada e para ações subsequentes.
+Para todas as atividades, a lista suspensa **[!UICONTROL Aplicado em]** permite que você aplique um público-alvo a uma métrica de sucesso para exibir números de relatórios depois que a métrica tiver sido alcançada e para ações subsequentes.
 
 ![imagem de métrica_de_sucesso](assets/success_metric.png)
 
 Por exemplo, suponha que você tenha criado uma atividade para todos os visitantes que entram na sua página inicial e acessem a página de conversão, mas também queira obter mais detalhes dos visitantes que adicionaram mais de US$ 50 ao carrinho antes de converter.
 
-A lista suspensa [!UICONTROL Aplicado em] possivelmente fornece três categorias:
+A lista suspensa **[!UICONTROL Aplicado em]** possivelmente fornece três categorias:
 
 * Quaisquer visitantes da atividade
 * Somente visitantes que atingem uma determinada etapa na atividade
@@ -48,7 +48,7 @@ Ou, para expressar isso de outra maneira, você pode especificar que um visitant
 
 >[!NOTE]
 >
->[Métricas de sucesso](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) estão disponíveis apenas se você as configurar para sua atividade. Se você não tiver definido as métricas de sucesso, verá apenas duas opções da lista suspensa: [!UICONTROL Entrada da campanha] e [!UICONTROL Conversão].
+>[Métricas de sucesso](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) estão disponíveis apenas se você as configurar para sua atividade. Se você não tiver definido as métricas de sucesso, verá apenas duas opções da lista suspensa: **[!UICONTROL Entrada da campanha]** e **[!UICONTROL Conversão]**.
 
 
 ## Considerações
@@ -57,11 +57,11 @@ Considere as seguintes informações ao aplicar um público-alvo de relatórios 
 
 * Somente as métricas de sucesso, começando pela aplicada ao público-alvo, mostrarão dados de relatórios segmentados pelo público-alvo
 * As métricas de sucesso que precedem aquelas às quais o público-alvo é aplicado não serão segmentadas pelo público-alvo e mostrarão todos os dados do visitante
-* As métricas são consideradas com base em sua ordem na definição da atividade, com a [!UICONTROL Meta principal] sendo a última.
+* As métricas são consideradas com base em sua ordem na definição da atividade, com a **[!UICONTROL Meta principal]** sendo a última.
 
 ## Exibir segmentação em relatórios
 
-Para exibir a segmentação nos relatórios, selecione o público-alvo desejado na lista suspensa [!UICONTROL Público-alvo] no relatório da atividade.
+Para exibir a segmentação nos relatórios, selecione o público-alvo desejado na lista suspensa **[!UICONTROL Público-alvo]** no relatório da atividade.
 
 ![imagem de report_audience_dropdown](assets/reporting_audience_dropdown.png)
 

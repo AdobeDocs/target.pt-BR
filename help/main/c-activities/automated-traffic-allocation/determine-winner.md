@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # Interpretar relatórios de [!UICONTROL Alocação automática] {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ Qualquer um dos motivos a seguir descreve por que 0% é exibido na coluna **[!UI
 
 Os emblemas &quot;Ainda não há vencedor&quot; e &quot;Vencedor&quot; aparecem na janela pop-up de informações da atividade na lista **[!UICONTROL Atividades]**. Eles não aparecem no painel **[!UICONTROL A4T]** em [!DNL Analysis Workspace] ou quando você exibe o mesmo relatório em [!DNL Target]. Se um relatório [!DNL Target] de uma atividade A4T **[!UICONTROL Alocação automática]** mostrar um símbolo de &quot;estrela&quot; vencedor, ignore-o.
 
-Para obter mais informações sobre esta e outras limitações e observações, consulte [Alocação automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) no *Suporte do A4T para [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático] atividades*.
+Para obter mais informações sobre esta e outras limitações e observações, consulte [Alocação automática](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa).
 
 +++
 

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -36,13 +36,13 @@ Ao criar um público-alvo personalizado com base em um parâmetro de mbox, `mbox
    Para selecionar o parâmetro desejado:
 
    * Ao criar um público-alvo, selecione um nome de parâmetro na lista, comece digitando os primeiros caracteres do nome do parâmetro desejado ou digite o nome completo do nome do parâmetro desejado.
-   * Se você lembrar o nome da mbox, mas não o nome do parâmetro, use a lista suspensa [!UICONTROL Filtrar por] para filtrar por uma mbox conhecida que passa o parâmetro desejado.
+   * Se você lembrar o nome da mbox, mas não o nome do parâmetro, use a lista suspensa **[!UICONTROL Filtrar por]** para filtrar por uma mbox conhecida que passa o parâmetro desejado.
 
    Com ambos os métodos, não há link entre a mbox e o parâmetro. O público-alvo funciona com base no parâmetro em todas as mboxes que passam esse parâmetro.
 
    >[!NOTE]
    >
-   >A mbox selecionada na lista suspensa [!UICONTROL Filtrar por] não é salva ao criar a atividade. Essa opção permite filtrar os parâmetros com base na mbox selecionada.
+   >A mbox selecionada na lista suspensa **[!UICONTROL Filtrar por]** não é salva ao criar a atividade. Essa opção permite filtrar os parâmetros com base na mbox selecionada.
 
    Se você editar um público-alvo existente, os critérios de filtragem serão exibidos com o nome da mbox fornecido durante a criação.
 

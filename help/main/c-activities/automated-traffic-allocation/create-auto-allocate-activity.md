@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1167'
 ht-degree: 10%
 ---
 # Criar uma atividade de [!UICONTROL Alocação automática] {#create-auto-allocate-activity}
@@ -44,7 +44,7 @@ Use o **[!UICONTROL Visual Experience Composer]** (VEC) no [!DNL Adobe Target] p
 
 >[!NOTE]
 >
->Além da atividade **[!UICONTROL Alocação automática]** **[!UICONTROL Teste A/B]** (discutida neste artigo), o [!DNL Target] fornece dois tipos adicionais de atividades **[!UICONTROL Teste A/B]**: **[!UICONTROL Manual (Padrão)]** e **[!UICONTROL Direcionamento automático]**. Consulte [Tipos de atividades de teste A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) na *Visão geral do teste A/B*.
+>Além da atividade **[!UICONTROL Alocação automática]** **[!UICONTROL Teste A/B]** (discutida neste artigo), o [!DNL Target] fornece dois tipos adicionais de atividades **[!UICONTROL Teste A/B]**: **[!UICONTROL Manual (Padrão)]** e **[!UICONTROL Direcionamento automático]**. Consulte [Tipos de atividades de teste A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 A atividade segue o fluxo de trabalho guiado de três etapas no VEC:
 

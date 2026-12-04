@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ Os relatórios incluem vários pontos de dados e representações de visualizaç
 
 >[!NOTE]
 >
->Este recurso está disponível somente durante a exibição de relatórios na Exibição de [!UICONTROL Tabela]. Este recurso não está disponível para atividades que usam o [Analytics como fonte de relatórios (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
+>Este recurso está disponível somente durante a exibição de relatórios na Exibição de **[!UICONTROL Tabela]**. Este recurso não está disponível para atividades que usam o [Analytics como fonte de relatórios (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
 
 ## Interpretar os dados {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-A ilustração a seguir mostra informações de [!UICONTROL Limites de aumento e Nível de confiança]:
+A ilustração a seguir mostra informações de **[!UICONTROL Limites de aumento e Nível de confiança]**:
 
 ![Relatório de Incentivo médio e Nível de confiança](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ Portanto, os limites de aumento para a Experiência B podem ser:
 Em certos casos, [!DNL Target] não exibe limites de aumento:
 
 * Para qualquer atividade, quando o número total de visitas ou visitantes for menor que 30.
-* Para atividades de [!UICONTROL Alocação automática], nenhum limite de aumento é exibido até que uma experiência tenha atingido 60% de confiança.
+* Para atividades de **[!UICONTROL Alocação automática]**, nenhum limite de aumento é exibido até que uma experiência tenha atingido 60% de confiança.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

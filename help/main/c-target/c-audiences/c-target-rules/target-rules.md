@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -31,15 +31,15 @@ Quando uma categoria específica é selecionada, você pode aplicar uma ou mais 
 
 Após criar uma regra, clique em **[!UICONTROL Concluído]**. Um resumo das regras é exibido ao lado do link de direcionamento do nível.
 
-Você pode refinar uma regra ao adicionar mais condições, ou criar regras adicionais em outras categorias. Por exemplo, você pode direcionar somente usuários do Firefox de São Francisco que acessam seu site pelo Google. Defina a categoria [!UICONTROL Geo] para direcionar usuários de São Francisco, a categoria [!UICONTROL Navegador] para direcionar usuários usando o Firefox e a categoria [!UICONTROL Fontes de Tráfego] para direcionar usuários provenientes de [!UICONTROL Do Google]. As regras criadas entre categorias são combinadas com o operador AND.
+Você pode refinar uma regra ao adicionar mais condições, ou criar regras adicionais em outras categorias. Por exemplo, você pode direcionar somente usuários do Firefox de São Francisco que acessam seu site pelo Google. Defina a categoria **[!UICONTROL Geo]** para direcionar usuários de São Francisco, a categoria **[!UICONTROL Navegador]** para direcionar usuários usando o Firefox e a categoria **[!UICONTROL Fontes de Tráfego]** para direcionar usuários provenientes de **[!UICONTROL Do Google]**. As regras criadas entre categorias são combinadas com o operador AND.
 
 Para criar regras de direcionamento complexas que incluem operações OR entre categorias, crie um target de expressão.
 
 Você também pode direcionar parâmetros de perfis personalizados e parâmetros de `user.`. Ao adicionar um público-alvo, arraste e solte o **[!UICONTROL Perfil do visitante]** e escolha o parâmetro que você deseja usar para direcionar sua atividade. Se o parâmetro desejado não for exibido, o parâmetro não foi acionado por uma mbox.
 
-Use a caixa de pesquisa para pesquisar sua lista de [!UICONTROL Públicos-alvo]. Você pode procurar qualquer parte de um nome de público-alvo ou pode colocar uma determinada sequência de caracteres entre aspas.
+Use a caixa de pesquisa para pesquisar sua lista de **[!UICONTROL Públicos-alvo]**. Você pode procurar qualquer parte de um nome de público-alvo ou pode colocar uma determinada sequência de caracteres entre aspas.
 
-Você pode classificar a lista [!UICONTROL Público-alvo] por nome de público-alvo ou pela data da última modificação. Para classificar por nome ou data, clique no cabeçalho da coluna e selecione para exibir os públicos-alvo em ordem crescente ou decrescente.
+Você pode classificar a lista **[!UICONTROL Público-alvo]** por nome de público-alvo ou pela data da última modificação. Para classificar por nome ou data, clique no cabeçalho da coluna e selecione para exibir os públicos-alvo em ordem crescente ou decrescente.
 
 ## Vídeo de treinamento: Criando públicos-alvo ![Selo do tutorial](/help/main/assets/tutorial.png)
 
