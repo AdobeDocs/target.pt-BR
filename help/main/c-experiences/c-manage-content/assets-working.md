@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba quais tarefas estão disponíveis em ofertas de código, ofertas de imagem e pastas na biblioteca [!UICONTROL Ofertas] do [!DNL Adobe Target].
+**Nesta página:** Saiba quais tarefas estão disponíveis em ofertas de código, ofertas de imagem e pastas na biblioteca **[!UICONTROL Ofertas]** do [!DNL Adobe Target].
 
 >[!ENDSHADEBOX]
 
-Ofertas de código, ofertas de imagem e suas pastas são gerenciadas na biblioteca [!UICONTROL Ofertas] de [!DNL Adobe Target]. As tarefas disponíveis incluem anotar, copiar, excluir, baixar, editar, compartilhar e visualizar propriedades.
+Ofertas de código, ofertas de imagem e suas pastas são gerenciadas na biblioteca **[!UICONTROL Ofertas]** de [!DNL Adobe Target]. As tarefas disponíveis incluem anotar, copiar, excluir, baixar, editar, compartilhar e visualizar propriedades.
 
 ## Acessar a biblioteca de Ofertas
 
@@ -43,9 +43,9 @@ A biblioteca oferece acesso a todas as ofertas de código e de imagem, para que 
 
 1. Clique em **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** ou **[!UICONTROL Ofertas de imagem]**.
 
-   Para obter informações sobre como pesquisar a biblioteca [!UICONTROL Ofertas], consulte [Pesquisar e filtrar conteúdo](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
+   Para obter informações sobre como pesquisar a biblioteca **[!UICONTROL Ofertas]**, consulte [Pesquisar e filtrar conteúdo](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Condicional) Para ofertas de imagem, para alternar entre a [!UICONTROL Exibição de Cartão] e a [!UICONTROL Exibição de Lista], clique no ícone [!UICONTROL Exibição de Cartão] ( ![ícone Exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone [!UICONTROL Exibição de Lista] ( ![ícone Exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca.
+1. (Condicional) Para ofertas de imagem, para alternar entre a **[!UICONTROL Exibição de Cartão]** e a **[!UICONTROL Exibição de Lista]**, clique no ícone **[!UICONTROL Exibição de Cartão]** ( ![ícone Exibição de Cartão](/help/main/assets/icons/ViewCard.svg) ) ou no ícone **[!UICONTROL Exibição de Lista]** ( ![ícone Exibição de Lista](/help/main/assets/icons/ViewList.svg) ) no canto superior direito da biblioteca.
 
 As ações disponíveis estão descritas em [Opções de Ofertas de Código](#code-offers-options) e [Opções de Ofertas de Imagem](#image-offers-options).
 
@@ -84,7 +84,7 @@ Na página **[!UICONTROL Ofertas de imagem]**, uma oferta ou uma pasta é seleci
 
   * **[!UICONTROL Baixar]**: baixa a pasta e seu conteúdo.
   * **[!UICONTROL Copiar]**: copia a pasta e seu conteúdo.
-  * **[!UICONTROL Mover]**: clique no ícone **[!UICONTROL Mover]**, mantenha o nome da pasta ou renomeie-a, clique em **[!UICONTROL Selecionar Destino]** para selecionar o destino da pasta e clique em **[!UICONTROL Mover]**.
+  * **[!UICONTROL Mover]**: clique no ícone **[!UICONTROL Mover]**, mantenha o nome da pasta ou renomeie-a, clique em **[!UICONTROL Destino do Select]** para selecionar o destino da pasta e clique em **[!UICONTROL Mover]**.
   * **[!UICONTROL Excluir]**: exclui a pasta. Consulte [Considerações ao excluir itens](#delete).
 
 * **Ofertas**: as seguintes ações se aplicam a uma ou mais ofertas de imagem selecionadas:
@@ -104,6 +104,6 @@ Os pontos a seguir se aplicam quando ofertas e pastas são excluídas. Para as e
 
 * Uma pasta inteira pode ser excluída, com qualquer quantidade de ativos e subpastas. Este recurso está disponível na interface do usuário do [!DNL Target] e na interface do usuário do [!DNL Adobe Experience Cloud Assets].
 * Quando uma pasta com um grande número de imagens é excluída, o processo em segundo plano pode levar vários minutos antes que a interface do usuário seja atualizada e mostre o estado final. O tempo depende do número de imagens, não do tamanho: uma boa estimativa é de dez minutos para 2 mil imagens. Outros trabalhos podem continuar enquanto isso, e o estado final pode ser verificado posteriormente para verificar a exclusão.
-* As pastas que não estão vazias na biblioteca [!UICONTROL Ofertas de imagem] podem ser excluídas. Quando nenhuma imagem na pasta é referenciada em uma atividade, a pasta inteira e seu conteúdo são excluídos. Quando algumas imagens da pasta são referenciadas em uma atividade, todas as imagens não referenciadas são excluídas e as imagens referenciadas e as pastas que as contêm são mantidas.
+* As pastas que não estão vazias na biblioteca **[!UICONTROL Ofertas de imagem]** podem ser excluídas. Quando nenhuma imagem na pasta é referenciada em uma atividade, a pasta inteira e seu conteúdo são excluídos. Quando algumas imagens da pasta são referenciadas em uma atividade, todas as imagens não referenciadas são excluídas e as imagens referenciadas e as pastas que as contêm são mantidas.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

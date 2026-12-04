@@ -2,7 +2,7 @@
 keywords: Recomendações, algoritmos do recommendations, atividade do recommendations, recommendations classic
 description: Examine as informações para ajudar você a entender as diferenças entre as atividades herdadas do Recommendations Classic e do Recommendations no [!DNL Target] Premium.
 title: Qual é a diferença entre o Recommendations Classic e o Recommendations no [!DNL Target] Premium?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ A atividade [!DNL Recommendations] no [!DNL Target] aprimora o [!DNL Recommendat
 
 ## Recomendações como oferta {#recs-as-offer}
 
-As recomendações podem ser incluídas nas atividades de [!UICONTROL Teste A/B] (incluindo [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático]) e [!UICONTROL Direcionamento de experiência] (XT). Isso permite testar e direcionar conteúdo de recomendações e não recomendações na mesma atividade, entre outros recursos. Para obter mais informações, consulte [Recomendações como uma oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
+As recomendações podem ser incluídas nas atividades de **[!UICONTROL Teste A/B]** (incluindo **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**) e **[!UICONTROL Direcionamento de experiência]** (XT). Isso permite testar e direcionar conteúdo de recomendações e não recomendações na mesma atividade, entre outros recursos. Para obter mais informações, consulte [Recomendações como uma oferta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Critérios {#criteria-comparison}
 

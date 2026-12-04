@@ -2,7 +2,7 @@
 keywords: avaliador de tráfego;personalização automatizada;ap;estimar tráfego;traffic estimor;automated personalization;ap;estimate traffic
 description: Use o [!UICONTROL Avaliador de Tráfego] para avaliar se você tem tráfego suficiente para uma atividade do [!UICONTROL Automated Personalization] ser bem-sucedida.
 title: Quanto tráfego é necessário para uma atividade de [!UICONTROL Automated Personalization] bem-sucedida?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ O **[!UICONTROL Avaliador de Tráfego]** determina se há tráfego suficiente pa
 
 Enquanto você cria uma atividade do **[!UICONTROL Automated Personalization]**, o **[!UICONTROL Avaliador de Tráfego]** permite que você verifique se o tráfego para a sua página é suficiente para que os modelos personalizados estejam prontos a tempo. Executar essa verificação antes de iniciar a atividade ajuda a evitar um teste que não pode alcançar visitantes suficientes para fornecer conteúdo personalizado e mostra como ajustar o número de combinações de ofertas ou a duração da atividade se o tráfego não for suficiente.
 
-1. Na atividade do **[!UICONTROL Automated Personalization]**, acesse a página **[!UICONTROL Experiências]** do **[!UICONTROL Visual Experience Composer].
+1. Na atividade do **[!UICONTROL Automated Personalization]**, acesse a página **[!UICONTROL Experiências]** do **[!UICONTROL Visual Experience Composer]**.
 
 1. Clique no ícone **[!UICONTROL Tráfego]** (![ícone Estimador de tráfego](/help/main/assets/icons/Gauge2.svg)).
 

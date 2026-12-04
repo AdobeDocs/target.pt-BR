@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -50,7 +50,7 @@ ht-degree: 17%
 
 O [!DNL Adobe Analytics for Target] (A4T) é uma integração entre soluções que permite que as atividades do [!DNL Target] dependam de [!DNL Analytics] métricas de conversão e segmentos de público-alvo, além de permitir que os resultados sejam examinados nos relatórios do [!DNL Analytics]. Quando [!DNL Analytics] é a fonte de relatórios de uma atividade, os relatórios e a segmentação dessa atividade dependem totalmente da coleção de dados [!DNL Analytics].
 
-## Visão geral {#section_92B66069210C40DBA937790E8CC596CF}
+## Visão Geral {#section_92B66069210C40DBA937790E8CC596CF}
 
 A integração do [!DNL Analytics for Target] entre o [!DNL Analytics] e o [!DNL Target] fornece ferramentas de análise e economia de tempo para um programa de otimização.
 
@@ -91,7 +91,7 @@ A tabela a seguir lista os tipos de atividades que oferecem suporte ao A4T com o
 | [Atividade A/B com alocação automática](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Sim | Consulte [Suporte do A4T para atividades de alocação automática e direcionamento automático](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md). |
 | [Atividade A/B com direcionamento automático](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Sim | O suporte do A4T para atividades de Direcionamento automático está disponível para [!DNL Platform Web SDK] e at.js. |
 | [Direcionamento de experiência (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sim |  |
-| [Teste multivariado (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Sim | O relatório [!UICONTROL Contribuição de elementos] requer uma métrica de meta baseada em mbox. Atualmente, o relatório [!UICONTROL Contribuição de elementos] não aceita métricas [!DNL Analytics]. |
+| [Teste multivariado (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Sim | O relatório **[!UICONTROL Contribuição de elementos]** requer uma métrica de meta baseada em mbox. Atualmente, o relatório **[!UICONTROL Contribuição de elementos]** não aceita métricas [!DNL Analytics]. |
 | [Atividade de Automated Personalization (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Não |  |
 | [Atividade do Recomendações](/help/main/c-recommendations/recommendations.md) | Sim |  |
 | [Qualquer atividade usando uma oferta de redirecionamento](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | Sim |  |
@@ -110,11 +110,11 @@ Para exibir os relatórios do A4T em [!DNL Target], clique em **[!UICONTROL Ativ
 
 Para alternar entre a **[!UICONTROL Exibição de Tabela]** e a **[!UICONTROL Exibição de Gráfico]** do relatório, clique no ícone correspondente na parte superior direita do relatório.
 
-A ilustração a seguir mostra a [!UICONTROL Visualização de gráfico] de um relatório do A4T, com a lista suspensa [!UICONTROL Métrica de relatório] exibindo as [!DNL Analytics] métricas de meta disponíveis:
+A ilustração a seguir mostra a **[!UICONTROL Visualização de gráfico]** de um relatório do A4T, com a lista suspensa **[!UICONTROL Métrica de relatório]** exibindo as [!DNL Analytics] métricas de meta disponíveis:
 
 ![Exibição em gráfico de um relatório do A4T com a lista suspensa de Métrica de relatório aberta na lista de métricas de meta do Analytics](assets/a4t_report_graph2.png)
 
-A ilustração a seguir mostra a [!UICONTROL Visualização de tabela] de um relatório do A4T:
+A ilustração a seguir mostra a **[!UICONTROL Visualização de tabela]** de um relatório do A4T:
 
 ![Exibição em tabela de um relatório do A4T com as colunas Visitantes únicos, Taxa de conversão, Aumento e Confiança para cada experiência](assets/a4t_report_graph1.png)
 
@@ -151,7 +151,7 @@ Este vídeo é uma gravação de &quot;[No expediente](/help/main/cmp-resources-
 
 >[!MORELIKETHIS]
 >
->* Implementação do [Analytics for  [!DNL Target] &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md): contém informações de implementação da at.js e do SDK da Web da plataforma.
+>* Implementação do [Analytics for  [!DNL Target] ](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md): contém informações de implementação da at.js e do SDK da Web da plataforma.
 >* [Ofertas de redirecionamento - Perguntas frequentes sobre o A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
 >* [O que é o SDK da Web da Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=pt-BR): contém informações de visão geral sobre o SDK da Web da plataforma.
 >* [Visão geral do Target](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/adobe-target/target-overview.html?lang=pt-BR): contém informações específicas do [!DNL Target] e [!DNL Platform Web SDK].

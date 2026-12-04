@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 25f5877bbdb513b3a57efbbd207b13312322b9e1
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '728'
 ht-degree: 28%
@@ -58,7 +58,7 @@ A interface foi projetada para oferecer clareza e eficiência, ajudando você a 
 
 *[!DNL *Targe]t Perguntas frequentes sobre atualização da interface do usuário**
 
-Estas Perguntas frequentes abordam perguntas comuns sobre a nova interface do usuário do [!DNL Target] e o [!UICONTROL Visual Experience Composer] (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário. Seja você um profissional de marketing, desenvolvedor ou administrador, essas Perguntas frequentes ajudarão a fazer a transição descomplicada e a aproveitar ao máximo a interface atualizada.
+Estas Perguntas frequentes abordam perguntas comuns sobre a nova interface do usuário do [!DNL Target] e o **[!UICONTROL Visual Experience Composer]** (VEC), incluindo alterações de navegação, locais de recursos e a desativação da opção de versão temporária da interface do usuário. Seja você um profissional de marketing, desenvolvedor ou administrador, essas Perguntas frequentes ajudarão a fazer a transição descomplicada e a aproveitar ao máximo a interface atualizada.
 
 [![Ícone Saiba mais](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
 

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ Crie públicos-alvo no [!DNL Adobe Target] para direcionar visitantes que atende
 
    Os parâmetros de perfil do visitante são passados por meio da mbox (perfil). Você pode direcionar visitantes novos ou que retornam, ou incluir todos os usuários.
 
-   * [!UICONTROL Novo visitante]
-   * [!UICONTROL Visitante Recorrente]
-   * [!UICONTROL Em Outros Testes]
-   * [!UICONTROL Não Em Outros Testes]
-   * [!UICONTROL Primeira Página da Sessão]
-   * [!UICONTROL Não é a Primeira Página da Sessão]
-   * [!UICONTROL Afinidade de categorias]
+   * **[!UICONTROL Novo visitante]**
+   * **[!UICONTROL Visitante Recorrente]**
+   * **[!UICONTROL Em Outros Testes]**
+   * **[!UICONTROL Não Em Outros Testes]**
+   * **[!UICONTROL Primeira Página da Sessão]**
+   * **[!UICONTROL Não é a Primeira Página da Sessão]**
+   * **[!UICONTROL Afinidade de categorias]**
 
    Um perfil de visitante é criado na memória de borda local para cada chamada de mbox com um novo `mboxPC`. Após 30 minutos de inatividade, o perfil é salvo no banco de dados [!DNL Target] e pode ser acessado de outras bordas.
 
@@ -59,6 +59,6 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

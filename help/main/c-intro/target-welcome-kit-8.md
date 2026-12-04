@@ -1,7 +1,7 @@
 ---
 keywords: kit de boas-vindas;kit de boas-vindas do target;introdução;introdução do
 description: Use o modelo de Resultados do resumo executivo para ajudá-lo a comunicar seu sucesso com as atividades [!DNL Target] do Adobe.
-title: Como posso compartilhar os resultados de minhas atividades [!DNL Target] com minha organização?
+title: 'Capítulo 8: Comunicar os resultados da atividade'
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# Capítulo 8: Comunicar os resultados da atividade
 
-Se você executar uma atividade e tiver resultados surpreendentes, precisará compartilhar esses resultados com a organização. Talvez você tenha adquirido mais clientes, maior receita, dinheiro economizado reduzindo as chamadas da central de atendimento ou aumentando o valor médio de pedido. Mostre às partes interessadas o que você pode fazer para os negócios, otimizando e personalizando com o [!DNL Target].
+# Capítulo 8: Comunicar os resultados da atividade {#welcome-kit-8}
 
-Ao comunicar esses resultados, é útil abordá-los como se você estivesse contando uma história. Torne interessante e explique claramente o que foi testado ou personalizado e por quê, e quais foram os resultados. Use o idioma e a terminologia compreendidas por aqueles que estão revisando os resultados.
+>[!BEGINSHADEBOX]
 
-Incluímos um [Modelo de Resultados de resumo executivo](/help/main/assets/executive-summary.zip) no Microsoft PowerPoint. Renove a marca com o esquema de cores e o logotipo da sua organização e use-o para apresentar os resultados do seu primeiro teste ou atividade de personalização. Como o Planejador de atividades, ele é incluído com o kit de boas-vindas como um arquivo independente, mas também adicionamos uma imagem dele aqui, juntamente com um exemplo do tipo de informação a ser incluída em cada área do modelo.
+**Nesta página:** Saiba como comunicar os resultados de uma atividade à organização com o modelo de Resultados do Resumo Executivo.
+
+>[!ENDSHADEBOX]
+
+Os resultados de uma atividade, especialmente os fortes, precisam ser compartilhados com a organização. Eles podem mostrar, por exemplo:
+
+* Mais clientes adquiridos
+* Aumento de receita
+* Dinheiro economizado ao reduzir as chamadas da central de atendimento
+* Um valor médio de pedido mais alto
+
+O compartilhamento desses resultados mostra às partes interessadas o que pode ser feito para os negócios, otimizando e personalizando com o [!DNL Target].
+
+Ao comunicar os resultados, é útil abordar a tarefa como uma história:
+
+* Torne a história interessante.
+* Explique claramente o que foi testado ou personalizado, por que e quais foram os resultados.
+* Use o idioma e a terminologia que as pessoas que revisam os resultados entendem.
+
+O kit de boas-vindas inclui um [modelo de Resultados de Resumo Executivo](/help/main/assets/executive-summary.zip) no Microsoft PowerPoint. Renove a marca do modelo com o esquema de cores e o logotipo da organização e use-o para apresentar os resultados de um primeiro teste ou atividade de personalização. Como o Planejador de atividades, o modelo é incluído com o kit de boas-vindas como um arquivo independente. A imagem a seguir mostra o modelo, com um exemplo do tipo de informação a ser incluída em cada área.
 
 ![Relatório de resumo executivo](/help/main/c-intro/assets/executive-summary-report.png)

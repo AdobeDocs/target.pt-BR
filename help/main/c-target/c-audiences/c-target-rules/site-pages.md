@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 19%
@@ -35,46 +35,46 @@ Você pode direcionar os visitantes usando o [!DNL Adobe Target] que acessam uma
 
 1. Clique na lista suspensa **[!UICONTROL Selecionar]**, selecione uma das opções a seguir e configure a regra conforme desejado.
 
-   As opções e os avaliadores disponíveis nas listas suspensas subsequentes na regra variam de acordo com a opção escolhida. A ilustração a seguir mostra as opções disponíveis se você escolher [!UICONTROL Página atual]:
+   As opções e os avaliadores disponíveis nas listas suspensas subsequentes na regra variam de acordo com a opção escolhida. A ilustração a seguir mostra as opções disponíveis se você escolher **[!UICONTROL Página atual]**:
 
    ![Página Atual](assets/current-page.png)
 
-   As opções a seguir estão disponíveis na lista suspensa inicial quando você escolhe [!UICONTROL Selecionar].
+   As opções a seguir estão disponíveis na lista suspensa inicial quando você escolhe **[!UICONTROL Selecionar]**.
 
    * **[!UICONTROL Página Atual]:** A página que o usuário está visualizando.
 
      As seguintes opções estarão disponíveis na segunda lista suspensa se você escolher essa opção:
 
-     * [!UICONTROL URL] (Para obter mais informações sobre como [!DNL Target] avalia URLs, consulte [Perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-     * [!UICONTROL Domínio]
-     * [!UICONTROL Consulta]
-     * [!UICONTROL Subdomínio]
-     * [!UICONTROL Domínio de nível superior]
-     * [!UICONTROL Caminho]
-     * [!UICONTROL Fragmento de hash (#)]
+     * **[!UICONTROL URL]** (Para obter mais informações sobre como [!DNL Target] avalia URLs, consulte [Perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+     * **[!UICONTROL Domínio]**
+     * **[!UICONTROL Consulta]**
+     * **[!UICONTROL Subdomínio]**
+     * **[!UICONTROL Domínio de nível superior]**
+     * **[!UICONTROL Caminho]**
+     * **[!UICONTROL Fragmento de hash (#)]**
 
    * **[!UICONTROL Página anterior]:** a página que o usuário visualizou antes de clicar na página atual. O usuário deve clicar em da página anterior para a página atual para que a página seja rastreada. A página anterior não é rastreada se o usuário digitar um novo URL no navegador. O conteúdo atual dessa página depende do design do seu site. Por exemplo, se a página atual exibir informações sobre um produto específico, a página anterior pode ser uma página de categoria em que o visitante seleciona o item específico. Por exemplo, uma página que exibe várias câmeras de um determinado tipo ou pode ser a página inicial que leva à página final.
 
      As seguintes opções estarão disponíveis na segunda lista suspensa se você escolher essa opção:
 
-     * [!UICONTROL URL] (Para obter mais informações sobre como o Target avalia URLs, consulte [Perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-     * [!UICONTROL Domínio]
-     * [!UICONTROL Consulta]
-     * [!UICONTROL Subdomínio]
-     * [!UICONTROL Domínio de nível superior]
-     * [!UICONTROL Caminho]
+     * **[!UICONTROL URL]** (Para obter mais informações sobre como o Target avalia URLs, consulte [Perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+     * **[!UICONTROL Domínio]**
+     * **[!UICONTROL Consulta]**
+     * **[!UICONTROL Subdomínio]**
+     * **[!UICONTROL Domínio de nível superior]**
+     * **[!UICONTROL Caminho]**
 
    * **[!UICONTROL Página de aterrissagem]:** A página de aterrissagem é a primeira página que o visitante vê ao acessar seu site. Por exemplo, se o visitante clica em um link no Google, que leva a uma página da categoria, a página da categoria é a página de aterrissagem. Se o link leva para sua home page, a home page é a página de aterrissagem. A página de aterrissagem é lembrada para a sessão do visitante. É possível direcionar mais profundo no site baseado em que a página de aterrissagem do visitante estava nessa sessão.
 
      As seguintes opções estarão disponíveis na segunda lista suspensa se você escolher essa opção:
 
-     * [!UICONTROL URL] (Para obter mais informações sobre como o Target avalia URLs, consulte [Perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
-     * [!UICONTROL Domínio]
-     * [!UICONTROL Consulta]
-     * [!UICONTROL Subdomínio]
-     * [!UICONTROL Domínio de nível superior]
-     * [!UICONTROL Caminho]
-     * [!UICONTROL Fragmento de hash (#)]
+     * **[!UICONTROL URL]** (Para obter mais informações sobre como o Target avalia URLs, consulte [Perguntas frequentes sobre direcionamentos e público-alvo](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md).)
+     * **[!UICONTROL Domínio]**
+     * **[!UICONTROL Consulta]**
+     * **[!UICONTROL Subdomínio]**
+     * **[!UICONTROL Domínio de nível superior]**
+     * **[!UICONTROL Caminho]**
+     * **[!UICONTROL Fragmento de hash (#)]**
 
      >[!NOTE]
      >
@@ -84,37 +84,37 @@ Você pode direcionar os visitantes usando o [!DNL Adobe Target] que acessam uma
 
      As seguintes opções estarão disponíveis na segunda lista suspensa se você escolher essa opção:
 
-     * [!UICONTROL Aceitar]
-     * [!UICONTROL Aceitar-Charset]
-     * [!UICONTROL Aceitar-Codificação]
-     * [!UICONTROL Accept-Language]
-     * [!UICONTROL Autorização]
-     * [!UICONTROL Controle de Cache]
-     * [!UICONTROL Conexão]
-     * [!UICONTROL Comprimento-do-Conteúdo]
-     * [!UICONTROL Content-MDS]
-     * [!UICONTROL Tipo de conteúdo]
-     * [!UICONTROL Data]
-     * [!UICONTROL Esperar]
-     * [!UICONTROL De]
-     * [!UICONTROL Host]
-     * [!UICONTROL Se-Corresponder]
-     * [!UICONTROL Se-Modificado-Desde]
-     * [!UICONTROL Se-Nenhum-Corresponder]
-     * [!UICONTROL Se-Intervalo]
-     * [!UICONTROL Se-Não-Modificado-Desde]
-     * [!UICONTROL Máx-Encaminhamentos]
-     * [!UICONTROL Pragma]
-     * [!UICONTROL Autorização-Proxy]
-     * [!UICONTROL Intervalo]
-     * [!UICONTROL Referenciador]
-     * [!UICONTROL TE]
-     * [!UICONTROL Atualizar]
-     * [!UICONTROL User-Agent]
-     * [!UICONTROL Via]
-     * [!UICONTROL Aviso]
+     * **[!UICONTROL Aceitar]**
+     * **[!UICONTROL Aceitar-Charset]**
+     * **[!UICONTROL Aceitar-Codificação]**
+     * **[!UICONTROL Accept-Language]**
+     * **[!UICONTROL Autorização]**
+     * **[!UICONTROL Controle de Cache]**
+     * **[!UICONTROL Conexão]**
+     * **[!UICONTROL Comprimento-do-Conteúdo]**
+     * **[!UICONTROL Content-MDS]**
+     * **[!UICONTROL Tipo de conteúdo]**
+     * **[!UICONTROL Data]**
+     * **[!UICONTROL Esperar]**
+     * **[!UICONTROL De]**
+     * **[!UICONTROL Host]**
+     * **[!UICONTROL Se-Corresponder]**
+     * **[!UICONTROL Se-Modificado-Desde]**
+     * **[!UICONTROL Se-Nenhum-Corresponder]**
+     * **[!UICONTROL Se-Intervalo]**
+     * **[!UICONTROL Se-Não-Modificado-Desde]**
+     * **[!UICONTROL Máx-Encaminhamentos]**
+     * **[!UICONTROL Pragma]**
+     * **[!UICONTROL Autorização-Proxy]**
+     * **[!UICONTROL Intervalo]**
+     * **[!UICONTROL Referenciador]**
+     * **[!UICONTROL TE]**
+     * **[!UICONTROL Atualizar]**
+     * **[!UICONTROL User-Agent]**
+     * **[!UICONTROL Via]**
+     * **[!UICONTROL Aviso]**
 
-   Se você escolheu [!UICONTROL Página Atual], [!UICONTROL Página Anterior] ou [!UICONTROL Página de Aterrissagem], as opções [!UICONTROL Domínio] e [!UICONTROL Consulta] estão disponíveis. Considere o seguinte ao escolher essas opções:
+   Se você escolheu **[!UICONTROL Página Atual]**, **[!UICONTROL Página Anterior]** ou **[!UICONTROL Página de Aterrissagem]**, as opções **[!UICONTROL Domínio]** e **[!UICONTROL Consulta]** estão disponíveis. Considere o seguinte ao escolher essas opções:
 
    * **Domínio:** o domínio completo da página. Ao especificar um domínio, a prática recomendada é usar &quot;contém&quot;. Por exemplo, &quot;Domínio igual a facebook.com&quot; não aceita `m.facebook.com` ou `www.facebook.com`. &quot;Domínio contém facebook.com&quot; aceita qualquer variante de facebook.com.
    * **Consulta:** o conteúdo da URL após o primeiro ponto de interrogação (?).
@@ -128,7 +128,7 @@ Você pode direcionar os visitantes usando o [!DNL Adobe Target] que acessam uma
 
 Use um:
 
-* Consultar parâmetro se a regra selecionada pelo usuário for [!UICONTROL Página Atual], [!UICONTROL Página de Aterrissagem] ou [!UICONTROL Página Anterior]
+* Consultar parâmetro se a regra selecionada pelo usuário for **[!UICONTROL Página Atual]**, **[!UICONTROL Página de Aterrissagem]** ou **[!UICONTROL Página Anterior]**
 * Cabeçalho se a regra selecionada pelo usuário for um cabeçalho HTTP
 
 ## Solução de problemas {#ts}
@@ -154,6 +154,6 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-site-pages.md}}

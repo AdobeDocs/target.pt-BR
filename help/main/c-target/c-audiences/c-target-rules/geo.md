@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ Os parâmetros de localização geográfica permitem direcionar atividades e exp
 
 1. Clique em **[!UICONTROL Selecionar]** e selecione uma destas opções:
 
-   * [!UICONTROL País/Região]
-   * [!UICONTROL Estado]
-   * [!UICONTROL Cidade]
-   * [!UICONTROL CEP]
-   * [!UICONTROL Longitude]
-   * [!UICONTROL Latitude]
-   * [!UICONTROL DMA]
-   * [!UICONTROL Operadora de celular]
+   * **[!UICONTROL País/Região]**
+   * **[!UICONTROL Estado]**
+   * **[!UICONTROL Cidade]**
+   * **[!UICONTROL CEP]**
+   * **[!UICONTROL Longitude]**
+   * **[!UICONTROL Latitude]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL Operadora de celular]**
 
    As informações geográficas de um visitante são determinadas a partir do endereço IP de origem de uma solicitação de localização do [!DNL Target] (solicitação de mbox). A resolução “IP para informações geográficas” é feita para a primeira chamada de uma nova sessão. Isso significa que, se o endereço IP de um visitante mudar no meio de uma sessão de visita, as informações geográficas ainda serão baseadas no endereço IP da primeira chamada.
 
-   Para [!UICONTROL Operadora de celular], [!DNL Target] usa os dados de registro do endereço IP (que possui o bloco de endereços IP) para determinar a operadora de celular apropriada usando [Códigos de País Móveis (MCC) e Códigos de Rede Móveis (MNC)](https://www.mcc-mnc.com).
+   Para **[!UICONTROL Operadora de celular]**, [!DNL Target] usa os dados de registro do endereço IP (que possui o bloco de endereços IP) para determinar a operadora de celular apropriada usando [Códigos de País Móveis (MCC) e Códigos de Rede Móveis (MNC)](https://www.mcc-mnc.com).
 
 1. Especifique um operador e o valor apropriado.
 1. (Opcional) Configure regras adicionais para o público-alvo.
@@ -196,6 +196,6 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ Algumas discrepâncias de dados são esperadas. Para obter mais informações, c
 
 +++ Minimizar discrepâncias na distribuição de tráfego com ofertas de redirecionamento em atividades do A4T
 
-Um número limitado de clientes relatou graus mais altos de variação na distribuição de tráfego ao usar ofertas de redirecionamento em atividades configuradas com o [!UICONTROL Analytics for Target] (A4T).
+Um número limitado de clientes relatou graus mais altos de variação na distribuição de tráfego ao usar ofertas de redirecionamento em atividades configuradas com o **[!UICONTROL Analytics for Target]** (A4T).
 
 Considere o seguinte:
 

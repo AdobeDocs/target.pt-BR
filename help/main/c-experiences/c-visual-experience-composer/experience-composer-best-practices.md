@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
+source-wordcount: '2411'
 ht-degree: 8%
 ---
 # Práticas recomendadas e limitações do [!UICONTROL Visual Experience Composer] {#vec-best-practices}
@@ -65,7 +65,7 @@ Se o **[!UICONTROL Serviço de API do visitante]** também for usado, coloque o 
 
 +++ Inclua na lista de permissões os endereços IP se o [!UICONTROL Enhanced Experience Composer] não carregar em páginas seguras do site.
 
-O Incluir na lista de permissões dos endereços IP dos servidores [!DNL Adobe] usados para o proxy do **[!UICONTROL Enhanced Experience Composer]** resolve problemas de carregamento. Esses endereços IP são necessários somente para a edição de atividades. Os visitantes do site não precisam deles para acessar o site. Os endereços IP estão listados em [O EEC não carregará uma URL de controle de qualidade interna que não esteja acessível no IP público](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) em *Solucionando problemas relacionados ao Enhanced Experience Composer*.
+O Incluir na lista de permissões dos endereços IP dos servidores [!DNL Adobe] usados para o proxy do **[!UICONTROL Enhanced Experience Composer]** resolve problemas de carregamento. Esses endereços IP são necessários somente para a edição de atividades. Os visitantes do site não precisam deles para acessar o site. Os endereços IP estão listados em [O EEC não carregará uma URL interna de controle de qualidade que não esteja acessível no IP público](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 

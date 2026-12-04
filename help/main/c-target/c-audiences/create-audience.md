@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 47%
 ---
 # Criar públicos em [!DNL Target]
 
-Crie públicos-alvo personalizados e salve-os na biblioteca [!DNL Adobe Target] [!UICONTROL Públicos-alvo] para usar em suas atividades. Você também pode copiar um público-alvo existente que poderá editar para criar um público-alvo semelhante e combinar vários públicos-alvo.
+Crie públicos-alvo personalizados e salve-os na biblioteca [!DNL Adobe Target] **[!UICONTROL Públicos-alvo]** para usar em suas atividades. Você também pode copiar um público-alvo existente que poderá editar para criar um público-alvo semelhante e combinar vários públicos-alvo.
 
 ## Visão geral do público-alvo
 
@@ -49,11 +49,11 @@ Por exemplo, a regra a seguir é direcionada a visitantes que usam [!DNL Chrome]
 
    ![imagem de audiences_list](assets/audiences_list.png)
 
-1. Na lista [!UICONTROL Públicos-alvo], clique em **[!UICONTROL Criar público-alvo]**.
+1. Na lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Criar público-alvo]**.
 
    Ou
 
-   Para copiar um público-alvo existente, na lista de [!UICONTROL Públicos-alvo], clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallListVert.svg) ) do público-alvo que você deseja copiar e clique em **[!UICONTROL Duplicar]**. Você pode editar o público-alvo para criar um público-alvo semelhante.
+   Para copiar um público-alvo existente, na lista de **[!UICONTROL Públicos-alvo]**, clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallListVert.svg) ) do público-alvo que você deseja copiar e clique em **[!UICONTROL Duplicar]**. Você pode editar o público-alvo para criar um público-alvo semelhante.
 
 1. Digite um nome de público-alvo descritivo e exclusivo e uma descrição opcional.
 
@@ -92,6 +92,6 @@ Este vídeo inclui informações sobre a criação de públicos-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

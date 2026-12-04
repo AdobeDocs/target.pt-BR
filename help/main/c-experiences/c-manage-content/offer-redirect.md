@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >Consulte o consultor de implementação antes de iniciar testes que usam ofertas de redirecionamento.
 
-Uma oferta de redirecionamento envia visitantes para uma página diferente em vez de alterar partes do conteúdo em uma página. Ela se adapta à comparação de duas páginas completamente diferentes, em que um teste A/B compara a página A com a página B. A atividade [!UICONTROL Teste A/B] tem duas experiências: uma aponta para a página A padrão e a outra usa uma oferta de redirecionamento para enviar o visitante para a página B.
+Uma oferta de redirecionamento envia visitantes para uma página diferente em vez de alterar partes do conteúdo em uma página. Ela se adapta à comparação de duas páginas completamente diferentes, em que um teste A/B compara a página A com a página B. A atividade **[!UICONTROL Teste A/B]** tem duas experiências: uma aponta para a página A padrão e a outra usa uma oferta de redirecionamento para enviar o visitante para a página B.
 
 A oferta de redirecionamento executa o código JavaScript que redireciona o navegador. O código usa o método `window.location.replace();`, de modo que a página a partir da qual o visitante é redirecionado não é armazenada no histórico do navegador. Portanto, os visitantes ainda podem usar o botão Voltar do navegador. Para passar o valor do referenciador da landing page, use uma oferta do HTML em vez de uma oferta de redirecionamento.
 
 >[!NOTE]
 >
->* As ofertas de redirecionamento podem ser criadas na página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** ou no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md). Eles não podem ser criados ou aplicados no [!UICONTROL Visual Experience Composer] (VEC), pois o conteúdo está inserido nos locais de solicitação [!DNL Target], que provavelmente não são apropriados para uma solicitação global [!DNL Target].
+>* As ofertas de redirecionamento podem ser criadas na página **[!UICONTROL Ofertas]** > **[!UICONTROL Ofertas de código]** ou no [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md). Eles não podem ser criados ou aplicados no **[!UICONTROL Visual Experience Composer]** (VEC), pois o conteúdo está inserido nos locais de solicitação [!DNL Target], que provavelmente não são apropriados para uma solicitação global [!DNL Target].
 >
 >* Ofertas de redirecionamento não podem ser usadas em mboxes AJAX (`mboxUpdate`).
 >
@@ -81,7 +81,7 @@ As seguintes opções personalizam uma oferta de redirecionamento:
 
 ## Criar uma oferta de redirecionamento a partir da página [!UICONTROL Ofertas de código] {#create-from-code-offers}
 
-Uma oferta de redirecionamento criada na página [!UICONTROL Ofertas de código] envia os visitantes para uma página diferente, por exemplo, para comparar duas páginas completamente diferentes em um teste A/B.
+Uma oferta de redirecionamento criada na página **[!UICONTROL Ofertas de código]** envia os visitantes para uma página diferente, por exemplo, para comparar duas páginas completamente diferentes em um teste A/B.
 
 1. Clique em **[!UICONTROL Ofertas]** e selecione a guia **[!UICONTROL Ofertas de código]**.
 
@@ -91,9 +91,9 @@ Uma oferta de redirecionamento criada na página [!UICONTROL Ofertas de código]
 
 1. Insira um nome descritivo para a oferta.
 
-   Um nome descritivo ajuda os usuários a localizar a oferta rapidamente na biblioteca [!UICONTROL Assets].
+   Um nome descritivo ajuda os usuários a localizar a oferta rapidamente na biblioteca **[!UICONTROL Assets]**.
 
-1. (Condicional) Para uma [[!DNL Target Premium] conta](/help/main/c-intro/intro.md#premium), selecione o [espaço de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Condicional) Para uma [[!DNL Target Premium] conta](/help/main/c-intro/intro.md#premium), selecione o [espaço de trabalho](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Insira o URL absoluto do conteúdo ou destino para o qual redirecionar.
 
@@ -119,7 +119,7 @@ Uma oferta de redirecionamento também pode ser criada enquanto uma atividade é
 
 1. Insira um nome descritivo para a oferta.
 
-   Um nome descritivo ajuda os usuários a localizar a oferta rapidamente na biblioteca [!UICONTROL Assets].
+   Um nome descritivo ajuda os usuários a localizar a oferta rapidamente na biblioteca **[!UICONTROL Assets]**.
 
 1. Insira o URL absoluto do conteúdo ou destino para o qual redirecionar.
 
@@ -131,9 +131,9 @@ Uma oferta de redirecionamento também pode ser criada enquanto uma atividade é
 
 ## Usar ofertas de redirecionamento em atividades {#use-redirect-offers}
 
-As ofertas de redirecionamento são aplicadas com o [[!UICONTROL Experience Composer baseado em formulário]](/help/main/c-experiences/form-experience-composer.md), uma interface não visual para criar experiências e ofertas. O compositor é útil em [!UICONTROL atividades de Testes A/B], [!UICONTROL Direcionamento de experiência] (XT), [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Recommendations] quando o [!UICONTROL Visual Experience Composer] não estiver disponível ou for prático, por exemplo, para criar experiências que usam ofertas de redirecionamento. As ofertas de redirecionamento não podem ser aplicadas no [!UICONTROL Visual Experience Composer] (VEC).
+As ofertas de redirecionamento são aplicadas com o [[!UICONTROL Experience Composer baseado em formulário]](/help/main/c-experiences/form-experience-composer.md), uma interface não visual para criar experiências e ofertas. O compositor é útil em **[!UICONTROL atividades de Testes A/B]**, **[!UICONTROL Direcionamento de experiência]** (XT), **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Recommendations]** quando o **[!UICONTROL Visual Experience Composer]** não estiver disponível ou for prático, por exemplo, para criar experiências que usam ofertas de redirecionamento. As ofertas de redirecionamento não podem ser aplicadas no **[!UICONTROL Visual Experience Composer]** (VEC).
 
-1. Crie ou edite uma atividade no [!UICONTROL Experience Composer baseado em formulário].
+1. Crie ou edite uma atividade no **[!UICONTROL Experience Composer baseado em formulário]**.
 
    Consulte o [Experience Composer baseado em formulário](/help/main/c-experiences/form-experience-composer.md) para obter instruções detalhadas passo a passo.
 
@@ -143,7 +143,7 @@ As ofertas de redirecionamento são aplicadas com o [[!UICONTROL Experience Comp
 
    ![Menu Conteúdo de um local no Experience Composer baseado em formulário com oferta de redirecionamento de alteração realçado](assets/offer_redirect_3.png)
 
-1. Selecione a oferta de redirecionamento na caixa de diálogo **[!UICONTROL Alterar oferta de redirecionamento]** e clique em **[!UICONTROL Adicionar]**.
+1. Select a oferta de redirecionamento na caixa de diálogo **[!UICONTROL Alterar Oferta de Redirecionamento]** e clique em **[!UICONTROL Adicionar]**.
 
    ![Caixa de diálogo Alterar Oferta de Redirecionamento com uma oferta de redirecionamento selecionada e o botão Adicionar](assets/offer_redirect_5.png)
 

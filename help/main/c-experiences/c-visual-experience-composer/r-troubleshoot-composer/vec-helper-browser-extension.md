@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ Um site pode não abrir de forma confiável no VEC pelos seguintes motivos:
 * O site usa o [Service Workers](https://developer.mozilla.org/pt-BR/docs/Web/API/Service_Worker_API){target=_blank} (SW), que o VEC suporta atualmente apenas com limitações. Consulte a seção a seguir.
 * O site foi aberto em [!DNL Chrome] 80 ou posterior, o que impõe as políticas de cookies SameSite. Para obter mais informações, consulte [Políticas de cookies do Google Chrome SameSite](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite).
 
-A extensão de navegador VEC Helper para [!DNL Chrome] resolve os problemas de carregamento de site para os quais os clientes dependem do [!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) ou de extensões de terceiros, como Requestly.
+A extensão de navegador VEC Helper para [!DNL Chrome] resolve os problemas de carregamento de site para os quais os clientes dependem do [!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) ou de extensões de terceiros, como Requestly.
 
 ### Trabalhadores do serviço
 

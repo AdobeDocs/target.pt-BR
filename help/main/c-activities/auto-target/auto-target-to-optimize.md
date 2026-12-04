@@ -2,7 +2,7 @@
 keywords: direcionamento automático;direcionamento;alocação de tráfego;perguntas frequentes;faq;solução de problemas;solucionar problemas
 description: Saiba como uma atividade de [!UICONTROL Direcionamento automático] fornece a experiência mais personalizada para cada visitante com base nos perfis dos clientes e no comportamento de visitantes semelhantes.
 title: O Que É Uma Atividade De [!UICONTROL Direcionamento Automático]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ O **[!UICONTROL Direcionamento automático]** e o **[!UICONTROL Automated Person
 
 Considere o **[!UICONTROL Direcionamento automático]** em vez do **[!UICONTROL Automated Personalization]** quando quiser definir toda a experiência, use o conjunto completo de recursos do **[!UICONTROL Visual Experience Composer]** (VEC) ou faça alterações estruturais na sua página.
 
-| | [!UICONTROL Direcionamento automático] | [!UICONTROL Personalização automatizada] |
+| | **[!UICONTROL Direcionamento automático]** | **[!UICONTROL Personalização automatizada]** |
 |---|---|---|
 | **Definição de experiência** | Você define toda a experiência, que pode conter várias alterações. | Ofertas individuais são combinadas automaticamente para formar uma experiência. |
 | **[!UICONTROL Recursos do Visual Experience Composer]** | O **[!UICONTROL Direcionamento automático]** está incorporado no fluxo de trabalho da atividade A/B, portanto, ele se beneficia do VEC mais maduro e completo. Você também pode usar [links de controle de qualidade](/help/main/c-activities/c-activity-qa/activity-qa.md). | O editor de código personalizado, vários públicos-alvo de experiência e outros recursos não são compatíveis. |

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -167,7 +167,7 @@ Como prática recomendada, atualize a atividade usando o mesmo método (interfac
 Depois de ser adicionado como usuário em [!DNL Target], você precisará da função de **[!UICONTROL Aprovador]** para criar atividades.
 
 * Peça ao administrador de sua conta para torná-lo um aprovador.
-* Se você for o administrador, atribua a si mesmo a função **[!UICONTROL Aprovador]** de **[!UICONTROL Administração]** > **[!UICONTROL Usuários]** em [!DNL Target]. Consulte [Atribuir a função de Aprovador a si próprio](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7).
+* Se você for o administrador, atribua a si mesmo a função **[!UICONTROL Aprovador]** de **[!UICONTROL Administração]** > **[!UICONTROL Usuários]** em [!DNL Target]. Consulte [Atribuir a função de Aprovador a si próprio](/help/main/administrating-target/start-target.md#assign-approver).
 
 +++
 

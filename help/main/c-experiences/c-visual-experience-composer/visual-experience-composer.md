@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como abrir o [!UICONTROL Visual Experience Composer] (VEC), editar experiências e gerenciar o carregamento de página.
+**Nesta página:** Saiba como abrir o **[!UICONTROL Visual Experience Composer]** (VEC), editar experiências e gerenciar o carregamento de página.
 
 >[!ENDSHADEBOX]
 
-O [!UICONTROL Visual Experience Composer] (VEC) no [!DNL Adobe Target] é um editor do WYSIWYG para criar e testar experiências personalizadas diretamente em sites e páginas da Web móveis, sem editar o código.
+O **[!UICONTROL Visual Experience Composer]** (VEC) no [!DNL Adobe Target] é um editor do WYSIWYG para criar e testar experiências personalizadas diretamente em sites e páginas da Web móveis, sem editar o código.
 
 Experiências e ofertas para atividades do [!DNL Target] são criadas ao arrastar e soltar elementos, trocar conteúdo e alterar layouts de página. O compositor também fornece opções para editar o HTML e o JavaScript.
 
 ## Requisitos do navegador {#browser-requirements}
 
-Há suporte para [!DNL Safari] para a interface [!DNL Adobe Target]. As atividades baseadas em formulário podem ser criadas em [!DNL Safari] com todas as funcionalidades, exceto o VEC e o [!UICONTROL Enhanced Experience Composer] (EEC). Se o VEC for aberto em [!DNL Safari], uma sobreposição solicitará que o usuário alterne para [!DNL Google Chrome] para editar experiências.
+Há suporte para [!DNL Safari] para a interface [!DNL Adobe Target]. As atividades baseadas em formulário podem ser criadas em [!DNL Safari] com todas as funcionalidades, exceto o VEC e o **[!UICONTROL Enhanced Experience Composer]** (EEC). Se o VEC for aberto em [!DNL Safari], uma sobreposição solicitará que o usuário alterne para [!DNL Google Chrome] para editar experiências.
 
 Navegadores como o [!DNL Firefox] podem impedir que páginas com conteúdo misto, como uma página não segura em um site seguro, sejam exibidas no VEC. Se uma página não for exibida, clique no ícone ao lado do URL na barra de endereços do navegador e clique em **[!UICONTROL Desabilitar proteção nesta página]**. Esse problema não afeta como as páginas são exibidas para os visitantes do site.
 
 ## Abra o VEC {#open-the-vec}
 
-Para definir a página que abre por padrão no VEC, insira uma URL padrão do [!UICONTROL Visual Experience Composer] na guia [!DNL Target] **[!UICONTROL Administração]** > **[!UICONTROL Visual Experience Composer]**. Se nenhum URL padrão for definido, o VEC será aberto com uma página em branco, na qual um URL pode ser especificado.
+Para definir a página que abre por padrão no VEC, insira uma URL padrão do **[!UICONTROL Visual Experience Composer]** na guia [!DNL Target] **[!UICONTROL Administração]** > **[!UICONTROL Visual Experience Composer]**. Se nenhum URL padrão for definido, o VEC será aberto com uma página em branco, na qual um URL pode ser especificado.
 
 ![A página Administração com a guia Visual Experience Composer está realçada, mostrando as configurações de URL padrão, Enhanced Experience Composer e Carregar conteúdo misto](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ Cancelar o carregamento da página no VEC permite editar a atividade sem esperar
 * Corrigir um URL de página inserido incorretamente
 * Ative ou desative o JavaScript antes de carregar a página no VEC
 * Adicionar regras de teste de modelo aos critérios de **[!UICONTROL Entrega de página]**
-* Substitua o botão global [!UICONTROL Enhanced Experience Composer] (EEC) ao carregar uma página pelo EEC ou no modo somente iframe
+* Substitua o botão global **[!UICONTROL Enhanced Experience Composer]** (EEC) ao carregar uma página pelo EEC ou no modo somente iframe
 
 Depois que o carregamento da página é cancelado, é possível alternar entre experiências na atividade sem esperar que a página seja carregada. Clique em **[!UICONTROL Recarregar]** para exibir a página no VEC novamente.
 

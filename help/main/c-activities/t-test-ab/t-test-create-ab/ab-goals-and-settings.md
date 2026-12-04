@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ A página **[!UICONTROL Metas e Configurações]** em [!DNL Adobe Target] é ond
 
 As configurações disponíveis dependem se você usa o Target ou o [Analytics como a fonte de relatórios](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-As mesmas configurações se aplicam às atividades de [!UICONTROL Direcionamento de experiência] (XT) e [!UICONTROL Teste multivariado] (MVT), com exceção da [Metodologia estatística](#section_statistical-methodology), que está disponível somente para atividades A/B.
+As mesmas configurações se aplicam às atividades de **[!UICONTROL Direcionamento de experiência]** (XT) e **[!UICONTROL Teste multivariado]** (MVT), com exceção da [Metodologia estatística](#section_statistical-methodology), que está disponível somente para atividades A/B.
 
 * [Configurações da atividade](#section_DCBDC354261F420EBD4B43EA34947BAC): objetivo, prioridade e duração
 * [Configurações de relatórios](#section_13119392051044FBA6387D9B3B1C43CF): fonte de relatórios, métrica de meta, métricas adicionais e públicos-alvo

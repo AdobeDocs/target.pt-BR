@@ -2,7 +2,7 @@
 keywords: recomendações;atividade de recomendações;critérios;algoritmo;chave de recomendação;chave personalizada;vertical do setor;varejo;comércio eletrônico;geração de clientes potenciais;b2b;serviços financeiros;mídia;publicação
 description: Saiba como usar os critérios no Adobe [!DNL Target] [!DNL Recommendations].
 title: Como faço para usar os critérios no [!DNL Target] Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Beginner, Intermediate
@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 5%
 ---
 # Introdução ao [!UICONTROL Critério] {#get-started-criteria}
@@ -61,7 +61,7 @@ O tipo de algoritmo selecionado determina os algoritmos disponíveis. A tabela a
 
 | Tipo de algoritmo | Quando usar | Algoritmos disponíveis |
 | --- | --- | --- |
-| **[!UICONTROL Baseado Em Carrinho]** | Faça recomendações com base no conteúdo do carrinho do usuário. | <ul><li>**[!UICONTROL Pessoas que os visualizaram, também visualizaram]**</li><li>**[!UICONTROL Pessoas Que Os Visualizaram, Também Compraram]**</li><li>**[!UICONTROL Pessoas que Compraram Estes, Também Compraram]**</li></ul>Para obter mais informações, consulte [Baseado em carrinho](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based) em *Basear a recomendação em uma chave de recomendação*. |
+| **[!UICONTROL Baseado Em Carrinho]** | Faça recomendações com base no conteúdo do carrinho do usuário. | <ul><li>**[!UICONTROL Pessoas que os visualizaram, também visualizaram]**</li><li>**[!UICONTROL Pessoas Que Os Visualizaram, Também Compraram]**</li><li>**[!UICONTROL Pessoas que Compraram Estes, Também Compraram]**</li></ul>Para obter mais informações, consulte [Baseado em carrinho](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based). |
 | **[!UICONTROL Com Base Em Popularidade]** | Faça recomendações com base na popularidade geral de um item em todo o site ou na popularidade de itens dentro da categoria, marca, gênero e assim por diante favoritas ou mais visualizadas do usuário. | <ul><li>**[!UICONTROL Mais visualizados em todo o site]**</li><li>**[!UICONTROL Mais Visualizados por Categoria]**</li><li>**[!UICONTROL Mais Visualizados pelo Atributo de Item]**</li><li>**[!UICONTROL Mais visualizados por atributo de perfil]**</li><li>**[!UICONTROL Mais vendidos em todo o site]**</li><li>**[!UICONTROL Mais vendidos por categoria]**</li><li>**[!UICONTROL Mais vendidos por atributo de item]**</li><li>**[!UICONTROL Mais vendidos por atributo de perfil]**</li><li>**[!UICONTROL Métrica Top by Analytics]**</li></ul> |
 | **[!UICONTROL Baseado em Item]** | Fazer recomendações com base em itens semelhantes a um item que o usuário está visualizando atualmente ou que visualizou recentemente. | <ul><li>**[!UICONTROL Pessoas Que Visualizaram Isto, Visualizaram Aquilo]**</li><li>**[!UICONTROL Pessoas que Visualizaram Isto, Compraram Aquilo]**</li><li>**[!UICONTROL Pessoas que Compraram Isto, Compraram Aquilo]**</li><li>**[!UICONTROL Itens com Atributos Semelhantes]**</li></ul> |
 | **[!UICONTROL Baseado em Usuário]** | Faça recomendações com base no comportamento do usuário. | <ul><li>**[!UICONTROL Itens visualizados recentemente]**</li><li>**[!UICONTROL Recomendado para você]**</li></ul> |

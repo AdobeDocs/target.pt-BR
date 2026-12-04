@@ -2,7 +2,7 @@
 keywords: atributos de entidade com vários valores, atributos de entidade personalizados, JSON válido, valor do atributo de entidade, matriz JSON, vários valores
 description: Saiba como usar atributos de entidade personalizados de valor único e múltiplo para definir informações adicionais sobre itens no catálogo do Adobe [!DNL Target] Recommendations.
 title: Como Usar Atributos De Entidade Personalizados?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 54%
+source-wordcount: '1341'
+ht-degree: 53%
 ---
 # Atributos de entidade personalizados {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ Depois que um atributo personalizado é enviado como uma matriz JSON válida, el
 
 >[!NOTE]
 >
->Para alterar um atributo de vários valores para valor único, você deve excluir seu catálogo e fazer upload dos dados corrigidos do produto. A exclusão do seu catálogo não exclui os dados históricos associados às suas IDs de produto. Consulte [Exclusão de todos os itens do sistema](/help/main/assets/adobe-recommendations-classic.pdf) na documentação *Adobe Recommendations Classic* para obter mais informações.
+>Para alterar um atributo de vários valores para valor único, você deve excluir seu catálogo e fazer upload dos dados corrigidos do produto. A exclusão do seu catálogo não exclui os dados históricos associados às suas IDs de produto. Consulte [Excluindo todos os itens do sistema](/help/main/assets/adobe-recommendations-classic.pdf) para obter mais informações.
 
 **Restrições**:
 
@@ -144,7 +144,7 @@ Você pode passar atributos de vários valores usando a API de entrega em um par
   }
 ```
 
-Consulte a [documentação da API do Adobe Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank} para obter informações sobre como usar as APIs de entidades de Entrega e Salvamento.
+Consulte a [documentação da API do Adobe Recommendations](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} para obter informações sobre como usar as APIs de entidades de Entrega e Salvamento.
 
 ## Uso de operadores com atributos de vários valores {#section_83C2288A805242D9A02EBC4F07DEE945}
 

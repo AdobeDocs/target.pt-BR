@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-A [!UICONTROL URL da Atividade] determina a página que é usada na atividade. Esta é a página que é aberta no [!UICONTROL Visual Experience Composer] (VEC) ou no [!UICONTROL Experience Composer baseado em formulário] quando a atividade é criada no [!DNL Adobe Target].
+A **[!UICONTROL URL da Atividade]** determina a página que é usada na atividade. Esta é a página que é aberta no **[!UICONTROL Visual Experience Composer]** (VEC) ou no **[!UICONTROL Experience Composer baseado em formulário]** quando a atividade é criada no [!DNL Adobe Target].
 
 ## Especifique o URL da atividade {#specify-url}
 
@@ -41,9 +41,9 @@ Quando solicitado durante a criação da atividade, especifique o URL da ativida
 
 >[!NOTE]
 >
->[!DNL Target] não diferencia os protocolos de URL ([!DNL https] e [!DNL http]). Como resultado, [!DNL `http://www.adobe.com/br`] e [!DNL `https://www.adobe.com/br`] são correspondentes.
+>[!DNL Target] não diferencia os protocolos de URL ([!DNL https] e [!DNL http]). Como resultado, [!DNL `http://www.adobe.com`] e [!DNL `https://www.adobe.com`] são correspondentes.
 
-Se você especificar uma URL para um site que não inclui a biblioteca de JavaScript [!DNL Target] [at.js ou [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=pt-BR){target=_blank}, não será possível selecionar elementos de página.
+Se você especificar uma URL para um site que não inclui a biblioteca de JavaScript [!DNL Target] [at.js ou [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}, não será possível selecionar elementos de página.
 
 ## Exibir uma página diferente {#different-page}
 

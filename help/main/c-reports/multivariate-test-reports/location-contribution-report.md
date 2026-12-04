@@ -18,37 +18,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 35%
+source-wordcount: '370'
+ht-degree: 10%
 ---
-# Relatório de [!UICONTROL Contribuição de localização] (MVT)
+# Relatório de [!UICONTROL Contribuição de localização] (MVT) {#location-contribution-report}
 
-O relatório de [!UICONTROL Contribuição de localização] mostra o desempenho de cada elemento e cada oferta.
+>[!BEGINSHADEBOX]
 
-A parte superior do relatório mostra a métrica, as datas inicial e final e o público-alvo usado no relatório. Você pode alterar qualquer um desses fatores.
+**Nesta página:** Saiba como ler o relatório de **[!UICONTROL Contribuição de localização]** de um teste multivariado, incluindo sua tabela de elementos e sua tabela de ofertas.
 
->[!NOTE]
->
->Lembre-se das seguintes informações ao trabalhar com o relatório de [!UICONTROL Contribuição de localização]:
->
->* O público-alvo e o seletor de métrica estarão disponíveis somente se [!DNL Analytics] for usado como fonte de relatórios (A4T).
->
->* Os dados do relatório de [!UICONTROL Contribuição de localização] são obtidos do back-end do [!DNL Target] mesmo se a atividade estiver configurada para usar o [!UICONTROL Analytics como a fonte de relatórios] (A4T).
->
->* Os dados do relatório [!UICONTROL Contribuição de localização] são obtidos para o ambiente &quot;Produção&quot; mesmo se um ambiente padrão diferente for definido no nível de conta [!DNL Target].
+>[!ENDSHADEBOX]
 
-O relatório de [!UICONTROL Contribuição de localização] inclui duas tabelas.
+O relatório **[!UICONTROL Contribuição de localização]** mostra o desempenho de cada elemento e cada oferta de uma atividade de teste multivariado (MVT). A parte superior do relatório mostra a métrica, as datas de início e término e o público-alvo usado no relatório. Você pode alterar qualquer um desses fatores.
 
-A primeira tabela mostra a influência relativa de cada elemento. Esta tabela mostra qual dos elementos em que você adicionou ofertas está resultando no maior número de conversões.
+Para exibir o relatório, clique no ícone de **[!UICONTROL Contribuição de localização]** ( ![Contribuição de localização](/help/main/assets/icons/LocationContribution.svg) ) na guia **[!UICONTROL Relatórios]** da atividade. Para os outros modos de exibição e relatórios, consulte [Exibir um relatório](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 
-A segunda tabela fornece um relatório de nível de oferta. Ela mostra o índice de conversão, levantamento e confiança para cada oferta em cada elemento. Essa tabela ajuda a determinar quais ofertas são as mais bem-sucedidas. A segunda coluna mostra os valores para a métrica selecionada (índice de conversão, RPV, AOV, pedidos ou métricas de envolvimento) da oferta e uma padronização.
+## Considerações
+
+Lembre-se das seguintes informações ao trabalhar com o relatório de **[!UICONTROL Contribuição de localização]**:
+
+* O público-alvo e o seletor de métrica estarão disponíveis somente se [!DNL Analytics] for usado como fonte de relatórios (A4T).
+* Os dados do relatório são obtidos do back-end do [!DNL Target], mesmo que a atividade esteja configurada para usar o **[!UICONTROL Analytics como a fonte de relatórios]** (A4T).
+* Os dados do relatório são obtidos para o ambiente de &quot;Produção&quot;, mesmo se um ambiente padrão diferente for definido no nível de conta [!DNL Target].
+
+## Tabelas de relatório
+
+O relatório de **[!UICONTROL Contribuição de localização]** inclui duas tabelas.
+
+### Tabela de elementos
+
+A primeira tabela mostra a influência relativa de cada elemento. Ele mostra quais dos elementos em que você adicionou ofertas resultam no maior número de conversões.
+
+![Relatório de contribuição de localização com o gráfico de influência e a tabela de elementos](/help/main/c-reports/assets/locationcontributiontop.png)
+
+### Tabela de ofertas
+
+A segunda tabela fornece um relatório de nível de oferta. Ele mostra a taxa de conversão, o aumento e a confiança de cada oferta em cada elemento. Essa tabela ajuda a determinar quais ofertas são as mais bem-sucedidas. A segunda coluna mostra os valores da métrica selecionada (métricas de taxa de conversão, RPV, AOV, pedidos ou envolvimento) para a oferta e uma padronização.
+
+![Relatório de contribuição de localização com a tabela de ofertas](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## Vídeo de treinamento: Criar um teste MVT
 
-Este vídeo demonstra como criar um teste multivariado usando o fluxo de trabalho guiado de três etapas do [!DNL Target]. O relatório de Contribuição da localização é descrito no começo às 08:45.
+Este vídeo demonstra como criar um teste multivariado usando o fluxo de trabalho guiado de três etapas do [!DNL Target]. O relatório de **[!UICONTROL Contribuição de localização]** é descrito a partir de 8:45.
 
->[!VIDEO](https://video.tv.adobe.com/v/30985?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

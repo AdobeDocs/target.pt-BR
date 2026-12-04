@@ -22,84 +22,80 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '738'
-ht-degree: 35%
+source-wordcount: '705'
+ht-degree: 16%
 ---
-# Download de dados em um arquivo CSV
+# Baixar dados em um arquivo CSV {#download-csv}
 
-Baixe dados em um formato .csv para permitir uma importação rápida para [!DNL Excel], [!DNL Access] ou outros programas de análise de dados.
+>[!BEGINSHADEBOX]
 
-Download de dados em um arquivo CSV:
+**Nesta página:** saiba como baixar dados de relatório em formato CSV, o que cada relatório exportado contém e quais limitações se aplicam.
 
-1. Clique em **[!UICONTROL Atividades]** e depois clique na atividade desejada na lista.
+>[!ENDSHADEBOX]
 
-   Se você tiver muitas atividades, clique no ícone Filtro ( ![Ícone Filtro](/help/main/assets/icons/Filter.svg) ) para filtrar a lista selecionando opções nas listas suspensas [!UICONTROL Tipo], [!UICONTROL Status], [!UICONTROL Source de Relatórios], [!UICONTROL Experience Composer], [!UICONTROL Tipo de Métricas] e [!UICONTROL Source de Atividades].
+Baixar dados de relatório no formato .csv permite importá-los rapidamente para [!DNL Excel], [!DNL Access] ou outros programas de análise de dados.
 
+## Práticas recomendadas
+
+* Passe o parâmetro `orderTotal` para gravar um pedido.
+* Os valores transmitidos pelo parâmetro de mbox `ProductPurchasedId` estão listados no relatório **[!UICONTROL Detalhes do pedido]**.
+* Inclua um `orderID` e um `orderTotal`, para que pedidos duplicados sejam ignorados automaticamente.
+
+## Avisos {#section_49B9590904A645B18E694B4EFFFC1DEF}
+
+Os avisos a seguir se aplicam à opção **[!UICONTROL Download]**:
+
+| Aviso | Detalhes |
+|--- |--- |
+| Relatórios disponíveis para download | Você pode baixar ambos os relatórios para atividades de **[!UICONTROL Teste A/B]**, **[!UICONTROL Automated Personalization]**, **[!UICONTROL Direcionamento de experiência]** e **[!UICONTROL Multivariado]**. Você não pode baixar o relatório **[!UICONTROL Métricas de sucesso]** para atividades de **[!UICONTROL Recomendações]**. |
+| Experiências sem dados | Experiências sem dados associados não são registradas no relatório baixado. |
+| Públicos-alvo | Os públicos aplicados na interface do usuário de relatórios [!DNL Target] não são transferidos para o relatório baixado. |
+| Várias métricas | Os relatórios gerados para download como arquivos .csv são inconsistentes se a atividade usar mais de uma métrica. O relatório que pode ser baixado é gerado somente com base nas configurações do relatório e considera o mesmo valor para qualquer outra métrica usada. A fonte da verdade é sempre o relatório exibido na interface do usuário do [!DNL Target]. |
+
+## Baixar um relatório
+
+Dois relatórios estão disponíveis para download. Select é a que corresponde à análise que você deseja executar.
+
+1. Clique em **[!UICONTROL Atividades]** e depois clique na atividade desejada na lista. Para filtrar uma longa lista de atividades, consulte [Exibir um relatório](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 1. Clique na guia **[!UICONTROL Relatórios]**.
-1. Clique no ícone **[!UICONTROL Download]** ( ![Ícone de download](/help/main/assets/icons/Download.svg) ) e selecione um tipo de relatório para baixar para análise em Excel e outras ferramentas.
+1. Clique no ícone **[!UICONTROL Download]** ( ![Ícone de download](/help/main/assets/icons/Download.svg) ) e selecione o tipo de relatório para baixar para análise em [!DNL Excel] e outras ferramentas:
 
-   * [!UICONTROL Exportar relatórios para CSV]
-   * [!UICONTROL Exportar detalhes do pedido para CSV]
+   * [**[!UICONTROL Exportar relatório para CSV]**](#section_38BD9743EB254453B5F4A0A6F2720CD3)
+   * [**[!UICONTROL Exportar detalhes do pedido para CSV]**](#section_96B3F578F91F4CA3AFE38BACA2A0F11E)
+
+   ![Menu de download](assets/download.png)
 
 ## [!UICONTROL Exportar relatório para CSV] {#section_38BD9743EB254453B5F4A0A6F2720CD3}
 
-O relatório [!UICONTROL Métricas de Sucesso] mostra informações sobre suas métricas de sucesso e as seguintes métricas que não estão disponíveis na interface do usuário do [!DNL Target]:
+O relatório **[!UICONTROL Métricas de Sucesso]** fornece informações sobre suas métricas de sucesso, bem como sobre as seguintes métricas que não estão disponíveis na interface do usuário do [!DNL Target]:
 
-* O tempo médio para a conversão em horas, assim você pode visualizar quanto tempo o visitante médio leva para atingir o ponto de conversão
-* Soma das receitas, elevado ao quadrado, para cálculos de confiança estatística offline
+* Tempo médio para conversão em horas, que mostra quanto tempo o visitante médio leva para alcançar o ponto de conversão.
+* Soma das receitas, ao quadrado, para cálculos de confiança estatística offline.
 
-Os dados são salvos até o final da atividade.
+Os dados são salvos até o fim da atividade.
 
 >[!NOTE]
 >
->O relatório de CSV inclui apenas dados brutos e não inclui métricas calculadas, como receita por visitante, aumento ou confiança usada para testes A/B. Para calcular essas métricas, baixe o arquivo do Excel [!DNL Target] [Calculadora de Confiança Completa](/help/main/assets/complete_confidence_calculator.xlsx) para inserir o valor da atividade ou revise [Cálculos estatísticos em testes A/Bn](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
+>O relatório de CSV inclui apenas dados brutos. Ela não inclui métricas calculadas, como receita por visitante, aumento ou confiança usada para testes A/B. Para calcular essas métricas, baixe o arquivo do Excel [!DNL Target] [Calculadora de confiança completa](/help/main/assets/complete_confidence_calculator.xlsx) e insira os valores da atividade ou revise [Cálculos estatísticos em testes A/Bn](/help/main/c-reports/statistical-methodology/statistical-calculations.md).
 
 ## [!UICONTROL Exportar detalhes do pedido para CSV] {#section_96B3F578F91F4CA3AFE38BACA2A0F11E}
 
-O relatório [!UICONTROL Detalhes do pedido] mostra as informações sobre seus pedidos, incluindo:
+O relatório **[!UICONTROL Detalhes do pedido]** fornece informações sobre seus pedidos. Funciona somente se você tiver pedidos. A tabela a seguir descreve as informações que ela contém:
 
-* Data e hora do pedido
-* Quantidade de pedido (se foi inserida uma mbox de colocação de pedido)
-
-  O relatório [!UICONTROL Detalhes do pedido] funciona somente se você tiver pedidos.
-
-* Indicador de pedido (pedidos duplicados ou extremos)
-
-  Um pedido é sinalizado como extremo se for maior que +/- 3 desvios padrão do valor médio de pedido. Esse cálculo usa o último mês dos dados (até o momento em que o cálculo foi feito). Uma atividade terá seus pedidos extremos excluídos após a atividade ter sido executada por uma hora ou 15 pedidos, o que ocorrer primeiro. Para obter mais informações, consulte [Exceto pedidos extremos](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#task_2AE7743FFCDD466DAEEB720BE5F33DAA).
-
-* Identificação do produto
-
-  O comprimento total das IDs do produto, concatenadas com vírgulas, não deve exceder 255 caracteres ou as IDs não são exibidas corretamente no relatório. Por exemplo: se seu pedido tem produtos com os IDs &quot;aa, bb&quot;, o tamanho total é &quot;aa,bb&quot; = 5.
-
-* Experiência
-
-  No relatório [!UICONTROL Detalhes do Pedido] para atividades de [!UICONTROL Teste A/B], [!UICONTROL Direcionamento de Experiência] (XT) e [!UICONTROL Teste Multivariado] (MVT), a coluna [!UICONTROL Experiência] contém a experiência `localId`. Este é o valor emitido de `$campaign.recipe.id` em tokens de oferta.
-
-  Não há uma coluna [!UICONTROL Experiência] para atividades de [!UICONTROL Personalização automatizada] (AP). A coluna [!UICONTROL Nome do Algoritmo] atual foi substituída pela terminologia &quot;Controle&quot; versus &quot;Segmentação&quot;, conforme mostrado no [!DNL Target].
-
-  Não houve impacto para as atividades do [!UICONTROL Recommendations].
+| Informações | Detalhes |
+|--- |--- |
+| Data e hora do pedido | A data e a hora em que o pedido foi feito. |
+| Valor do pedido | Disponível se você inseriu uma mbox Fazer pedido. |
+| Sinalizador do pedido | Indica pedidos duplicados ou extremos. Para as regras que determinam quando um pedido é sinalizado como extremo, consulte [Excluir valores extremos](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values). |
+| Identificação do produto | O comprimento total das IDs do produto, concatenadas com vírgulas, não deve exceder 255 caracteres. Caso contrário, as IDs não serão exibidas corretamente no relatório. Por exemplo, se seu pedido tiver produtos com as IDs &quot;aa, bb&quot;, o comprimento total será &quot;aa,bb&quot; = 5. |
+| Experiência | No relatório **[!UICONTROL Detalhes do Pedido]** para atividades de **[!UICONTROL Teste A/B]**, **[!UICONTROL Direcionamento de Experiência]** (XT) e **[!UICONTROL Teste Multivariado]** (MVT), a coluna **[!UICONTROL Experiência]** contém a experiência `localId`. Este é o valor emitido de `$campaign.recipe.id` em tokens de oferta.As atividades de <br>**[!UICONTROL Automated Personalization ]**(AP) não têm uma coluna**[!UICONTROL  Experience ]**. A coluna**[!UICONTROL  Nome do Algoritmo ]**foi substituída pela terminologia &quot;Controle&quot; versus &quot;Segmentação&quot;, conforme mostrado em outro lugar em [!DNL Target].<br>**[!UICONTROL As atividades de]** do Recommendations não foram afetadas. |
 
 >[!NOTE]
 >
 >* Os dados do relatório do pedido incluem quatro semanas de dados para o ambiente padrão (grupo de hosts) e duas semanas para todos os ambientes não padrão.
->* Métricas de receita definidas como &quot;[!UICONTROL Incrementar contagem e manter o usuário nos detalhes da ordem de log da atividade]&quot; somente para a primeira ordem feita pelo mesmo visitante. Todos os pedidos subsequentes aumentam a contagem de conversão, mas não adicionam receita a RPV/AOV/Vendas e não estão incluídos no relatório [!UICONTROL Detalhes do pedido].
+>* Métricas de receita definidas como **[!UICONTROL Incrementar contagem e manter o usuário nos detalhes da ordem do log da atividade]** somente para a primeira ordem feita pelo mesmo visitante. Todos os pedidos subsequentes aumentam a contagem de conversão, mas não adicionam receita a RPV, AOV ou Vendas e não estão incluídos no relatório **[!UICONTROL Detalhes do pedido]**.
 
-## Práticas recomendadas
-
-* Para registrar um registro de pedido, o parâmetro `orderTotal` deve ser transmitido.
-* Os valores transmitidos por meio do parâmetro de mbox `ProductPurchasedId` estão listados no relatório [!UICONTROL Detalhes do pedido].
-* A prática recomendada é incluir um `orderID` e um `orderTotal`. Isso permite duplicar pedidos para serem omitidos automaticamente.
-
-## Avisos {#section_49B9590904A645B18E694B4EFFFC1DEF}
-
-As seguintes informações se aplicam à opção [!UICONTROL Download]:
-
-* Você pode baixar ambos os relatórios para atividades de [!UICONTROL Teste A/B], [!UICONTROL Automated Personalization], [!UICONTROL Direcionamento de experiência] e [!UICONTROL Multivariado]. Você não pode baixar o relatório [!UICONTROL Métricas de sucesso] para atividades de [!UICONTROL Recomendações].
-* A opção [!UICONTROL Download] não está disponível para atividades de [!UICONTROL Teste A/B] e [!UICONTROL Direcionamento de experiência] criadas antes da versão [!DNL Target] 15.7.1 (julho de 2015).
-* Experiências sem dados associados não são registradas no relatório baixado.
-* Os públicos aplicados na interface do usuário de relatórios [!DNL Target] não são transferidos para o relatório de download.
-* Os relatórios gerados para download como arquivos .csv são inconsistentes se a atividade usar mais de uma métrica. O relatório que pode ser baixado é gerado somente com base nas configurações do relatório e considera o mesmo valor para qualquer outra métrica usada. A fonte da verdade é sempre o relatório exibido na interface do usuário do [!DNL Target].
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

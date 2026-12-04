@@ -2,7 +2,7 @@
 keywords: Recomendações, Configurações, nome, objetivo, prioridade, duração, configurações de relatórios, outros metadados
 description: Saiba como definir as configurações usadas para descrever e controlar uma atividade do Recommendations no Adobe Target.
 title: Como Definir As Configurações De Atividade Do Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ Clique no ícone Mais Ações ( ![ícone Mais Ações](/help/main/assets/icons/M
 
 Os seguintes caracteres não são permitidos em um nome de atividade: `/`, `?`, `#`, `:`, `=`, `+`, `-` e `@`.
 
-Se o nome de uma atividade [!DNL Recommendations] já existir para outra atividade no [!UICONTROL Recommendations Classic], a nova atividade será ressincronizada com um novo nome. O novo nome é o nome original com um carimbo de data e hora anexado para torná-lo exclusivo. Ele é exibido no [!DNL Target Standard/Premium] e no [!UICONTROL Recommendations Classic].
+Se o nome de uma atividade [!DNL Recommendations] já existir para outra atividade no **[!UICONTROL Recommendations Classic]**, a nova atividade será ressincronizada com um novo nome. O novo nome é o nome original com um carimbo de data e hora anexado para torná-lo exclusivo. Ele é exibido no [!DNL Target Standard/Premium] e no **[!UICONTROL Recommendations Classic]**.
 
 ## Objetivo
 
@@ -97,6 +97,6 @@ Este vídeo aborda as seguintes configurações de atividade:
 * Adicione públicos-alvo para relatórios a fim de criar filtros de relatório.
 * Insira observações para a atividade.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507947?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

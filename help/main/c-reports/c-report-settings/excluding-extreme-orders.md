@@ -16,33 +16,47 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 53%
+source-wordcount: '376'
+ht-degree: 3%
 ---
-# Excluir valores extremos
+# Excluir valores extremos {#exclude-extreme-values}
 
-Você pode excluir valores extremos para que não afetem os relatórios em [!DNL Adobe Target], de modo que algumas ordens incomuns não afetem os resultados da atividade. Um exemplo de um pedido incomum pode ser um técnico comprando uniformes para um time inteiro em vez de compradores individuais comprando uniformes individuais.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como os valores de pedidos extremos são sinalizados nos relatórios [!DNL Adobe Target] e como excluí-los dos dados do relatório.
+
+>[!ENDSHADEBOX]
+
+A exclusão de valores extremos impede que alguns pedidos incomuns afetem os resultados de uma atividade nos relatórios [!DNL Adobe Target]. Um exemplo de uma ordem incomum é um treinador que compra uniformes para uma equipe inteira, ao contrário de compradores individuais que compram uniformes individuais.
 
 >[!NOTE]
 >
->O sinalizador [!UICONTROL Excluir Valores Extremos] se aplica somente a atividades com [!UICONTROL Receita] e [!UICONTROL Envolvimento] tipos de métricas.
+>O sinalizador **[!UICONTROL Excluir Valores Extremos]** está disponível apenas para atividades com os tipos de métricas **[!UICONTROL Receita]** e **[!UICONTROL Envolvimento]**.
 
-Os valores extremos são automaticamente sinalizados com um indicador com base nas regras a seguir. Você pode alternar entre ver e excluir os valores extremos dos seus relatórios. Uma atividade terá seus valores extremos excluídos após a atividade ter sido executada por uma hora ou 15 pedidos, o que ocorrer primeiro.
+## Como os valores extremos são sinalizados
 
-Um valor é considerado extremo se ele tiver +/- 3 desvios-padrão do valor médio de pedido usando dados do último mês (até o ponto no tempo em que o cálculo foi feito).
+[!DNL Target] sinaliza valores extremos automaticamente, de acordo com as regras a seguir. Você pode alternar entre a exibição e a exclusão dos valores sinalizados em seus relatórios.
 
-Por exemplo, o filtro de valor extremo geralmente é útil ao usar a RPV. A RPV combina a taxa de conversão e o valor médio de pedido, e costuma exibir a volatilidade dessas métricas. Se você usar o RPV e determinar que os pedidos não parecem ser distribuídos normalmente, poderá ver resultados mais normais se aplicar o filtro de pedidos extremos.
+* Os valores extremos de uma atividade são excluídos assim que a atividade é executada por uma hora ou recebe 15 pedidos, o que ocorrer primeiro.
+* Um valor é extremo quando é mais de 3 desvios padrão acima ou abaixo do valor médio de pedido. O cálculo usa o último mês dos dados, até a hora em que são feitos.
+* O valor do pedido de um pedido sinalizado é substituído pelo valor médio do pedido da experiência do último mês, excluindo os extremos. A ordem também é marcada como extrema no relatório **[!UICONTROL Detalhes do pedido]** e no download do CSV para resultados diários.
 
-Quando um valor é marcado como extremo, seu valor de pedido é substituído com o valor médio de pedido da experiência pelo último mês, excluindo extremos. A ordem também é marcada como extrema no relatório [!UICONTROL Detalhes do pedido] e no download do CSV para resultados diários.
+## Quando usar o filtro
 
-**Para excluir os valores extremos dos seus relatórios:**
+O filtro é particularmente útil com RPV. O RPV combina a taxa de conversão e o valor médio de pedido, o que geralmente expõe a volatilidade de ambas as métricas. Se você usar o RPV e os pedidos não parecerem ser distribuídos normalmente, a aplicação do filtro de pedido extremo poderá produzir resultados mais normais.
 
-1. Abra uma atividade que inclua métricas do tipo [!UICONTROL Receita] ou [!UICONTROL Envolvimento] e clique na guia **[!UICONTROL Relatórios]**.
-1. Clique no ícone Configurações de Relatório ( ![ícone Configurações de Relatório](/help/main/assets/icons/Setting.svg) ) para exibir a caixa de diálogo **[!UICONTROL Configurações]**.
+## Excluir valores extremos de seus relatórios
 
-1. Deslize o botão **[!UICONTROL Excluir valores extremos]** para a posição &quot;ligado&quot; ou &quot;desligado&quot;, conforme desejado.
+Ative a opção **[!UICONTROL Excluir valores extremos]** nas configurações de relatório da atividade.
+
+1. Abra uma atividade com o tipo de métrica **[!UICONTROL Receita]** ou **[!UICONTROL Envolvimento]** e clique na guia **[!UICONTROL Relatórios]**.
+1. Clique no ícone **[!UICONTROL Configurações do Relatório]** ( ![Ícone Configurações do Relatório](/help/main/assets/icons/Setting.svg) ) para abrir a caixa de diálogo **[!UICONTROL Configurações]**.
+
+   ![Caixa de diálogo Configurações com a opção Excluir Valores Extremos](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
+
+1. Defina a opção **[!UICONTROL Excluir valores extremos]** para Ligado ou Desligado, conforme desejado.
 1. Clique em **[!UICONTROL Salvar]**.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

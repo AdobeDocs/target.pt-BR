@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 4%
+source-wordcount: '1025'
+ht-degree: 5%
 ---
 # Implementação do Analytics para [!DNL Target] {#a4t-implementation}
 
@@ -54,7 +54,7 @@ As etapas a seguir implantam a integração em um site que usa o Platform Web SD
 
 1. Crie uma configuração do Edge em [!DNL Adobe Experience Platform] usando a ferramenta de configuração de borda. Para a configuração, consulte [Criar e configurar sequências de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=pt-BR).
 
-1. [Instalar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=pt-BR) e [configurar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=pt-BR) o Platform Web SDK nas páginas do site. O SDK fornece [!DNL Target] experiências e aplica [!DNL Analytics] para fins de rastreamento e análise.
+1. [Instalar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) e [configurar](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html) o Platform Web SDK nas páginas do site. O SDK fornece [!DNL Target] experiências e aplica [!DNL Analytics] para fins de rastreamento e análise.
 
 1. Ative as opções de relatório. Na interface do usuário do [!DNL Target], clique em **[!UICONTROL Administração]** > **[!UICONTROL Relatórios]** e escolha **[!UICONTROL Selecionar por atividade]** ou **[!UICONTROL Adobe Analytics]**.
 
@@ -71,11 +71,11 @@ As etapas a seguir implantam a integração em um site que usa at.js. As versõe
 
 1. Implemente o Serviço de ID de visitante da Experience Cloud, que identifica usuários nas soluções do [!DNL Adobe Experience Cloud]. Implemente ou migre para a versão exigida da ID de visitante da Experience Cloud.
 
-   Para obter instruções de configuração, consulte [Implementar o Serviço de ID da Experience Cloud para Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=pt-BR) na documentação do *Serviço de ID de visitante da Experience Cloud*.
+   Para obter instruções de configuração, consulte [Implementar o Serviço da Experience Cloud ID para Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html).
 
 1. Atualize o AppMeasurement para JavaScript ou s_code. Implemente ou migre para a versão exigida do appMeasurement.js.
 
-   Para obter uma nova implementação, consulte [visão geral da implementação do JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=pt-BR) no *Guia de Implementação do Analytics*. Para migração, consulte [Migração para o AppMeasurement para JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=pt-BR) no mesmo guia.
+   Para obter uma nova implementação, consulte [visão geral da implementação do JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html). Para uma migração, consulte [Migração para o AppMeasurement para JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html).
 
 1. Baixe e atualize o at.js. Implemente ou migre para a versão exigida da at.js usando a conta de produção. Não são necessárias modificações no código.
 
@@ -115,7 +115,7 @@ As etapas a seguir implantam a integração em um site que usa at.js. As versõe
    }
    ```
 
-   A carga pode ser encaminhada para [!DNL Analytics] por meio da [API de Inserção de Dados](https://helpx.adobe.com/br/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Para atividades de Alocação automática e Direcionamento automático, a sessionId também deve ser encaminhada. Para obter mais informações, consulte [Relatórios do Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=pt-BR){target=_blank} no *guia dos SDKs do Adobe Target*.
+   A carga pode ser encaminhada para [!DNL Analytics] por meio da [API de Inserção de Dados](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Para atividades de Alocação automática e Direcionamento automático, a sessionId também deve ser encaminhada. Para obter mais informações, consulte [Relatórios do Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}.
 
    +++
 
@@ -175,7 +175,7 @@ As etapas a seguir implantam a integração em um site que usa at.js. As versõe
    }
    ```
 
-   A carga pode ser encaminhada para [!DNL Analytics] por meio da [API de Inserção de Dados](https://helpx.adobe.com/br/analytics/kb/data-insertion-api-post-method-adobe-analytics.html).
+   A carga pode ser encaminhada para [!DNL Analytics] por meio da [API de Inserção de Dados](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html).
 
    +++
 

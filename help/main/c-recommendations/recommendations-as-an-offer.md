@@ -2,7 +2,7 @@
 keywords: Recomendações, oferta
 description: Saiba como utilizar o Recomendações da Adobe como uma oferta em atividades de Testes A/B (incluindo Alocação automática e Direcionamento automático) e Direcionamento de experiência (XT)
 title: Como uso o Recomendações como oferta em outros tipos de atividade?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** Saiba como adicionar, editar e excluir uma recomendação como uma oferta em [!UICONTROL atividades de Teste A/B] e [!UICONTROL Direcionamento de experiência] (XT).
+**Nesta página:** Saiba como adicionar, editar e excluir uma recomendação como uma oferta em **[!UICONTROL atividades de Teste A/B]** e **[!UICONTROL Direcionamento de experiência]** (XT).
 
 >[!ENDSHADEBOX]
 
-Além das atividades de [!UICONTROL Recomendações], as recomendações podem ser incluídas nas atividades de [!UICONTROL Teste A/B] (incluindo [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático]) e [!UICONTROL Direcionamento de experiência] (XT). Isso permite o seguinte:
+Além das atividades de **[!UICONTROL Recomendações]**, as recomendações podem ser incluídas nas atividades de **[!UICONTROL Teste A/B]** (incluindo **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**) e **[!UICONTROL Direcionamento de experiência]** (XT). Isso permite o seguinte:
 
 * Teste e direcione conteúdo de recomendações e não recomendações em uma mesma atividade.
 * Experimente a colocação de recomendações na página, incluindo a ordem de várias recomendações.
@@ -42,7 +42,7 @@ Além das atividades de [!UICONTROL Recomendações], as recomendações podem s
 
 ## Adicionar uma recomendação como uma oferta {#add-recs-offer}
 
-Uma recomendação é adicionada como uma oferta enquanto uma experiência é criada com o [!UICONTROL Visual Experience Composer] (VEC) em uma atividade de [!UICONTROL Teste A/B] ou XT.
+Uma recomendação é adicionada como uma oferta enquanto uma experiência é criada com o **[!UICONTROL Visual Experience Composer]** (VEC) em uma atividade de **[!UICONTROL Teste A/B]** ou XT.
 
 1. Inicie o fluxo de trabalho guiado de três etapas do VEC para criar uma atividade de [Teste A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) ou [Direcionamento de experiência](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT).
 
@@ -71,7 +71,7 @@ Uma recomendação é adicionada como uma oferta enquanto uma experiência é cr
 
 1. Clique em **[!UICONTROL Salvar]**.
 
-1. Termine de configurar a atividade de [!UICONTROL Teste A/B] ou XT com o fluxo de trabalho guiado de três etapas.
+1. Termine de configurar a atividade de **[!UICONTROL Teste A/B]** ou XT com o fluxo de trabalho guiado de três etapas.
 
 ## Editar uma oferta do recommendations {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ Clique na oferta a ser removida e, em seguida, clique no ícone de compartimento
 
 ## Exibir o status de uma oferta do recommendations {#status}
 
-O status da oferta de recomendações (algoritmo) é exibido na parte inferior da página **[!UICONTROL Visão geral]** para as atividades de [!UICONTROL Teste A/B] e XT que contêm ofertas de recomendações. O status é um dos seguintes:
+O status da oferta de recomendações (algoritmo) é exibido na parte inferior da página **[!UICONTROL Visão geral]** para as atividades de **[!UICONTROL Teste A/B]** e XT que contêm ofertas de recomendações. O status é um dos seguintes:
 
 * **[!UICONTROL Resultados prontos]**
 * **[!UICONTROL Resultados Não Prontos]**

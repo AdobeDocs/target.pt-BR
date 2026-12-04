@@ -2,7 +2,7 @@
 keywords: recomendações algoritmos;treinamento de modelo;serviço de modelo;entrega de conteúdo;baseado em item;baseado em usuário;baseado em popularidade;baseado em carrinho;critérios personalizados
 description: Saiba mais sobre os algoritmos usados no [!DNL Target Recommendations], incluindo treinamento e fornecimento de modelos.
 title: A ciência por trás dos algoritmos de recomendações do Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Experienced
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -94,7 +94,7 @@ O diagrama esquemático a seguir mostra o fluxo lógico da implementação do al
 
 As etapas são as seguintes:
 
-* **Dados de entrada**: dados comportamentais na forma de compras e exibições de visitantes, coletados ao [implementar o Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank} ou no [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Dados de entrada**: dados comportamentais na forma de compras e exibições de visitantes, coletados ao [implementar o Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} ou no [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Treinamento de modelo**:
 
@@ -102,7 +102,7 @@ As etapas são as seguintes:
   * **Computação de similaridade de item**: a etapa computacional principal. [!DNL Target] calcula a similaridade da taxa de probabilidade de log entre todos os pares de itens candidatos e classifica os pares por essa pontuação.
   * **Filtragem offline**: qualquer outro filtro dinâmico aplicável é aplicado (por exemplo, exclusões de categoria dinâmica). As recomendações pré-calculadas são armazenadas em cache globalmente, prontas para uso.
 
-* **Atendimento de modelos**: as recomendações são entregues pela [rede global &quot;Edge&quot;](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934) de [!DNL Target]. Quando uma solicitação de mbox é feita para [!DNL Target] e é determinado que o conteúdo das recomendações deve ser entregue à página, a [chave de item](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) de que o algoritmo precisa é analisada a partir da solicitação ou pesquisada a partir do perfil do visitante. O [!DNL Target] usa essa chave para recuperar as recomendações computadas nas etapas anteriores, aplica mais filtros dinâmicos e renderiza o [design](/help/main/c-recommendations/c-design-overview/create-design.md) apropriado.
+* **Atendimento de modelos**: as recomendações são entregues pela [rede global &quot;Edge&quot;](/help/main/c-intro/how-target-works.md#edge-network) de [!DNL Target]. Quando uma solicitação de mbox é feita para [!DNL Target] e é determinado que o conteúdo das recomendações deve ser entregue à página, a [chave de item](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys) de que o algoritmo precisa é analisada a partir da solicitação ou pesquisada a partir do perfil do visitante. O [!DNL Target] usa essa chave para recuperar as recomendações computadas nas etapas anteriores, aplica mais filtros dinâmicos e renderiza o [design](/help/main/c-recommendations/c-design-overview/create-design.md) apropriado.
 
 ## Similaridade de conteúdo
 
@@ -118,7 +118,7 @@ O fornecimento de modelo e a entrega de conteúdo para algoritmos de similaridad
 
 As etapas são as seguintes:
 
-* **Dados de entrada**: este algoritmo usa apenas dados de catálogo, assimilados para [!DNL Target] por meio de um [feed de catálogo, da API de Entidades ou de atualizações na página](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank}.
+* **Dados de entrada**: este algoritmo usa apenas dados de catálogo, assimilados para [!DNL Target] por meio de um [feed de catálogo, da API de Entidades ou de atualizações na página](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **Treinamento de modelo**:
 
@@ -156,7 +156,7 @@ O diagrama a seguir mostra a lógica das etapas de treinamento e pontuação do 
 
 As etapas são as seguintes:
 
-* **Dados de entrada**: idênticos aos métodos de filtragem colaborativa (CF) item-item. Os algoritmos **[!UICONTROL Recomendado para você]** e Baseado em carrinho usam dados comportamentais na forma de exibições e compras do usuário, coletados ao [implementar o Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank} ou da [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Dados de entrada**: idênticos aos métodos de filtragem colaborativa (CF) item-item. Os algoritmos **[!UICONTROL Recomendado para você]** e Baseado em carrinho usam dados comportamentais na forma de exibições e compras do usuário, coletados ao [implementar o Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} ou da [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Treinamento de modelo**:
 

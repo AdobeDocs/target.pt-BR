@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ Defina um público-alvo em [!DNL Adobe Target] para comparar dois atributos de p
 
 ## Visão geral {#section_303CBC78194D49A2A004945D425441E1}
 
-Os públicos-alvo são definidos por regras que determinam quem está incluso ou foi excluído de uma atividade no [!DNL Target]. Uma definição de público-alvo pode incluir diversas regras, e cada uma delas pode incluir vários parâmetros. Se uma das regras incluídas usar a categoria [!UICONTROL Perfil do visitante], você poderá definir uma regra com base no valor específico de um atributo de perfil de visitante ou comparar o valor desse atributo com outro atributo de perfil de visitante.
+Os públicos-alvo são definidos por regras que determinam quem está incluso ou foi excluído de uma atividade no [!DNL Target]. Uma definição de público-alvo pode incluir diversas regras, e cada uma delas pode incluir vários parâmetros. Se uma das regras incluídas usar a categoria **[!UICONTROL Perfil do visitante]**, você poderá definir uma regra com base no valor específico de um atributo de perfil de visitante ou comparar o valor desse atributo com outro atributo de perfil de visitante.
 
 Por exemplo, vamos supor que você trabalhe para uma empresa de mobília e tenha carregado duas pontuações de propensão do cliente em [!DNL Target]:
 
@@ -79,6 +79,6 @@ Para obter mais informações, consulte [Métodos para obter dados no Target](ht
 
 Assista ao vídeo a seguir para obter mais informações e um cenário no qual seja possível usar esse recurso:
 
->[!VIDEO](https://video.tv.adobe.com/v/30849?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

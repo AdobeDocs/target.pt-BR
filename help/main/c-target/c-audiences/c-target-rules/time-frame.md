@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ Por exemplo, usando o [recurso de públicos-alvo ad hoc combinados](/help/main/c
 
    ![imagem de target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
-1. Especifique as datas e horas de [!UICONTROL Início] e [!UICONTROL Fim] para o público-alvo.
+1. Especifique as datas e horas de **[!UICONTROL Início]** e **[!UICONTROL Fim]** para o público-alvo.
 
    Deixe a data de início em branco para iniciar a segmentação de acordo com a agenda da atividade. Deixe a data de término em branco para continuar a segmentação até a data e hora de término da atividade.
 
@@ -51,13 +51,13 @@ Por exemplo, usando o [recurso de públicos-alvo ad hoc combinados](/help/main/c
 
    ![Divisão de semana e dia](assets/week_and_day_parting.png)
 
-   Você pode usar as opções de [!UICONTROL Frequência], por exemplo, para exibir uma opção de &quot;Conversar Agora&quot; aos visitantes somente durante os dias e horas em que sua central de atendimento está ocupada.
+   Você pode usar as opções de **[!UICONTROL Frequência]**, por exemplo, para exibir uma opção de &quot;Conversar Agora&quot; aos visitantes somente durante os dias e horas em que sua central de atendimento está ocupada.
 
    Selecione um ou mais dias da semana e defina as horas de início e término. Clique em **[!UICONTROL Adicionar frequência]** para especificar os padrões adicionais, conforme desejado.
 
    >[!NOTE]
    >
-   >O fuso horário de [!UICONTROL Divisão de Semana e Dia] é exibido como GMT +/- NN:NN, onde NN:NN é o deslocamento de GMT e reflete o fuso horário no nível da conta, em vez do fuso horário do visitante. Por exemplo, o fuso horário da Califórnia para o Horário de verão do Pacífico seria exibido como GMT -07:00.
+   >O fuso horário de **[!UICONTROL Divisão de Semana e Dia]** é exibido como GMT +/- NN:NN, onde NN:NN é o deslocamento de GMT e reflete o fuso horário no nível da conta, em vez do fuso horário do visitante. Por exemplo, o fuso horário da Califórnia para o Horário de verão do Pacífico seria exibido como GMT -07:00.
 
 1. (Opcional) Configure regras adicionais para o público-alvo.
 
@@ -72,6 +72,6 @@ Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

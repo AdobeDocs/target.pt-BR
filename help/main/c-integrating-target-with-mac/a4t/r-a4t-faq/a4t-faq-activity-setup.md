@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,7 +47,7 @@ Para obter uma lista completa, consulte &quot;Tipos de atividade suportados&quot
 
 Não use o mesmo nome de atividade para duas atividades de [espaços de trabalho](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) separados que estejam usando o relatório A4T.
 
-Embora haja suporte para isso quando [!DNL Target] for a fonte de relatórios, não há suporte para o uso do mesmo nome de atividade para duas atividades quando [!UICONTROL Analytics for Target] for a fonte de relatórios.
+Embora haja suporte para isso quando [!DNL Target] for a fonte de relatórios, não há suporte para o uso do mesmo nome de atividade para duas atividades quando **[!UICONTROL Analytics for Target]** for a fonte de relatórios.
 
 +++
 
@@ -102,7 +102,7 @@ Se as porcentagens não forem ajustadas no meio da atividade, um visitante que v
 
 +++ Métrica Binomial do Analytics com um segmento como meta de otimização em uma atividade de Alocação automática
 
-Uma métrica [!DNL Analytics] com um segmento aplicado não pode ser usada como meta de otimização em uma atividade de [!UICONTROL Alocação automática]. Como solução alternativa, defina um Evento personalizado que atinja o mesmo objetivo e use-o como a métrica de meta de otimização.
+Uma métrica [!DNL Analytics] com um segmento aplicado não pode ser usada como meta de otimização em uma atividade de **[!UICONTROL Alocação automática]**. Como solução alternativa, defina um Evento personalizado que atinja o mesmo objetivo e use-o como a métrica de meta de otimização.
 
 +++
 

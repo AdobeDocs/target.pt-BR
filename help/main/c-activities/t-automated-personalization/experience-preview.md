@@ -2,7 +2,7 @@
 keywords: visualização de experiência, urls de experiências, gerar urls, ver urls de experiências
 description: Saiba como usar as URLs de visualização de experiência para atividades do Automated Personalization do Adobe [!DNL Target] para ver o conteúdo da experiência diretamente no site antes que a atividade esteja ativa.
 title: Como posso usar os URLS de visualização de experiência nas atividades do Automated Personalization?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-As URLs de visualização da experiência podem ser geradas para atividades do [!DNL Target] [!UICONTROL Automated Personalization] para ver o conteúdo da experiência diretamente no site antes que a atividade esteja ativa para fins de visualização e controle de qualidade. Os URLs de visualização da experiência ignoram o direcionamento para forçar a visualização de uma experiência específica.
+As URLs de visualização da experiência podem ser geradas para atividades do [!DNL Target] **[!UICONTROL Automated Personalization]** para ver o conteúdo da experiência diretamente no site antes que a atividade esteja ativa para fins de visualização e controle de qualidade. Os URLs de visualização da experiência ignoram o direcionamento para forçar a visualização de uma experiência específica.
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ Use URLs de visualização de experiência para compartilhar experiências com m
 
 1. Reveja e/ou especifique seus URLs.
 
-   * Se você estiver usando o [!UICONTROL Visual Experience Composer] (VEC), a URL padrão especificada para a atividade será inserida automaticamente e um link será gerado para cada experiência na atividade. Você pode alterar este URLS e adicionar outros, se quiser.
-   * Se você estiver usando o [!UICONTROL Experience Composer baseado em formulário], nenhuma URL padrão será inserida automaticamente. Se você não tiver criado URLs de visualização de experiência anteriormente, clique em **Adicionar nova URL**. Você deve especificar todos URLs que quer visualizar além de um nome para cada URL.
+   * Se você estiver usando o **[!UICONTROL Visual Experience Composer]** (VEC), a URL padrão especificada para a atividade será inserida automaticamente e um link será gerado para cada experiência na atividade. Você pode alterar este URLS e adicionar outros, se quiser.
+   * Se você estiver usando o **[!UICONTROL Experience Composer baseado em formulário]**, nenhuma URL padrão será inserida automaticamente. Se você não tiver criado URLs de visualização de experiência anteriormente, clique em **Adicionar nova URL**. Você deve especificar todos URLs que quer visualizar além de um nome para cada URL.
 
    Você pode adicionar vários URLs, o que é útil ao executar um teste multipágina ou um teste de modelo e você quer visualizar a atividade em mais de uma página.
 
@@ -86,7 +86,7 @@ Use URLs de visualização de experiência para compartilhar experiências com m
 
 * As funções de visualização para qualquer atividade salva, desde que a página não tenha sido alterada.
 * O URL de visualização da experiência está disponível independentemente de a atividade estar ativa ou inativa.
-* Você não pode visualizar uma experiência com o status [!UICONTROL Rascunho].
+* Você não pode visualizar uma experiência com o status **[!UICONTROL Rascunho]**.
 * Os relatórios não são afetados pela exibição de URLs de visualização de experiência.
 
 **Solução de problemas de URLs de Visualização de Experiência**

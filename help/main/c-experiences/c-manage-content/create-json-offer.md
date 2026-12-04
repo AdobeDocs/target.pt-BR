@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '540'
 ht-degree: 3%
@@ -42,15 +42,15 @@ ht-degree: 3%
 
 >[!ENDSHADEBOX]
 
-As ofertas JSON são criadas na [!UICONTROL Biblioteca de ofertas] de [!DNL Adobe Target] para uso no [!UICONTROL Experience Composer baseado em formulário]. Em atividades baseadas em formulário, elas aceitam casos de uso em que a decisão do [!DNL Target] deve enviar uma oferta no formato JSON, para consumo em uma estrutura SPA ou em integrações do lado do servidor.
+As ofertas JSON são criadas na **[!UICONTROL Biblioteca de ofertas]** de [!DNL Adobe Target] para uso no **[!UICONTROL Experience Composer baseado em formulário]**. Em atividades baseadas em formulário, elas aceitam casos de uso em que a decisão do [!DNL Target] deve enviar uma oferta no formato JSON, para consumo em uma estrutura SPA ou em integrações do lado do servidor.
 
 ## Considerações JSON
 
 As seguintes informações se aplicam às ofertas JSON:
 
-* As ofertas JSON estão disponíveis no momento apenas para atividades de [!UICONTROL Teste A/B], [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Direcionamento de experiência] (XT).
+* As ofertas JSON estão disponíveis no momento apenas para atividades de **[!UICONTROL Teste A/B]**, **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Direcionamento de experiência]** (XT).
 * As ofertas JSON podem ser usadas somente em [atividades baseadas em formulário](/help/main/c-experiences/form-experience-composer.md).
-* As ofertas JSON podem ser recuperadas diretamente com as [APIs do Server Side e os SDKs Node.js, Java, .NET e Python](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
+* As ofertas JSON podem ser recuperadas diretamente com as [APIs do Server Side e os SDKs Node.js, Java, .NET e Python](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
 * No navegador, as ofertas JSON podem ser recuperadas apenas com a at.js 1.2.3 ou posterior, por meio de [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}, filtrando as ações na ação `setJson`.
 * As ofertas JSON são entregues como objetos JSON nativos, e não como cadeia de caracteres. Os consumidores desses objetos não precisam mais manipulá-los como cadeias de caracteres e convertê-los em objetos JSON.
 * Diferentemente de outras ofertas, como ofertas do HTML, as ofertas JSON não são aplicadas automaticamente, pois não são visuais. Os desenvolvedores devem gravar o código que obtém explicitamente a oferta com [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}.
@@ -67,8 +67,8 @@ Uma oferta JSON contém o conteúdo JSON que a decisão do [!DNL Target] envia p
 
 1. Insira um nome para a oferta.
 
-1. (Condicional) Para uma [[!DNL Target Premium] conta](/help/main/c-intro/intro.md#premium), selecione o [espaço de trabalho](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace).
-1. (Condicional) Selecione os atributos do perfil.
+1. (Condicional) Para uma [[!DNL Target Premium] conta](/help/main/c-intro/intro.md#premium), selecione o [espaço de trabalho](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms).
+1. (Condicional) Select os atributos do perfil.
 
    Os atributos de perfil do Real-Time CDP podem ser compartilhados com [!DNL Target] para uso em ofertas HTML e JSON. Consulte [Compartilhar atributos de perfil do Real-Time CDP com o [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes).
 
@@ -78,7 +78,7 @@ Uma oferta JSON contém o conteúdo JSON que a decisão do [!DNL Target] envia p
 
 1. Clique em **[!UICONTROL Criar]**.
 
-Para exibir somente ofertas JSON na biblioteca [!UICONTROL Ofertas], clique no ícone **[!UICONTROL Mostrar filtros]** ( ![ícone Mostrar filtros](/help/main/assets/icons/Filter.svg) ) e marque a caixa de seleção **[!UICONTROL Ofertas JSON]**.
+Para exibir somente ofertas JSON na biblioteca **[!UICONTROL Ofertas]**, clique no ícone **[!UICONTROL Mostrar filtros]** ( ![ícone Mostrar filtros](/help/main/assets/icons/Filter.svg) ) e marque a caixa de seleção **[!UICONTROL Ofertas JSON]**.
 
 ## Estrutura da matriz de ações {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 

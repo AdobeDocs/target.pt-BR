@@ -1,7 +1,7 @@
 ---
 keywords: configuração;configurar;configurar;configurar;administração;setting;setup;set-up;set up;administration
 description: Configurar o Adobe Target, incluindo preferências, implementação, gerenciamento de usuários, propriedades, configuração do Scene7, gerenciamento de hosts e tokens de resposta.
-title: Como Administrar O Target?
+title: Introdução à administração de [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 exl-id: 89023213-b109-4d07-af4e-4b8da481806d
@@ -30,23 +30,29 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '240'
-ht-degree: 5%
+source-wordcount: '250'
+ht-degree: 4%
 ---
-# Introdução à administração de [!DNL Target]
+# Introdução à administração de [!DNL Target] {#administer-target}
 
-Use o **[!UICONTROL Administration]** para configurar padrões de toda a conta para o [!UICONTROL Visual Experience Composer] (VEC), relatórios, infraestrutura de entrega, controle de acesso e [!DNL Recommendations].
+>[!BEGINSHADEBOX]
 
-Se você estiver configurando o [!DNL Target] pela primeira vez, comece com [Primeiras etapas do administrador](/help/main/administrating-target/start-target.md). Para obter ajuda sobre como localizar **[!UICONTROL Administração]** na interface atualizada, consulte [Compreender a [!DNL Target] IU](/help/main/c-intro/understand-the-target-ui.md).
+**Nesta página:** Saiba onde encontrar as configurações de **[!UICONTROL Administração]** e o que cada guia configura.
 
-Para abrir uma página de administração, clique em **[!UICONTROL Administração]** na barra de menu superior e, em seguida, clique na guia desejada no lado esquerdo:
+>[!ENDSHADEBOX]
+
+Use o **[!UICONTROL Administration]** para configurar padrões de toda a conta para o **[!UICONTROL Visual Experience Composer]** (VEC), relatórios, infraestrutura de entrega, controle de acesso e [!DNL Recommendations].
+
+Ao configurar o [!DNL Target] pela primeira vez, comece com [Primeiras etapas do administrador](/help/main/administrating-target/start-target.md). Para obter ajuda sobre como localizar **[!UICONTROL Administração]** na interface atualizada, consulte [Compreender a [!DNL Target] IU](/help/main/c-intro/understand-the-target-ui.md).
+
+Para abrir uma página de administração, clique em **[!UICONTROL Administração]** na barra de menu superior e, em seguida, clique na guia no lado esquerdo:
 
 | Guia Administração | Descrição |
-| --- | --- |
+|---|---|
 | [Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md) | Defina o URL da página padrão e as opções usadas ao criar experiências no VEC. |
-| [Relatório](/help/main/administrating-target/reporting.md) | Escolha a solução de relatórios, o fuso horário, a moeda e outros padrões de relatórios para sua organização. Consulte também [Estimativa de aumento na receita](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
+| [Relatório](/help/main/administrating-target/reporting.md) | Escolha a solução de relatórios, o fuso horário, a moeda e outros padrões de relatórios para a organização. Consulte também [Estimativa de aumento na receita](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
 | [Configuração do Scene7](/help/main/administrating-target/scene7-settings.md) | Conecte o [!DNL Dynamic Media] (Scene7) para entrega de imagens em ofertas e experiências. |
 | [Implementação](/help/main/administrating-target/implementation.md) | Revise as configurações de implementação globais na página **[!UICONTROL Administração]**. Para obter orientações completas sobre implementação, consulte [Implementar o Target](/help/main/c-implementing-target/implementing-target.md). |
 | [Hosts](/help/main/administrating-target/hosts.md) | Organize os sites e ambientes de pré-produção em que [!DNL Target] recebe solicitações. |
@@ -54,5 +60,5 @@ Para abrir uma página de administração, clique em **[!UICONTROL Administraç�
 | [URLs Incluídos na lista de permissões](/help/main/administrating-target/allowlisted-urls.md) | Gerencie padrões de URL confiáveis para ofertas remotas e validações relacionadas. |
 | [Tokens de resposta](/help/main/administrating-target/response-tokens.md) | Incluir dados de perfil e atividade em respostas do [!DNL Target] para depuração e integrações. |
 | [Propriedades](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) | Crie espaços de trabalho e atribua funções corporativas ([Target Premium](/help/main/c-intro/intro.md#premium) somente). |
-| [Usuários](/help/main/administrating-target/c-user-management/user-management.md) | Adicione usuários e atribua funções e permissões de [!DNL Target]. |
+| [Usuários](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) | Adicione usuários e atribua funções e permissões de [!DNL Target]. |
 | [Recomendações](/help/main/administrating-target/recommendations-settings.md) | Definir configurações padrão para atividades de [!DNL Recommendations]. |

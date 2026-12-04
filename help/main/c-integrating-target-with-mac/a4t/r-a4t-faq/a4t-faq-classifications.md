@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,11 +33,11 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Depois que o [!UICONTROL Importador de classificações] é usado para baixar classificações, o valor `post_tnt_action` pode ser combinado com um nome de atividade. Esta página explica como, e descreve o formato da string TNT.
+Depois que o **[!UICONTROL Importador de classificações]** é usado para baixar classificações, o valor `post_tnt_action` pode ser combinado com um nome de atividade. Esta página explica como, e descreve o formato da string TNT.
 
 ## Baixar as classificações
 
-As classificações da sequência A4T/TNT podem ser baixadas do [Importador de classificação](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=pt-BR) das Ferramentas administrativas. A variável é chamada de &quot;TNT&quot; na lista de exportação. Os dados baixados incluem os nomes amigáveis para atividades, experiências e assim por diante.
+As classificações da sequência A4T/TNT podem ser baixadas do [Importador de classificação](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html) das Ferramentas administrativas. A variável é chamada de &quot;TNT&quot; na lista de exportação. Os dados baixados incluem os nomes amigáveis para atividades, experiências e assim por diante.
 
 Esse arquivo de pesquisa é útil para clientes que recebem o feed de dados de sequência de cliques do [!DNL Adobe]. O arquivo fornece nomes amigáveis para as colunas `post_tnt` e `post_tnt_action`.
 
@@ -50,7 +50,7 @@ O formato da string TNT depende do tipo de atividade.
 | **[!UICONTROL Teste A/B padrão]** e **[!UICONTROL Direcionamento de experiência]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-Os valores `targettype` e `algorithmId` são identificadores internos usados pelas atividades [!UICONTROL Alocação automática] e [!UICONTROL Direcionamento automático].
+Os valores `targettype` e `algorithmId` são identificadores internos usados pelas atividades **[!UICONTROL Alocação automática]** e **[!UICONTROL Direcionamento automático]**.
 
 O valor `event` é um dos seguintes:
 
@@ -65,6 +65,6 @@ O valor `event` é um dos seguintes:
 
 ## Importar o arquivo de classificação
 
-O arquivo de classificação pode ser importado com frequência da interface do usuário usando uma [importação de navegador](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=pt-BR) ou uma [importação de FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=pt-BR). Os Serviços de engenharia também podem ser envolvidos para obter o arquivo como uma tabela de pesquisa junto com um feed de dados de sequência de cliques.
+O arquivo de classificação pode ser importado com frequência da interface do usuário usando uma [importação de navegador](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) ou uma [importação de FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Os Serviços de engenharia também podem ser envolvidos para obter o arquivo como uma tabela de pesquisa junto com um feed de dados de sequência de cliques.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}
