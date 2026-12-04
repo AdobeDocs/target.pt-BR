@@ -62,6 +62,6 @@ Veja os cinco melhores e piores para determinar o sucesso de suas experiências.
 
 Este vídeo demonstra como criar um teste multivariado usando o fluxo de trabalho guiado de três etapas do [!DNL Target]. O relatório de **[!UICONTROL Desempenho da Experiência]** é descrito a partir de 8:20.
 
->[!VIDEO](https://video.tv.adobe.com/v/17395)
+>[!VIDEO](https://video.tv.adobe.com/v/30985?captions=por_br)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

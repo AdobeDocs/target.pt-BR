@@ -432,7 +432,7 @@ O vídeo a seguir explica como usar tokens de resposta e eventos personalizados 
 
 A interface do usuário do menu [!DNL Target] **[!UICONTROL Administração]** (antiga **[!UICONTROL Configuração]**) foi reprojetada para fornecer desempenho aprimorado, reduzir o tempo de manutenção necessário ao lançar novos recursos e melhorar a experiência do usuário em todo o produto. As informações no vídeo estão corretas, mas as opções estão em locais um pouco diferentes. O vídeo menciona `option.name` e `option.id`, que foram substituídos por `offer.name` e `offer.id`, respectivamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/33346?captions=por_br)
 
 +++
 

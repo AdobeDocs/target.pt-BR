@@ -198,6 +198,6 @@ O vídeo a seguir explica os tipos de atividade disponíveis no [!DNL Target Sta
 * Selecione o tipo de atividade apropriado para atingir suas metas.
 * Descreva o fluxo de trabalho guiado de três etapas que se aplica a todos os tipos de atividade.
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/31290?captions=por_br)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

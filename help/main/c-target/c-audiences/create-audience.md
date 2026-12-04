@@ -92,6 +92,6 @@ Este vídeo inclui informações sobre a criação de públicos-alvo.
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

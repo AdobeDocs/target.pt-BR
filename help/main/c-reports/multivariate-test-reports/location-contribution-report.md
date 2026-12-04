@@ -63,6 +63,6 @@ A segunda tabela fornece um relatório de nível de oferta. Ele mostra a taxa de
 
 Este vídeo demonstra como criar um teste multivariado usando o fluxo de trabalho guiado de três etapas do [!DNL Target]. O relatório de **[!UICONTROL Contribuição de localização]** é descrito a partir de 8:45.
 
->[!VIDEO](https://video.tv.adobe.com/v/17395)
+>[!VIDEO](https://video.tv.adobe.com/v/30985?captions=por_br)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}
