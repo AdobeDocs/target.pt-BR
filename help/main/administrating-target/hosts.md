@@ -105,7 +105,7 @@ Por padrão, qualquer host que contenha uma solicitação [!DNL Target] é regis
 
 >[!IMPORTANT]
 >
->**Práticas recomendadas de segurança:** Quando a funcionalidade de ubox de [!DNL Target] é usada, este incluo na lista de permissões também controla a lista de domínios para os quais [redirecionadores](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank} podem navegar. Adicione todos os domínios para os quais você deseja redirecionamentos quando o ubox fizer parte da implementação. Se o incluo na lista de permissões não for especificado, [!DNL Adobe] não poderá verificar as URLs de redirecionamento e proteger contra possíveis redirecionamentos mal-intencionados.
+>**Práticas recomendadas de segurança:** Quando a funcionalidade de ubox de [!DNL Target] é usada, este incluo na lista de permissões também controla a lista de domínios para os quais [redirecionadores](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=pt-BR){target=_blank} podem navegar. Adicione todos os domínios para os quais você deseja redirecionamentos quando o ubox fizer parte da implementação. Se o incluo na lista de permissões não for especificado, [!DNL Adobe] não poderá verificar as URLs de redirecionamento e proteger contra possíveis redirecionamentos mal-intencionados.
 >
 >O incluo na lista de permissões tem prioridade sobre os ambientes. Limpe todos os hosts antes de usar o recurso incluir na lista de permissões, para que somente os hosts permitidos pelo incluo na lista de permissões apareçam na lista de hosts. Os hosts podem então ser movidos para o ambiente desejado.
 

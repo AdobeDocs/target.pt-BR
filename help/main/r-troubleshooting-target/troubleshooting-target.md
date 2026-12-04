@@ -114,14 +114,14 @@ Os tópicos a seguir ajudam a resolver problemas com relatórios e com a integra
 
 Os tópicos a seguir contêm informações de solução de problemas na implementação do [!DNL Target]. Eles são publicados no [!DNL Adobe Target Developer Guide].
 
-* [Navegadores compatíveis](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html)
+* [Navegadores compatíveis](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=pt-BR)
 * [Usar instâncias baseadas em nuvem com o Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targeting-using-cloud-based-instances.html)
-* [Perguntas frequentes sobre a mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html)
+* [Perguntas frequentes sobre a mbox global](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=pt-BR)
 * [Perguntas frequentes sobre a at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-faq.html?lang=pt-BR)
 * [Depuração da at.js usando o Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html)
 * [Detalhes da versão da at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=pt-BR)
-* [Perguntas frequentes sobre o Target para aplicativos móveis](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html)
-* [Teste compatível com a Otimização do mecanismo de pesquisa (SEO)](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Perguntas frequentes sobre o Target para aplicativos móveis](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html?lang=pt-BR)
+* [Teste compatível com a Otimização do mecanismo de pesquisa (SEO)](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=pt-BR)
 * [Diretivas da Política de segurança de conteúdo (CSP)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html?lang=pt-BR)
 
 ## Administração

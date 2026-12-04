@@ -99,7 +99,7 @@ Para definir o ambiente padrão para relatórios, na lista **[!UICONTROL Ambient
 >
 >[!DNL Recommendations]Os usuários do devem recriar sua base de dados comportamental e a base de dados de produtos se os hosts alternarem os grupos de host.
 >
->Quando um ambiente [padrão é especificado em uma  [!DNL Adobe Experience Platform] sequência de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, essa configuração substitui a configuração em [!DNL Target].
+>Quando um ambiente [padrão é especificado em uma  [!DNL Adobe Experience Platform] sequência de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=pt-BR#target){target=_blank}, essa configuração substitui a configuração em [!DNL Target].
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."} Recommendations: filtre coleções e exclusões por ambiente (grupo de hosts) {#recs-environment}
 

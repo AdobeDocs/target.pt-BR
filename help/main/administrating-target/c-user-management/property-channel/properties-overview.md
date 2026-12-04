@@ -2,7 +2,7 @@
 keywords: adicionar usuário; projeto; grupo de usuários; propriedades; espaço de trabalho; gerenciar propriedade; propriedade; at_ property; funções; permissões
 description: Saiba como adicionar usuários ao Adobe Target, criar espaços de trabalho, grupos de usuários e propriedades, atualizar a implementação e especificar funções e permissões.
 title: Configuração de permissões empresariais
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -103,7 +103,7 @@ As organizações podem começar a aproveitar a funcionalidade de permissões em
 
    * **Novos espaços de trabalho (Perfis de Produto):** Para começar a usar a nova funcionalidade de permissões, crie novos espaços de trabalho no [!DNL Admin Console for Enterprise] e atribua propriedades [!DNL Target] aos espaços de trabalho.
 
-1. Siga as instruções em [Criar e gerenciar configurações do produto](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
+1. Siga as instruções em [Criar e gerenciar configurações do produto](https://helpx.adobe.com/br/enterprise/help/manage-products-and-configurations.html).
 
 >[!NOTE]
 >
@@ -123,7 +123,7 @@ A ID do espaço de trabalho deve ser passada para usar as Permissões Empresaria
 Grupos de usuários, como Desenvolvedores, Analistas, Profissionais de marketing, Executivos etc., podem ser criados e os privilégios podem ser atribuídos a vários produtos e espaços de trabalho da Adobe. Atribuir a um novo membro da equipe todos os privilégios apropriados em diferentes produtos da Adobe pode ser tão fácil quanto adicionar o membro da equipe a um grupo de usuários específico.
 
 1. Na Admin Console, clique na guia **[!UICONTROL Usuários]** na parte superior da página > **[!UICONTROL Grupos de Usuários]** para criar novos grupos de usuários ou editar grupos existentes.
-1. Siga as instruções em [Gerenciar usuários e grupos de uma configuração de produto](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html).
+1. Siga as instruções em [Gerenciar usuários e grupos de uma configuração de produto](https://helpx.adobe.com/br/enterprise/help/manage-products-and-configurations.html).
 
 ## Etapa 4: criar propriedades {#create-properties}
 
@@ -160,7 +160,7 @@ Para obter o código do parâmetro `at_property`:
 
 1. Atualize a implementação [!DNL Target] com o código de implementação obtido na etapa anterior. Há várias maneiras de atualizar a implementação [!DNL Target]. Por exemplo, é possível usar os métodos a seguir em páginas da Web:
 
-   * **Por meio de um &quot;Parâmetro Personalizado&quot; nas marcas em [!DNL Adobe Experience Platform]:** Para obter mais informações, consulte [Adicionar Parâmetros de Mbox](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params).
+   * **Por meio de um &quot;Parâmetro Personalizado&quot; nas marcas em [!DNL Adobe Experience Platform]:** Para obter mais informações, consulte [Adicionar Parâmetros de Mbox](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=pt-BR#add-mbox-params).
    * **Pela função targetPageParamsAll():** coloque o seguinte código nas marcas `<head>`, acima da referência a at.js.
 
      ```javascript

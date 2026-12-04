@@ -78,7 +78,7 @@ As impressões da atividade são contadas com precisão em [!DNL Analysis Worksp
 
 1. Na interface do usuário do [!DNL Target], clique em **[!UICONTROL Exibir no Analytics]**.
 
-1. Adicione a coluna **[!UICONTROL Impressões da atividade]** ao relatório [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}.
+1. Adicione a coluna **[!UICONTROL Impressões da atividade]** ao relatório [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=pt-BR){target=_blank}.
 
 1. Na coluna **[!UICONTROL Impressões de atividade]**, clique no ícone **[!UICONTROL Engrenagem]**.
 
@@ -113,7 +113,7 @@ Para obter mais informações, consulte [Como configurar relatórios do A4T no A
 
 [!DNL Reports & Analytics] aplica um modelo de atribuição do mesmo toque a &quot;impressões de atividade&quot; e &quot;conversões de atividade&quot;, enquanto [!DNL Analysis Workspace] exibe as métricas brutas, que podem parecer infladas devido à persistência da dimensão [!DNL Target].
 
-Para avaliar métricas **[!UICONTROL Impressões de Atividade]** e **[!UICONTROL Conversões de Atividade]** precisas em [!DNL Analysis Workspace], verifique se ambas as métricas aplicaram o modelo de atribuição **[!UICONTROL Mesmo toque]**. Os modelos podem ser aplicados clicando na engrenagem das configurações de coluna, habilitando **[!UICONTROL Modelos de atribuição não padrão]** e selecionando **[!UICONTROL Mesmo toque]**. Para obter mais informações sobre atribuição, consulte [visão geral do Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html).
+Para avaliar métricas **[!UICONTROL Impressões de Atividade]** e **[!UICONTROL Conversões de Atividade]** precisas em [!DNL Analysis Workspace], verifique se ambas as métricas aplicaram o modelo de atribuição **[!UICONTROL Mesmo toque]**. Os modelos podem ser aplicados clicando na engrenagem das configurações de coluna, habilitando **[!UICONTROL Modelos de atribuição não padrão]** e selecionando **[!UICONTROL Mesmo toque]**. Para obter mais informações sobre atribuição, consulte [visão geral do Attribution IQ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=pt-BR).
 
 +++
 
@@ -200,7 +200,7 @@ O usuário volta em 1 de abril, visualiza outras cinco páginas e faz uma compra
 
 Ambas as experiências foram vistas antes da conversão, para que ambas recebam &quot;crédito&quot; pelo pedido. No entanto, apenas um pedido ocorreu no sistema, e o total reflete isso. Para os relatórios de [!DNL Target], uma atividade [!DNL Target] não é colocada em relação a outra atividade para ver qual é mais bem-sucedida, portanto, não importa se todas as atividades que o usuário viu receberam crédito. Os resultados de dois itens dentro da única atividade são comparados. Não é possível para um usuário ver experiências diferentes na mesma atividade, portanto, a contaminação cruzada do crédito de pedido não é uma preocupação.
 
-Para obter mais informações, consulte [Variáveis de conversão (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html).
+Para obter mais informações, consulte [Variáveis de conversão (eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=pt-BR).
 
 +++
 

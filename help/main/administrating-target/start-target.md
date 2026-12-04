@@ -44,7 +44,7 @@ Quando estiver pronto para configurar os padrões de conta, consulte [Introduç�
 
 Um administrador do sistema no [!DNL Adobe Admin Console] deve adicionar o administrador como um usuário no [!DNL Target], convidando-o para ingressar. O administrador do sistema também deve adicioná-los a um ou mais perfis de produto com função específica (grupos de usuários). Ambas as tarefas foram concluídas no [Adobe Admin Console](https://adminconsole.adobe.com).
 
-Para obter uma orientação passo a passo, consulte [Saiba como gerenciar usuários e perfis de produto](https://helpx.adobe.com/enterprise/using/users.html) na documentação do Adobe Enterprise.
+Para obter uma orientação passo a passo, consulte [Saiba como gerenciar usuários e perfis de produto](https://helpx.adobe.com/br/enterprise/using/users.html) na documentação do Adobe Enterprise.
 
 Depois que o administrador do sistema concluir essas etapas, um email de convite será enviado.
 

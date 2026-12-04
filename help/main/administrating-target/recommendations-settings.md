@@ -2,7 +2,7 @@
 keywords: recommendations;implementar recomendações;código de cliente;token de autenticação;vertical do setor;modo incompatível com filtro;grupo de hosts padrão;base de miniaturas;gerar token de autenticação;token de autenticação;
 description: Saiba como definir configurações para o Adobe Target Recommendations.
 title: Definir configurações para o Recommendations
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ As seguintes configurações podem ser definidas:
 * URL de base de miniatura
 * Chaves de atributo personalizadas
 
-Para obter informações detalhadas, consulte [Planejar e implementar o Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.
+Para obter informações detalhadas, consulte [Planejar e implementar o Recommendations](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/recommendations){target=_blank}.

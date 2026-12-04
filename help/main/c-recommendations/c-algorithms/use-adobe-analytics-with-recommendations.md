@@ -2,7 +2,7 @@
 keywords: fonte de dados comportamentais;análises;recomendações;critérios;variáveis do produto
 description: Saiba como usar [!DNL Adobe Analytics] como a fonte de dados comportamentais em [!DNL Target Recommendations].
 title: Usar o Adobe Analytics com o Recomendações
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -66,7 +66,7 @@ Implemente variáveis de produto em [!DNL Analytics] com os atributos necessári
 >
 >Se for um site de conteúdo, as respectivas partes de conteúdo deverão ser tratadas como &quot;produtos&quot; e os atributos associados desse conteúdo deverão ser passados como atributos. Esses atributos podem incluir nome do autor, data de publicação, título do conteúdo, mês de lançamento e assim por diante. A empresa deve decidir a granularidade do nível de categoria ou dos tipos de categoria com base nos requisitos do caso de uso.
 
-Para obter mais detalhes sobre como configurar variáveis de produto, consulte [produtos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html). Algumas das observações nessa documentação, por exemplo, sobre Categoria, exigem o julgamento da equipe que a implanta. É recomendável consultar [!DNL Adobe] antes desta atividade.
+Para obter mais detalhes sobre como configurar variáveis de produto, consulte [produtos](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=pt-BR). Algumas das observações nessa documentação, por exemplo, sobre Categoria, exigem o julgamento da equipe que a implanta. É recomendável consultar [!DNL Adobe] antes desta atividade.
 
 ### Considerações {#considerations}
 

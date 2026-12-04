@@ -50,7 +50,7 @@ As seguintes informações se aplicam às ofertas JSON:
 
 * As ofertas JSON estão disponíveis no momento apenas para atividades de **[!UICONTROL Teste A/B]**, **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Direcionamento de experiência]** (XT).
 * As ofertas JSON podem ser usadas somente em [atividades baseadas em formulário](/help/main/c-experiences/form-experience-composer.md).
-* As ofertas JSON podem ser recuperadas diretamente com as [APIs do Server Side e os SDKs Node.js, Java, .NET e Python](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
+* As ofertas JSON podem ser recuperadas diretamente com as [APIs do Server Side e os SDKs Node.js, Java, .NET e Python](https://experienceleague.adobe.com/pt-br/docs/target-dev/developer/server-side/server-side-overview){target=_blank}.
 * No navegador, as ofertas JSON podem ser recuperadas apenas com a at.js 1.2.3 ou posterior, por meio de [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}, filtrando as ações na ação `setJson`.
 * As ofertas JSON são entregues como objetos JSON nativos, e não como cadeia de caracteres. Os consumidores desses objetos não precisam mais manipulá-los como cadeias de caracteres e convertê-los em objetos JSON.
 * Diferentemente de outras ofertas, como ofertas do HTML, as ofertas JSON não são aplicadas automaticamente, pois não são visuais. Os desenvolvedores devem gravar o código que obtém explicitamente a oferta com [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}.

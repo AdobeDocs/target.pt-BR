@@ -53,7 +53,7 @@ Para exportar **[!UICONTROL Fragmentos de conteúdo]** para usar em atividades [
 
 | Tarefa | Documentação |
 |---|---|
-| Exportando **[!UICONTROL fragmentos de conteúdo]** para [!DNL Target] | [Exportar fragmentos de conteúdo para o Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html){target=_blank} |
+| Exportando **[!UICONTROL fragmentos de conteúdo]** para [!DNL Target] | [Exportar fragmentos de conteúdo para o Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=pt-BR){target=_blank} |
 | Projetar, criar, preparar e publicar **[!UICONTROL Fragmentos de conteúdo]** | [[!UICONTROL Fragmentos de conteúdo]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=pt-BR){target=_blank} e [Trabalhando com Fragmentos de conteúdo](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=pt-BR){target=_blank} |
 
 ## Usar [!UICONTROL Fragmentos de conteúdo] em [!DNL Target] atividades {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
