@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-Dois relatórios especializados estão disponíveis para usuários de atividades de **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Direcionamento automático]** (AT): o relatório [**[!UICONTROL Segmentos automatizados ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) e o relatório [**[!UICONTROL Atributos importantes]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Juntos, eles fornecem mais informações sobre como os modelos de personalização do [!DNL Target] por trás de suas atividades de AP e AT personalizam o tráfego de visitantes. O [algoritmo Random Forest](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) é a base para esses modelos.
+Dois relatórios especializados estão disponíveis para usuários de atividades de **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Direcionamento automático]** (AT): o relatório [**[!UICONTROL Segmentos automatizados &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) e o relatório [**[!UICONTROL Atributos importantes]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Juntos, eles fornecem mais informações sobre como os modelos de personalização do [!DNL Target] por trás de suas atividades de AP e AT personalizam o tráfego de visitantes. O [algoritmo Random Forest](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) é a base para esses modelos.
 
 Dois relatórios do **[!UICONTROL Personalization Insights]** estão disponíveis:
 
