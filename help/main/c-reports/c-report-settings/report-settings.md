@@ -139,7 +139,7 @@ As opções disponíveis variam de acordo com o tipo de atividade selecionado. P
 
    Considere os seguintes avisos:
 
-   * Para [**[!UICONTROL atividades de Direcionamento automático ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), não há opção para selecionar**[!UICONTROL  Visitantes ]**como a metodologia de contagem.**[!UICONTROL  Direcionamento automático ]**é o único tipo de atividade que você não pode plotar por visitantes.
+   * Para [**[!UICONTROL atividades de Direcionamento automático &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), não há opção para selecionar&#x200B;**[!UICONTROL &#x200B; Visitantes &#x200B;]**&#x200B;como a metodologia de contagem.**[!UICONTROL &#x200B; Direcionamento automático &#x200B;]**&#x200B;é o único tipo de atividade que você não pode plotar por visitantes.
    * Para atividades que usam o [Analytics como fonte de relatórios (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), não é possível plotar visitantes, visitas ou impressões cumulativamente.
 
    +++

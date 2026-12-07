@@ -56,7 +56,7 @@ Parâmetros de perfil personalizados e `user.` parâmetros também podem ser dir
 
 Para acessar a lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Públicos-alvo]** na barra de menu superior.
 
-![[!UICONTROL Lista de ] públicos-alvo](assets/audiences_list.png)
+![[!UICONTROL Lista de &#x200B;] públicos-alvo](assets/audiences_list.png)
 
 A lista **[!UICONTROL Públicos-alvo]** contém os públicos-alvo que podem ser usados em atividades. Use-o para criar, editar, duplicar, copiar ou combinar públicos. Qualquer público pode ser editado, incluindo públicos criados com a API [!DNL Adobe Target] ou o [[!DNL Adobe Target] servidor MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). A lista também mostra a fonte onde o público-alvo foi criado:
 
