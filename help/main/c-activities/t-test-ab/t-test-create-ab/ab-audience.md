@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -72,7 +72,7 @@ O público-alvo controla quem vê sua atividade. Somente os visitantes que corre
 
    Para criar um novo público-alvo que ainda não esteja na **[!UICONTROL Biblioteca de Público-alvo]**, clique em **[!UICONTROL Criar Público-alvo]**, defina o público-alvo e clique em **[!UICONTROL Concluído]**.
 
-   Durante o [fluxo de trabalho de criação de público](/help/main/c-target/c-audiences/audiences.md), você pode escolher entre as seguintes opções:
+   Durante o [fluxo de trabalho de criação de público](/help/main/c-target/c-audiences/create-audience.md), você pode escolher entre as seguintes opções:
 
    * **[!UICONTROL Biblioteca de público-alvo]**: crie um público-alvo sob demanda que seja salvo na **[!UICONTROL Biblioteca de público-alvo]** e possa ser reutilizado em outras atividades.
    * **[!UICONTROL Somente esta atividade]**: crie um [público-alvo específico da atividade](/help/main/c-target/creating-activity-only-audience.md) que não esteja salvo na **[!UICONTROL Biblioteca de Público-alvo]** e possa ser usado somente na atividade atual.

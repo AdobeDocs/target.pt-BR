@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ Ao comunicar os resultados, é útil abordar a tarefa como uma história:
 O kit de boas-vindas inclui um [modelo de Resultados de Resumo Executivo](/help/main/assets/executive-summary.zip) no Microsoft PowerPoint. Renove a marca do modelo com o esquema de cores e o logotipo da organização e use-o para apresentar os resultados de um primeiro teste ou atividade de personalização. Como o Planejador de atividades, o modelo é incluído com o kit de boas-vindas como um arquivo independente. A imagem a seguir mostra o modelo, com um exemplo do tipo de informação a ser incluída em cada área.
 
 ![Relatório de resumo executivo](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

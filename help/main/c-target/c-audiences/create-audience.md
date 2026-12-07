@@ -16,24 +16,31 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '539'
-ht-degree: 47%
+source-wordcount: '544'
+ht-degree: 18%
 ---
-# Criar públicos em [!DNL Target]
+# Criar públicos em [!DNL Target] {#create-audience}
 
-Crie públicos-alvo personalizados e salve-os na biblioteca [!DNL Adobe Target] **[!UICONTROL Públicos-alvo]** para usar em suas atividades. Você também pode copiar um público-alvo existente que poderá editar para criar um público-alvo semelhante e combinar vários públicos-alvo.
+>[!BEGINSHADEBOX]
 
-## Visão geral do público-alvo
+**Nesta página:** saiba como as regras de público-alvo funcionam e como criar um público-alvo, ou copiar um já existente, e salve-o na biblioteca **[!UICONTROL Públicos-alvo]**.
 
-Os públicos-alvo são definidos por regras que determinam quem está incluso ou foi excluído de uma atividade no [!DNL Target]. A definição de um público-alvo pode incluir várias regras e cada regra pode incluir vários parâmetros. Definições complexas de público-alvo usam os operadores booleanos E e OU para combinar regras e parâmetros para que você tenha controle detalhado sobre quais visitantes do site sejam contados como participantes da atividade.
+>[!ENDSHADEBOX]
 
-Quando você combina regras ou parâmetros com AND, qualquer membro em potencial do público-alvo deve atender a *todos* condições definidas para ser incluído como um participante. Por exemplo, se você definir uma regra de sistema operacional e uma regra de navegador com E, somente visitantes usando o sistema operacional *e* o navegador definidos serão incluídos na atividade.
+Públicos personalizados salvos na biblioteca [!DNL Adobe Target] **[!UICONTROL Públicos-alvo]** podem ser reutilizados em qualquer atividade. Um público-alvo existente também pode ser copiado e editado para criar um público-alvo semelhante, e vários públicos-alvo podem ser [combinados](/help/main/c-target/combining-multiple-audiences.md).
 
-Quando você combina regras e parâmetros com OU, qualquer membro em potencial do público-alvo só precisa atender uma única condição definida para ser incluído como participante. Por exemplo, se você definir várias regras móveis conectadas por OU, visitantes que atendam *qualquer* dos critérios definidos são incluídos na atividade.
+## Como as regras de público-alvo funcionam {#audience-rules}
 
-Você pode misturar operadores booleanos para criar regras complexas; no entanto, operadores no mesmo nível da regra devem ser compatíveis. A interface de usuário aplica o operador correto automaticamente.
+Os públicos-alvo são definidos por regras que determinam quem está incluso ou foi excluído de uma atividade no [!DNL Target]. Uma definição de público-alvo pode incluir diversas regras, e cada uma delas pode incluir vários parâmetros. Definições de público-alvo complexas usam os operadores booleanos AND e OR para combinar regras e parâmetros, o que fornece controle detalhado sobre quais visitantes do site são contados como participantes da atividade.
+
+| Operador | Um membro em potencial do público-alvo é incluído como um participante quando | Exemplo |
+| --- | --- | --- |
+| E | O visitante atende a *todas* as condições definidas. | Com uma regra de SO E uma regra de navegador, apenas os visitantes que usam o SO definido *e* com o navegador definido são incluídos na atividade. |
+| OU | O visitante atende a *qualquer* condição definida única. | Com várias regras móveis conectadas por OR, os visitantes que atendem a *qualquer* dos critérios definidos são incluídos na atividade. |
+
+Ambos os operadores booleanos podem ser misturados para criar regras complexas, mas os operadores no mesmo nível de regra devem corresponder. A interface de usuário aplica o operador correto automaticamente.
 
 Por exemplo, a regra a seguir é direcionada a visitantes que usam [!DNL Chrome] *ou* [!DNL Firefox] em um computador [!DNL Windows]:
 
@@ -43,33 +50,31 @@ Por exemplo, a regra a seguir é direcionada a visitantes que usam [!DNL Chrome]
 >
 >Tenha cuidado para evitar criar regras que excluem todos membros em potencial do público-alvo. Por exemplo, não é possível alguém visitar sua página usando [!DNL Chrome] *e* [!DNL Firefox] simultaneamente.
 
-## Criar um público-alvo
+## Criar um público-alvo {#create}
+
+Crie um público-alvo para definir quem deve ver uma experiência e para reutilizar essa definição em outras atividades da biblioteca **[!UICONTROL Públicos-alvo]**.
 
 1. Clique em **[!UICONTROL Públicos-alvo]** na barra de menu superior.
 
    ![imagem de audiences_list](assets/audiences_list.png)
 
-1. Na lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Criar público-alvo]**.
+1. Na lista **[!UICONTROL Públicos-alvo]**, escolha uma das seguintes opções:
 
-   Ou
+   * **Criar um novo público-alvo:** Clique em **[!UICONTROL Criar público-alvo]**.
+   * **Copiar um público-alvo existente:** Clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallListVert.svg) ) para o público-alvo copiar e clique em **[!UICONTROL Duplicar]**. A cópia pode ser editada para criar um público-alvo semelhante.
 
-   Para copiar um público-alvo existente, na lista de **[!UICONTROL Públicos-alvo]**, clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallListVert.svg) ) do público-alvo que você deseja copiar e clique em **[!UICONTROL Duplicar]**. Você pode editar o público-alvo para criar um público-alvo semelhante.
+1. Digite um nome de público-alvo descritivo e exclusivo e uma descrição opcional. Os nomes dos públicos-alvo devem seguir estas regras:
 
-1. Digite um nome de público-alvo descritivo e exclusivo e uma descrição opcional.
-
-   Os nomes de públicos-alvo não podem começar com os seguintes caracteres:
-
-   `=  +  -  !  @`
-
-   Os nomes de públicos-alvo não podem conter nenhuma das sequências de caracteres a seguir:
-
-   `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'`
+   | Regra | Caracteres |
+   | --- | --- |
+   | Os nomes não podem começar com | `=  +  -  !  @` |
+   | Os nomes não podem conter nenhuma das sequências de caracteres a seguir | `;=  ;+  ;-  ;@  ,=  ,+  ,-  ,@  ["  "]  ['  ]'` |
 
 1. Arraste e solte os atributos desejados da lista **[!UICONTROL Atributos]** à esquerda do painel do audience builder.
 
    ![Arrastar e soltar atributos](assets/drag-attribute.png)
 
-   Cada tipo de regra tem seus próprios parâmetros. Consulte [Categorias para públicos-alvo](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D) para obter mais informações sobre a configuração de cada tipo de regra de público-alvo.
+   Cada tipo de regra tem seus próprios parâmetros. Para obter mais informações, consulte [Categorias para públicos](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
 
 1. Defina os parâmetros da regra.
 
@@ -77,21 +82,25 @@ Por exemplo, a regra a seguir é direcionada a visitantes que usam [!DNL Chrome]
 
    ![Público de Utah/Macintosh](assets/adience-builder.png)
 
-1. (Condicional) Continue a adicionar e definir os atributos desejados.
+1. (Opcional) Continue adicionando e definindo os atributos desejados.
 
-   Para criar outro contêiner, clique em **[!UICONTROL Adicionar contêiner]** ou simplesmente arraste outro atributo para o painel do Audience Builder. Em seguida, você pode ajustar o operador (AND ou OR) usando a lista suspensa.
+   Para criar outro contêiner, clique em **[!UICONTROL Adicionar contêiner]** ou arraste outro atributo para o painel do audience builder. Em seguida, ajuste o operador (AND ou OR) na lista suspensa.
 
 1. Clique em **[!UICONTROL Concluído]**.
 
-   Públicos-alvo criados recentemente aparecem na lista após alguns segundos de processamento. Se o público-alvo não aparecer imediatamente na lista, tente procurar pelo público-alvo ou atualizar a lista.
+   Públicos-alvo criados recentemente aparecem na lista após alguns segundos de processamento. Se o público-alvo não for exibido imediatamente, procure-o ou atualize a lista.
 
-## Vídeo de treinamento: Criando públicos-alvo ![Selo de visão geral](/help/main/assets/overview.png)
+## Vídeo de treinamento {#training-video}
 
-Este vídeo inclui informações sobre a criação de públicos-alvo.
++++ Criação de públicos-alvo
+
+Este vídeo inclui informações sobre como criar públicos-alvo:
 
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

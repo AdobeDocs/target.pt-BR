@@ -16,62 +16,80 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 26%
+source-wordcount: '520'
+ht-degree: 9%
 ---
-# [!UICONTROL Intervalo de tempo]
+# [!UICONTROL Intervalo de tempo] {#time-frame}
 
-Você pode adicionar datas e horas de início e término em [!DNL Adobe Target] para direcionar os usuários que visitam seu site durante um intervalo de tempo específico. Também é possível definir opções de Divisão de semana e dia para criar padrões recorrentes de direcionamento de público-alvo.
+>[!BEGINSHADEBOX]
 
-Por exemplo, usando o [recurso de públicos-alvo ad hoc combinados](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5), você pode direcionar os usuários com conteúdo específico durante os três dias que antecedem a Black Friday e com outro conteúdo após a Black Friday.
+**Nesta página:** saiba como direcionar visitantes que acessam um site durante um período específico e como definir padrões recorrentes com Divisão de Semana e Dia.
+
+>[!ENDSHADEBOX]
+
+A categoria [!UICONTROL Intervalo de tempo] do construtor de público-alvo adiciona datas e horas de início e término em [!DNL Adobe Target] para usuários alvo que visitam um site durante um intervalo de tempo específico. As opções de Divisão de semana e dia criam padrões recorrentes de direcionamento de público-alvo.
+
+## Criar um público-alvo para um intervalo de tempo {#create}
+
+Crie o público-alvo para mostrar o conteúdo somente durante um período específico ou em dias da semana e horários do dia específicos.
 
 1. Na interface [!DNL Target], clique em **[!UICONTROL Públicos-alvo]** > **[!UICONTROL Criar público]**.
+
 1. Nomeie o público-alvo e adicione uma descrição opcional.
+
 1. Arraste e solte **[!UICONTROL Intervalo de tempo]** no painel do construtor de público-alvo.
 
    ![imagem de target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
 1. Especifique as datas e horas de **[!UICONTROL Início]** e **[!UICONTROL Fim]** para o público-alvo.
 
-   Deixe a data de início em branco para iniciar a segmentação de acordo com a agenda da atividade. Deixe a data de término em branco para continuar a segmentação até a data e hora de término da atividade.
+   Deixe a data de início vazia para iniciar o direcionamento de acordo com o agendamento da atividade. Deixe a data de término vazia para continuar o direcionamento até a data e a hora de término da atividade.
 
-   Você também pode deixar as datas de início ou término em branco. Essa funcionalidade permite usar o mesmo público-alvo em várias atividades (sem fazer uma cópia do público-alvo), enquanto controla as datas de início e término no nível da atividade.
+   As datas de início e término também podem ser deixadas vazias. Essa funcionalidade possibilita usar o mesmo público-alvo em várias atividades (sem fazer uma cópia do público-alvo), enquanto controla as datas de início e término no nível da atividade.
 
    >[!NOTE]
    >
    >Considere o seguinte:
    >
-   >* O fuso horário é exibido para datas de Início/Término como GMT +/- NN:NN, onde NN:NN é o deslocamento de GMT e reflete o fuso horário no nível da conta, em vez do fuso horário do visitante. Por exemplo, o fuso horário da Califórnia seria exibido como GMT -08:00.
+   >* O fuso horário é exibido para as datas de início e término como GMT +/- NN:NN, onde NN:NN é o deslocamento de GMT e reflete o fuso horário no nível da conta, em vez do fuso horário do visitante. Por exemplo, o fuso horário da Califórnia é exibido como GMT -08:00.
    >
-   >* [!DNL Target] públicos-alvo não consideram as alterações do horário de verão. Você deve salvar os públicos novamente manualmente para levar em conta as alterações de horário de verão.
+   >* [!DNL Target] públicos-alvo não consideram as alterações do horário de verão. Os públicos-alvo devem ser salvos novamente manualmente para levar em conta as alterações de horário de verão.
 
-1. (Condicional) Clique em **[!UICONTROL Definir frequência]** para definir padrões recorrentes, incluindo dias das semanas e horas.
+1. (Condicional) Clique em **[!UICONTROL Definir frequência]** para definir padrões recorrentes, incluindo dias da semana e horas.
 
    ![Divisão de semana e dia](assets/week_and_day_parting.png)
 
-   Você pode usar as opções de **[!UICONTROL Frequência]**, por exemplo, para exibir uma opção de &quot;Conversar Agora&quot; aos visitantes somente durante os dias e horas em que sua central de atendimento está ocupada.
+   As opções de **[!UICONTROL Frequência]** podem ser usadas, por exemplo, para exibir uma opção de &quot;Conversar Agora&quot; aos visitantes somente durante os dias e horas em que uma central de atendimento é recrutada.
 
-   Selecione um ou mais dias da semana e defina as horas de início e término. Clique em **[!UICONTROL Adicionar frequência]** para especificar os padrões adicionais, conforme desejado.
+   Selecione um ou mais dias da semana e defina as horas de início e término. Clique em **[!UICONTROL Adicionar frequência]** para especificar padrões adicionais.
 
    >[!NOTE]
    >
-   >O fuso horário de **[!UICONTROL Divisão de Semana e Dia]** é exibido como GMT +/- NN:NN, onde NN:NN é o deslocamento de GMT e reflete o fuso horário no nível da conta, em vez do fuso horário do visitante. Por exemplo, o fuso horário da Califórnia para o Horário de verão do Pacífico seria exibido como GMT -07:00.
+   >O fuso horário de **[!UICONTROL Divisão de Semana e Dia]** é exibido como GMT +/- NN:NN, onde NN:NN é o deslocamento de GMT e reflete o fuso horário no nível da conta, em vez do fuso horário do visitante. Por exemplo, o fuso horário da Califórnia para o Horário de Verão do Pacífico é exibido como GMT -07:00.
 
 1. (Opcional) Configure regras adicionais para o público-alvo.
 
-   Se desejar, repita a Etapa 5 para cada regra.
+   A etapa 5 pode ser repetida para cada regra.
 
 1. Clique em **[!UICONTROL Concluído]**.
 
-## Vídeo de treinamento: Criando públicos-alvo ![Selo de visão geral](/help/main/assets/overview.png)
+## Exemplo {#example}
 
-Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
+Usando o [recurso de públicos-alvo ad hoc combinados](/help/main/c-target/combining-multiple-audiences.md#combine-audiences), os usuários com pouca despesa podem ser direcionados com conteúdo específico durante os três dias que antecedem a Black Friday e com outro conteúdo após a Black Friday.
+
+## Vídeo de treinamento {#training-video}
+
++++ Criação de públicos-alvo
+
+Este vídeo inclui informações sobre o uso de categorias de público-alvo:
 
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

@@ -24,20 +24,20 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 8%
+source-wordcount: '254'
+ht-degree: 7%
 ---
 # Compartilhamento de métricas, segmentos e relatórios - Perguntas frequentes sobre o A4T {#a4t-faq-sharing-metrics-audiences-reports}
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** saiba mais sobre as respostas a perguntas frequentes sobre compartilhamento de métricas, públicos-alvo e relatórios quando [!DNL Analytics] é usado como fonte de relatórios para [!DNL Target] (A4T).
+**Nesta página:** saiba mais sobre as respostas às perguntas frequentes sobre compartilhamento de métricas, públicos-alvo e relatórios quando [!DNL Analytics] é usado como fonte de relatórios para [!DNL Target] (A4T).
 
 >[!ENDSHADEBOX]
 
-Esta página responde perguntas frequentes sobre compartilhamento de métricas, públicos-alvo e relatórios quando [!DNL Adobe Analytics] é usado como fonte de relatórios para [!DNL Adobe Target] (A4T).
+O Analytics para [!DNL Target] (A4T) habilita os relatórios [!DNL Adobe Analytics] para [!DNL Adobe Target] atividades. As respostas a seguir explicam como compartilhar as métricas, os públicos-alvo (segmentos) e os relatórios dessas atividades com outros usuários.
 
 +++ Preparação de um relatório para diferentes grupos de usuários
 
@@ -54,3 +54,5 @@ Quando métricas e segmentos especiais são usados com um teste, considere criar
 Para obter mais informações, consulte [Compartilhando segmentos](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=pt-BR) e [Compartilhando métricas calculadas](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=pt-BR).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}

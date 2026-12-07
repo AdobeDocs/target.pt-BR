@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -152,7 +152,7 @@ Analisar as recomendações e o fluxo de atividade antes de salvar ajuda a confi
 
    O diagrama do fluxo aborda o público-alvo da atividade, as experiências e as métricas de sucesso. No diagrama, as seguintes alterações podem ser feitas:
 
-   * **Público-alvo**: todos os visitantes veem as recomendações por padrão, mas um público-alvo existente pode ser selecionado. Como alternativa para criar um novo público-alvo, um [público-alvo somente atividade](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) pode ser criado ou [vários públicos-alvo podem ser combinados](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) para criar um público-alvo ad hoc.
+   * **Público-alvo**: todos os visitantes veem as recomendações por padrão, mas um público-alvo existente pode ser selecionado. Como alternativa para criar um novo público-alvo, um [público-alvo somente atividade](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) pode ser criado ou [vários públicos-alvo podem ser combinados](/help/main/c-target/combining-multiple-audiences.md#combine) para criar um público-alvo ad hoc.
    * **Critério**: exibir os critérios ou alterar a coleção (ao lado do rótulo **[!UICONTROL Critério]**).
    * **Grupo de controle**: altere a porcentagem de participantes que visualizam a experiência de controle. Em uma atividade [!DNL Recommendations], o grupo de controle visualiza a página sem nenhuma recomendação.
    * **Design**: exibir o código de design, alterar ou remover o design.

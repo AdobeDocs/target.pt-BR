@@ -22,37 +22,43 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1031'
-ht-degree: 22%
+source-wordcount: '1022'
+ht-degree: 10%
 ---
-# Introdução à criação de públicos
+# Introdução à lista de Públicos {#get-started-audiences-list}
 
-Os públicos-alvo em [!DNL Adobe Target] determinam quem vê o conteúdo e as experiências em uma atividade direcionada.
+>[!BEGINSHADEBOX]
 
-Os público-alvo são usados sempre que o direcionamento estiver disponível. Ao direcionar uma atividade, você tem as seguintes opções:
+**Nesta página:** saiba como os públicos-alvo funcionam no [!DNL Adobe Target], como usar a lista **[!UICONTROL Públicos-alvo]** e como exibir as definições e o uso dos públicos-alvo.
 
-* Select um público-alvo reutilizável da lista **[!UICONTROL Públicos-alvo]**
-* [Criar um público-alvo específico para a atividade](/help/main/c-target/creating-activity-only-audience.md) e direcioná-lo
-* [Combinar vários públicos-alvo](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) para criar um público-alvo ad hoc
+>[!ENDSHADEBOX]
 
-Você também pode usar os dados de público-alvo coletados pelo [!DNL Adobe Analytics] para o direcionamento e personalização em tempo real no [!DNL Target] e em outros aplicativos do [!DNL Adobe Experience Cloud]. Consulte [Públicos-alvo da Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=pt-BR).
+Os públicos-alvo em [!DNL Adobe Target] determinam quem vê o conteúdo e as experiências em uma atividade direcionada. Os público-alvo são usados sempre que o direcionamento estiver disponível. Ao direcionar uma atividade, as seguintes opções estão disponíveis:
+
+* Select um público-alvo reutilizável da lista **[!UICONTROL Públicos-alvo]**.
+* [Crie um público-alvo específico para a atividade](/help/main/c-target/creating-activity-only-audience.md) e direcione-o.
+* [Combine vários públicos-alvo](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) para criar um público-alvo ad hoc.
+
+Os dados de público-alvo coletados por [!DNL Adobe Analytics] também podem ser usados para direcionamento e personalização em tempo real no [!DNL Target] e em outros aplicativos do [!DNL Adobe Experience Cloud]. Para obter mais informações, consulte [Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=pt-BR).
 
 Há dois tipos de público-alvo em [!DNL Target]:
 
-* **Direcionamento de públicos-alvo:** usado para fornecer conteúdo diferente a diferentes tipos de visitantes.
-* **Relatório de públicos-alvo:** usado para determinar como diferentes tipos de visitantes respondem ao mesmo conteúdo para que você possa analisar os resultados de seus testes.
+* **Direcionamento de públicos-alvo**: forneça conteúdo diferente para diferentes tipos de visitantes.
+* **Relatórios de públicos-alvo**: determine como diferentes tipos de visitantes respondem ao mesmo conteúdo, para que os resultados dos testes possam ser analisados.
 
-  No [!DNL Target], é possível configurar relatórios de públicos-alvo apenas se você usar o [!DNL Target] como fonte de geração de relatórios. Se você usa o [Adobe Analytics como fonte de relatórios](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), precisa configurar os públicos dos relatórios no [!DNL Analytics].
+Em [!DNL Target], os públicos-alvo de relatórios podem ser configurados somente se [!DNL Target] for a fonte de relatórios. Se o [Adobe Analytics for a fonte de relatórios](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), os públicos-alvo de relatórios deverão ser configurados em [!DNL Analytics].
 
-## Usar a lista [!UICONTROL Públicos-alvo] {#use-list}
+Parâmetros de perfil personalizados e `user.` parâmetros também podem ser direcionados. Ao criar um público-alvo, arraste os atributos a serem usados para direcionar a atividade na janela do construtor de público-alvo. Se o atributo desejado não for exibido, o atributo não foi acionado por uma mbox. Outros parâmetros de mbox personalizados estão disponíveis na lista suspensa **[!UICONTROL Parâmetros personalizados]**.
 
-Para acessar a lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Públicos-alvo]** na barra do menu superior:
+## Usar a lista de Públicos {#use-list}
+
+Para acessar a lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Públicos-alvo]** na barra de menu superior.
 
 ![[!UICONTROL Lista de &#x200B;] públicos-alvo](assets/audiences_list.png)
 
-A lista **[!UICONTROL Públicos-alvo]** contém os públicos-alvo que você pode usar em suas atividades. Use a lista **[!UICONTROL Públicos]** para criar, editar, duplicar, copiar ou combinar públicos. Qualquer público pode ser editado, incluindo públicos criados por meio da API [!DNL Adobe Target] ou do [[!DNL Adobe Target] servidor MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). A lista também mostra a fonte onde o público-alvo foi criado:
+A lista **[!UICONTROL Públicos-alvo]** contém os públicos-alvo que podem ser usados em atividades. Use-o para criar, editar, duplicar, copiar ou combinar públicos. Qualquer público pode ser editado, incluindo públicos criados com a API [!DNL Adobe Target] ou o [[!DNL Adobe Target] servidor MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). A lista também mostra a fonte onde o público-alvo foi criado:
 
 * [!DNL Adobe Target]
 * API [!DNL Adobe Target]
@@ -71,41 +77,41 @@ A lista **[!UICONTROL Públicos-alvo]** contém os públicos-alvo que você pode
 
 Públicos predefinidos, como **[!UICONTROL Novos visitantes]** e **[!UICONTROL Visitantes recorrentes]**, não podem ser renomeados.
 
-Ao trabalhar com públicos originalmente criados em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform], o [!DNL Target] alerta você se você fizer referência a um público em [!DNL Target] atividades que foram excluídas posteriormente em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform].
+Ao trabalhar com públicos originalmente criados em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform], [!DNL Target] exibe um alerta se uma atividade faz referência a um público que já foi excluído em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform]:
 
-* Se um público-alvo foi excluído em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform], é exibido um ícone de aviso na lista **[!UICONTROL Público-alvo]** e no seletor de público. Uma dica de ferramenta na interface do usuário [!DNL Target] também indica que o público-alvo foi excluído em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform].
-* Se você tentar combinar vários públicos com um público-alvo excluído, ou se tentar salvar uma atividade que faça referência a um público-alvo excluído, será exibida uma mensagem de aviso.
+* Um ícone de aviso é exibido na lista **[!UICONTROL Público-alvo]** e no seletor de público-alvo. Uma dica de ferramenta na interface do usuário [!DNL Target] também indica que o público-alvo foi excluído em [!DNL Experience Cloud] ou [!DNL Adobe Experience Platform].
+* Uma mensagem de aviso é exibida ao tentar combinar vários públicos-alvo com um público-alvo excluído ou ao salvar uma atividade que faz referência a um público excluído.
 
-Você também pode direcionar parâmetros de perfis personalizados e parâmetros de `user.`. Ao criar um público-alvo, arraste os atributos que deseja usar para direcionar sua atividade na janela do audience builder. Se o atributo desejado não for exibido, o atributo não foi acionado por uma mbox. Outros parâmetros de mbox personalizados estão disponíveis na lista suspensa **[!UICONTROL Parâmetros personalizados]**.
+## Localizar públicos-alvo na lista {#find}
 
-Use o botão **[!UICONTROL Filtros]** para filtrar a lista **[!UICONTROL Públicos-alvo]** por origem: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] e [!DNL Adobe Experience Platform].
+Use as seguintes opções para localizar um público-alvo na lista **[!UICONTROL Públicos-alvo]**:
 
-Opção ![Filtros na lista [!UICONTROL Públicos-alvo]](assets/filters.png)
+* **Filtro:** Use o botão **[!UICONTROL Filtros]** para filtrar a lista por origem: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] e [!DNL Adobe Experience Platform].
 
-Use a caixa **[!UICONTROL Pesquisar públicos-alvo]** para pesquisar sua lista **[!UICONTROL Públicos-alvo]**. Você pode procurar qualquer parte de um nome de público-alvo ou pode colocar uma determinada sequência de caracteres entre aspas.
+  Opção ![Filtros na lista [!UICONTROL Públicos-alvo]](assets/filters.png)
 
-Você pode classificar a lista de **[!UICONTROL Públicos-alvo]** por nome de público-alvo ou pela data da última modificação. Para classificar por nome ou data, clique no cabeçalho da coluna e selecione para exibir os públicos-alvo em ordem crescente ou decrescente.
+* **Pesquisar:** use a caixa **[!UICONTROL Pesquisar públicos-alvo]** para pesquisar a lista. Procure qualquer parte de um nome de público-alvo ou coloque uma string específica entre aspas.
+* **Classificar:** clique no cabeçalho da coluna para classificar a lista por nome de público-alvo ou pela data da última modificação e selecione ordem crescente ou decrescente.
 
 ## Usar Colaborador na lista de Públicos-alvo {#coworker}
 
-Se você tiver acesso a [!DNL Coworker] com sua organização, a lista [!UICONTROL Públicos-alvo] fornecerá um menu **[!UICONTROL Pergunte ao Colaborador]** ao lado de cada público-alvo criado em [!DNL Target]. O menu não está disponível para públicos importados, públicos somente atividade ou o seletor de público de uma atividade.
+Se sua organização tiver acesso a [!DNL Coworker], a lista **[!UICONTROL Públicos-alvo]** fornecerá um menu **[!UICONTROL Pergunte ao Colaborador]** ao lado de cada público-alvo criado em [!DNL Target]. O menu não está disponível para públicos importados, públicos somente atividade ou o seletor de público de uma atividade.
 
 ![Menu de colaborador para a lista de Públicos-alvo](assets/audience_coworker.png){zoomable="yes"}
 
 Escolha um dos itens a seguir para abrir [!DNL Coworker] com uma pergunta sobre esse público:
 
 * **[!UICONTROL Explicar as regras deste público-alvo]**: peça a [!DNL Coworker] para explicar as regras do público-alvo em linguagem simples.
-* **[!UICONTROL Criar uma cópia aprimorada]**: faça [!DNL Coworker] criar um novo público-alvo com base no público selecionado, com melhorias sugeridas. Esse item só estará disponível se você puder editar e duplicar públicos.
+* **[!UICONTROL Criar uma cópia aprimorada]**: faça [!DNL Coworker] criar um novo público-alvo com base no público selecionado, com melhorias sugeridas. Esse item só estará disponível se os públicos-alvo puderem ser editados e duplicados.
 * **[!UICONTROL Localizar públicos-alvo duplicados ou sobrepostos]**: peça a [!DNL Coworker] para comparar as regras do público-alvo com os outros públicos-alvo na biblioteca e recomendar mesclá-los, mantê-los ou excluí-los.
 * **[!UICONTROL Verificar onde este público-alvo é usado]**: faça com que o [!DNL Coworker] liste as atividades que usam o público-alvo e sinalize as atividades ativas que uma alteração no público-alvo afetará.
 * **[!UICONTROL Pergunte ao Colaborador sobre este público-alvo]**: abra [!DNL Coworker] com o público-alvo como contexto e faça sua própria pergunta.
 
-
-Para obter mais informações sobre as habilidades disponíveis, consulte [Habilidades de colega de trabalho para o Adobe Target](/help/main/c-intro/coworker-skills.md).
+Para obter mais informações, consulte [Habilidades de colega de trabalho para o Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Exibir definições de público-alvo {#section_11B9C4A777E14D36BA1E925021945780}
 
-Você pode exibir os detalhes de definição de público-alvo em um cartão pop-up em vários locais na interface do usuário do [!DNL Target] sem abrir o público-alvo. Essa funcionalidade aplica-se aos públicos-alvo criados em [!DNL Target Standard/Premium] e aos públicos-alvo importados de [!DNL Target Classic] ou criados por meio da API.
+Os detalhes da definição de público-alvo podem ser exibidos em um cartão pop-up em vários locais na interface do usuário do [!DNL Target] sem precisar abrir o público-alvo. Essa funcionalidade aplica-se aos públicos-alvo criados em [!DNL Target Standard/Premium] e aos públicos-alvo importados de [!DNL Target Classic] ou criados com a API.
 
 Por exemplo, o cartão de definição de público-alvo a seguir é acessado clicando no ícone **[!UICONTROL Exibir detalhes]** para o público-alvo desejado:
 
@@ -115,13 +121,11 @@ O seguinte cartão de definição de público-alvo é acessado clicando no ícon
 
 ![Atividades > Definição de público-alvo](assets/view-details-activity-overview.png)
 
-O cartão de definição de público-alvo mostra o tipo, a origem e os atributos do público-alvo. Clique em **[!UICONTROL Exibir detalhes completos]** para ver outras atividades que fazem referência a esse público-alvo, se aplicável. Se você estiver visualizando um cartão de definição de público-alvo na página **[!UICONTROL Visão geral]** de uma atividade, clique em **[!UICONTROL Uso de público-alvo]**.
+O cartão de definição de público-alvo mostra o tipo, a fonte e os atributos do público-alvo. Clique em **[!UICONTROL Exibir detalhes completos]** para ver outras atividades que fazem referência a esse público-alvo, se aplicável. Na página **[!UICONTROL Visão geral]** de uma atividade, clique em **[!UICONTROL Uso de público-alvo]**.
 
-As informações de uso do público podem ajudar você a evitar impacto acidental em outras atividades ao editar públicos. As informações incluem **[!UICONTROL Atividades online]**, **[!UICONTROL Atividades inativas]**, **[!UICONTROL Atividades arquivadas]** e **[!UICONTROL Atividades de sincronização]**. Este recurso está disponível para todos os públicos-alvo (Biblioteca de públicos-alvo e [somente atividade](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
+As informações de uso do público ajudam a evitar impacto acidental em outras atividades ao editar públicos. As informações incluem **[!UICONTROL Atividades online]**, **[!UICONTROL Atividades inativas]**, **[!UICONTROL Atividades arquivadas]** e **[!UICONTROL Atividades de sincronização]**. Este recurso está disponível para todos os públicos-alvo (Biblioteca de públicos-alvo e [somente atividade](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)).
 
 Se um público-alvo for [combinado com outro público-alvo](/help/main/c-target/combining-multiple-audiences.md) e o público-alvo combinado for usado para criar uma atividade, as informações de uso para ambos os públicos-alvo listarão essa atividade recém-criada.
-
-![imagem de audience_definition_list_usage](assets/audience_definition_list_usage.png)
 
 <!--
 The following audience definition card is for an audience imported from the Adobe Experience Cloud. In this instance, the audience was imported from Adobe Audience Manager (AAM).
@@ -144,13 +148,13 @@ Keep the following points in mind as you work with imported audiences:
 
 ## Usar públicos-alvos da [!DNL Adobe Experience Platform] {#aep}
 
-O uso de públicos-alvo criados no [!DNL Adobe Experience Platform] fornece dados mais avançados do cliente, o que resulta em personalizações mais impactantes.
+Os públicos-alvo criados no [!DNL Adobe Experience Platform] fornecem dados mais avançados do cliente, o que resulta em personalizações mais impactantes. Para obter mais informações, consulte [Usar públicos-alvo de [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep).
 
-Para obter mais informações, consulte [Usar públicos-alvo de [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep).
+## Vídeo de treinamento {#training-video}
 
-## Vídeo de treinamento: usando públicos-alvo ![Selo do tutorial](/help/main/assets/tutorial.png)
++++ Uso de públicos-alvo
 
-Este vídeo inclui informações sobre o uso de públicos-alvo.
+Este vídeo inclui informações sobre o uso de públicos-alvo:
 
 * Explique o termo &quot;público-alvo&quot;
 * Explicar as duas maneiras como o público-alvo é usado para otimização
@@ -159,5 +163,7 @@ Este vídeo inclui informações sobre o uso de públicos-alvo.
 * Use públicos-alvo para relatórios passivos em uma atividade
 
 >[!VIDEO](https://video.tv.adobe.com/v/30984?captions=por_br)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

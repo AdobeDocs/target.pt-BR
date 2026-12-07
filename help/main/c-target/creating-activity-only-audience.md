@@ -1,7 +1,7 @@
 ---
 keywords: público-alvo, regras de público-alvo, criar público-alvo, criação de público-alvo, somente atividade, adhoc
-description: Saiba como criar públicos-alvo somente de atividades no Adobe [!DNL Target] que são para uso único.
-title: Posso criar um público-alvo para usar somente uma vez?
+description: Saiba como criar públicos-alvo somente de atividades no Adobe Target que são usados em uma única atividade.
+title: Criar um público-alvo com apenas uma atividade
 feature: Audiences
 role: User
 level: Intermediate
@@ -18,52 +18,69 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 29%
+source-wordcount: '499'
+ht-degree: 15%
 ---
-# Criar um público-alvo com apenas uma atividade
+# Criar um público-alvo com apenas uma atividade {#activity-only-audience}
 
-Crie públicos somente de atividades dentro do fluxo de trabalho guiado de três etapas do [!DNL Adobe Target] ao criar uma atividade. Esses públicos podem ser usados em outros locais na mesma atividade, mas não são armazenados na **[!UICONTROL Biblioteca de público]** para uso em outras atividades.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um público-alvo que seja usado somente em uma atividade e o que considerar ao trabalhar com públicos-alvo somente em atividades.
+
+>[!ENDSHADEBOX]
+
+Públicos somente atividade são criados no fluxo de trabalho guiado de três etapas do [!DNL Adobe Target] ao criar uma atividade. Esses públicos podem ser reutilizados na mesma atividade, mas não são armazenados na **[!UICONTROL Biblioteca de públicos]**, portanto, outras atividades não podem usá-los.
 
 Públicos-alvo somente atividade proporcionam os seguintes benefícios:
 
-* Públicos somente atividade são úteis para criar um público-alvo que você deseje usar somente uma vez e não deseje armazenar na **[!UICONTROL Biblioteca de públicos-alvo]**. Públicos somente atividade ajudam a evitar que a **[!UICONTROL Biblioteca de públicos-alvo]** seja desorganizada com públicos-alvo que você nunca desejará utilizar novamente.
-* Públicos somente atividade não estão visíveis na **[!UICONTROL Biblioteca de Públicos]**. Como esses públicos-alvo não estão visíveis na biblioteca, eles são protegidos contra alterações indesejadas por outros em sua organização.
+* Eles são úteis quando um público-alvo é necessário apenas uma vez. Eles impedem que a **[!UICONTROL Biblioteca de públicos-alvo]** seja desorganizada com públicos-alvo que nunca serão usados novamente.
+* Eles não estão visíveis na **[!UICONTROL Biblioteca de Públicos-alvo]**, portanto, estão protegidos contra alterações indesejadas por outros na organização.
 
-1. Ao criar uma [atividade](/help/main/c-activities/activities.md), na página **[!UICONTROL Direcionamento]**, clique nos sinal de três pontos verticais e clique em **[!UICONTROL Substituir público]**.
+## Criar um público-alvo com apenas uma atividade {#create}
 
-   ![Resultado da etapa](assets/edit_audience.png)
+Crie um público somente atividade quando o público-alvo for necessário somente em uma atividade, para que ele não seja armazenado na **[!UICONTROL Biblioteca de públicos-alvo]** e não possa ser alterado por outros na organização.
+
+1. Ao criar uma [atividade](/help/main/c-activities/activities.md), na página **[!UICONTROL Direcionamento]**, selecione seu público-alvo e clique em **[!UICONTROL Substituir público-alvo]** no menu do painel direito.
+
+   ![Opção Substituir público-alvo](assets/edit_audience.png)
 
 1. Clique em **[!UICONTROL Criar público-alvo]**.
 
 1. Clique em **[!UICONTROL Somente esta atividade]**.
 
-   ![imagem activity-only-aud](assets/activity-only-aud.png)
+   ![Opção somente esta atividade](assets/activity-only-aud.png)
 
 1. Digite um nome de público-alvo descritivo.
+
 1. Arraste e solte os atributos desejados no construtor de público-alvo.
 
-   As regras permitem limitar o público-alvo a um subconjunto de visitantes do site. Cada tipo de regra tem seus próprios parâmetros. Consulte [Categorias para públicos-alvo](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D) para obter mais informações sobre a configuração de cada tipo de regra de público-alvo.
+   As regras permitem limitar o público-alvo a um subconjunto dos visitantes do site. Cada tipo de regra tem seus próprios parâmetros. Para obter mais informações, consulte [Categorias para públicos](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories).
 
 1. Clique em **[!UICONTROL Concluído]**.
 
-## Considerações
+## Considerações {#considerations}
 
-Tenha em mente as informações a seguir enquanto você trabalha com públicos somente-atividades:
+Lembre-se das informações a seguir ao trabalhar com públicos somente atividade.
 
-* Você pode criar públicos somente atividade no **[!UICONTROL Visual Experience Composer]** (VEC) ou no **[!UICONTROL Experience Composer baseado em formulário]**. Esta funcionalidade substitui as regras de refinamento nas versões anteriores do [!DNL Target].
-* Você pode criar uma atividade para armazenar na **[!UICONTROL Biblioteca de público-alvo]** para reutilização em outras atividades ou criar um público somente atividade. Depois de salvar o público-alvo, não é possível mudar o tipo de público-alvo.
+### Onde públicos-alvo somente de atividades são criados {#where-created}
+
+* Públicos somente atividade podem ser criados no **[!UICONTROL Visual Experience Composer]** (VEC) ou no **[!UICONTROL Experience Composer baseado em formulário]**. Esta funcionalidade substitui as regras de refinamento nas versões anteriores do [!DNL Target].
 * Os refinamentos das atividades existentes são migrados para públicos-alvo somente atividade.
-* Públicos somente atividade têm status de **[!UICONTROL Usados]** ou **[!UICONTROL Não Usados]**. Públicos-alvo somente atividade não utilizados são exibidos até que a atividade seja salva. Se deixados não utilizados e você tentar salvar a atividade, uma mensagem de alerta é exibida informando que públicos-alvo somente atividade não utilizados serão excluídos.
-* É possível ver os detalhes da definição de público-alvo em um cartão pop-up acessado do seletor de público-alvo sem abrir o público-alvo.
-* Você pode [combinar vários públicos-alvos](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) para criar públicos-alvos somente atividade.
-* Públicos somente atividade não são compatíveis com regras de exclusão.
+* O tipo de público-alvo (biblioteca ou somente atividade) não pode ser alterado depois que o público-alvo é salvo.
 
-  Você pode usar as seguintes alternativas para usar as regras de exclusão:
+### Status e visibilidade {#status}
+
+* Públicos somente atividade têm status de **[!UICONTROL Usados]** ou **[!UICONTROL Não Usados]**. Públicos-alvo somente atividade não utilizados são exibidos até que a atividade seja salva. Se um público-alvo for deixado não utilizado quando a atividade for salva, uma mensagem de aviso informará que públicos-alvo somente de atividades não utilizados serão excluídos.
+* Os detalhes da definição do público-alvo podem ser exibidos em um cartão pop-up acessado no seletor de público-alvo, sem abrir o público-alvo.
+
+### Combinar públicos-alvo e excluir regras {#combine-exclude}
+
+* Vários públicos-alvo podem ser [combinados](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) para criar públicos-alvo somente de atividades.
+* Públicos somente atividade não são compatíveis com regras de exclusão. As seguintes alternativas permitem o uso de regras de exclusão:
 
   * [Crie e use um público-alvo de biblioteca](/help/main/c-target/c-audiences/create-audience.md) em vez de um público-alvo somente de atividade.
-  * [Combine vários públicos-alvo de biblioteca](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) (até 20) em um público-alvo somente de atividade. Ao combinar públicos-alvo, as regras de inclusão e exclusão em públicos-alvo de biblioteca individuais podem ser usadas mesmo quando o público-alvo combinado é salvo como um público-alvo somente de atividade.
+  * [Combine vários públicos-alvo de biblioteca](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) (até 20) em um público-alvo somente de atividade. Ao combinar públicos-alvo, as regras de inclusão e exclusão em públicos-alvo de biblioteca individuais podem ser usadas mesmo quando o público-alvo combinado é salvo como um público-alvo somente de atividade.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

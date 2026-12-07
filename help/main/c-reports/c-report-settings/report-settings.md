@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 14%
@@ -103,7 +103,7 @@ A barra de ferramentas do relatório permite escolher o que o relatório exibe e
 | 1 | **[!UICONTROL Predefinições]** | O Select cria uma predefinição salva na lista suspensa. Consulte [Criar e gerenciar predefinições](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Mais Opções]** ( ![ícone Mais Opções](/help/main/assets/icons/MoreSmallListVert.svg) ) | Acesse as opções **[!UICONTROL Salvar como Novo]** e **[!UICONTROL Excluir]**. |
 | 3 | **[!UICONTROL Métrica de relatório]** | Select uma [métrica de sucesso](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) diferente ou várias métricas para exibir no gráfico. Por padrão, a métrica primária é aquela determinada na configuração de métricas de sucesso ao criar a atividade. Se você alterar a configuração e salvar a atividade novamente, a métrica principal do relatório será atualizada. Para obter mais informações sobre como selecionar várias métricas, consulte [Exibir várias métricas em um relatório](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Público-alvo]** | Alterar o público exibido no relatório. Para obter mais informações, consulte [Públicos-alvo](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Público-alvo]** | Alterar o público exibido no relatório. Para obter mais informações, consulte [Públicos-alvo](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Intervalo de datas predefinido]** | Escolha um intervalo de datas predefinido. Consulte [Intervalo de datas](#date-range). |
 | 6 | **[!UICONTROL Data inicial]** | Exibe a data de início do intervalo de datas atual do relatório. |
 | 7 | **[!UICONTROL Data de término]** | Exibe a data final do intervalo de datas atual do relatório. Clique no ícone **[!UICONTROL Calendário]** ( ![Ícone de calendário](/help/main/assets/icons/Calendar.svg) ) para selecionar novas datas de **[!UICONTROL Início]** e **[!UICONTROL Término]**. |
@@ -146,13 +146,13 @@ As opções disponíveis variam de acordo com o tipo de atividade selecionado. P
 
    +++ Controle
 
-   Select a experiência de controle a ser usada ao calcular e comparar aumentos.
+   Selecione a experiência de controle a ser usada ao calcular e comparar o aumento.
 
    +++
 
    +++ Ambiente
 
-   Select o ambiente (grupo de hosts) a ser usado para o relatório. Para obter mais informações, consulte [Hosts](/help/main/administrating-target/hosts.md#hosts).
+   Selecione o ambiente (grupo de hosts) a ser usado para o relatório. Para obter mais informações, consulte [Hosts](/help/main/administrating-target/hosts.md#hosts).
 
    Se sua organização usar o [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=pt-BR){target=_blank} (AEP) para enviar dados de métricas para [!DNL Target], o ambiente na sequência de dados do AEP deverá corresponder ao ambiente nas configurações de relatório do [!DNL Target].
 
