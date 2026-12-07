@@ -154,6 +154,6 @@ Este vídeo demonstra como planejar e criar um teste multivariado usando o fluxo
 * Definir e projetar um teste multivariado
 * Criar um teste multivariado
 
->[!VIDEO](https://video.tv.adobe.com/v/17395)
+>[!VIDEO](https://video.tv.adobe.com/v/30985?captions=por_br)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-create-multivariate-test.md}}

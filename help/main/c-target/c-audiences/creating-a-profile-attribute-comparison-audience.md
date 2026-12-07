@@ -89,7 +89,7 @@ Crie o público-alvo para comparar dois atributos do perfil do visitante dinamic
 
 Assista ao vídeo a seguir para obter mais informações e um cenário no qual esse recurso possa ser usado:
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/30849?captions=por_br)
 
 +++
 

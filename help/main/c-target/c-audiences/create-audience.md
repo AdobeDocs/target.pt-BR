@@ -99,7 +99,7 @@ Este vídeo inclui informações sobre como criar públicos-alvo:
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
 
 +++
 
