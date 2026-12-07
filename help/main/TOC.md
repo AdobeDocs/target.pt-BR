@@ -3,9 +3,9 @@ user-guide-title: Guia do profissional de negócios do Adobe Target
 breadcrumb-title: Guia do Target
 user-guide-description: Descubra como personalizar as experiências dos clientes em sites, aplicativos e redes sociais para aumentar a receita.
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -156,7 +156,7 @@ ht-degree: 70%
     + [Ofertas de Automated Personalization do Target](c-activities/t-automated-personalization/ap-target-offers.md)
     + [Gerenciar exclusões](c-activities/t-automated-personalization/managing-exclusions.md)
     + [Oferecer Grupos de relatório na Automated Personalization](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
-    + [Select a experiência de controle](c-activities/t-automated-personalization/experience-as-control.md)
+    + [Selecionar a experiência de controle](c-activities/t-automated-personalization/experience-as-control.md)
     + [Perguntas frequentes sobre Automated Personalization](c-activities/t-automated-personalization/automated-personalization-faq.md)
     + [Solução de problemas de Automated Personalization](c-activities/t-automated-personalization/ap-trouble.md)
   + Direcionamento de experiência {#experience-targeting}
@@ -189,7 +189,7 @@ ht-degree: 70%
 + Públicos-alvo {#audiences}
   + [Introdução aos públicos-alvo](c-target/target.md)
   + Criar públicos-alvo {#create-audiences}
-    + [Introdução à criação de públicos](c-target/c-audiences/audiences.md)
+    + [Introdução à lista de Públicos](c-target/c-audiences/audiences.md)
     + [Criar públicos-alvos no Target](c-target/c-audiences/create-audience.md)
     + Categorias para públicos-alvos {#categories-audiences}
       + [Introdução a categorias para públicos](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [Atributos do cliente](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [Sincronização de perfil em tempo real para mbox3rdPartyId](c-target/c-visitor-profile/3rd-party-id.md)
     + [Glossário de variáveis e perfis](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + Perguntas frequentes sobre direcionamentos e públicos-alvos {#faq-audiences}
-    + [Perguntas frequentes sobre direcionamentos e públicos-alvos](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [Perguntas frequentes sobre direcionamentos e públicos-alvos](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + Experiências e ofertas {#experiences}
   + [Introdução a experiências e ofertas](c-experiences/experiences.md)
   + Visual Experience Composer (VEC) {#vec}
@@ -332,4 +331,4 @@ ht-degree: 70%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + APIs do Target {#apis}
   + [Introdução aos SDKs e APIs do Adobe Target](/help/main/api/api-overview.md)
-+ [Recursos e informações de contato &#x200B;](cmp-resources-and-contact-information.md)
++ [Recursos e informações de contato ](cmp-resources-and-contact-information.md)

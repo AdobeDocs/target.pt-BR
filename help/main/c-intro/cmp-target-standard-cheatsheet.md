@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -96,7 +96,7 @@ O [Fórum da Comunidade do Target](https://experienceleaguecommunities.adobe.com
 
 +++ Quais navegadores são compatíveis com o [!DNL Target]?
 
-A matriz [Navegadores suportados](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=pt-BR){target=_blank} tem mais detalhes. O suporte tem dois aspectos: a interface [!DNL Target Standard] e [!DNL Target Premium] e o suporte a navegadores para usuário final em desktop e dispositivos.
+A matriz [Navegadores suportados](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} tem mais detalhes. O suporte tem dois aspectos: a interface [!DNL Target Standard] e [!DNL Target Premium] e o suporte a navegadores para usuário final em desktop e dispositivos.
 
 Há suporte para [!DNL Safari] para a interface [!DNL Target]. As atividades baseadas em formulário podem ser criadas em [!DNL Safari] com todas as funcionalidades, exceto o **[!UICONTROL Visual Experience Composer]** (VEC) e o **[!UICONTROL Enhanced Experience Composer]** (EEC), que não são compatíveis com o [!DNL Safari]. Para editar experiências no VEC ou no EEC, use [!DNL Google Chrome].
 
@@ -217,25 +217,25 @@ Existem duas opções:
 
 +++ Posso criar um segmento de públicos-alvo em uma atividade que seja específico a ela? Esse público-alvo não deve ser criado na Biblioteca de público-alvo, pois não há reutilização.
 
-O [recurso Audience Somente para Atividades](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) define audiences locais para a atividade.
+O [recurso Audience Somente para Atividades](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) define audiences locais para a atividade.
 
 +++
 
 +++ Como posso definir usuários como alvo com base em sua localização?
 
-[Públicos-alvo geográficos](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) direcionam os usuários com base na localização. A página também descreve os níveis de precisão desse recurso.
+[Públicos-alvo geográficos](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) direcionam os usuários com base na localização. A página também descreve os níveis de precisão desse recurso.
 
 +++
 
 +++ Posso definir usuários como alvo com base em alguns dos atributos na página na sessão?
 
-A melhor maneira é usar mboxes e [audiences personalizados](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) para proporcionar a experiência correta.
+A melhor maneira é usar mboxes e [audiences personalizados](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters) para proporcionar a experiência correta.
 
 +++
 
 +++ Posso oferecer experiências com base nos atributos do visitante em várias visitas? Posso dividir aleatoriamente o tráfego em dois compartimentos?
 
-O [recurso Scripts de Perfil](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) é uma maneira poderosa de personalizar experiências, embora exija a gravação de código.
+O [recurso Scripts de Perfil](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts) é uma maneira poderosa de personalizar experiências, embora exija a gravação de código.
 
 +++
 
@@ -348,7 +348,7 @@ O site pode ter IDs dinâmicas, IDs duplicadas ou classes dinâmicas em elemento
 Os seguintes aspectos da integração fornecem recursos principais:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=pt-BR)
+* [Atributos do cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Públicos-alvo](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -403,7 +403,7 @@ A [documentação das APIs de entrega, do NodeJS SDK e das APIs do Recommendatio
 
 +++ Como posso saber o status de disponibilidade de [!DNL Target]?
 
-A [página Status do Sistema da Adobe](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) mostra o status de [!DNL Adobe] produtos e [!DNL Experience Cloud] soluções, incluindo [!DNL Target]. A página ajuda a determinar se um problema se deve a atualizações do sistema ou manutenção de rotina.
+A [página Status do Sistema da Adobe](/help/main/r-release-notes/system-status-updates.md) mostra o status de [!DNL Adobe] produtos e [!DNL Experience Cloud] soluções, incluindo [!DNL Target]. A página ajuda a determinar se um problema se deve a atualizações do sistema ou manutenção de rotina.
 
 +++
 

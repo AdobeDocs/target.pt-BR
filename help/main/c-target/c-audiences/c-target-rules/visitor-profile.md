@@ -1,7 +1,7 @@
 ---
 keywords: perfil do visitante, perfil do visitante do target
 description: Saiba como criar públicos-alvo no [!DNL Adobe Target] para direcionar visitantes que atendem a parâmetros de perfil específicos, como visitantes novos ou recorrentes, afinidade de categorias e muito mais.
-title: Posso Direcionar Visitantes Que Atendem A Parâmetros De Perfil Específicos?
+title: Perfil do visitante
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,24 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 36%
+source-wordcount: '285'
+ht-degree: 16%
 ---
-# Perfil do visitante
+# Perfil do visitante {#visitor-profile}
 
-Crie públicos-alvo no [!DNL Adobe Target] para direcionar visitantes que atendem a parâmetros de perfil específicos.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar públicos-alvo que direcionem visitantes que atendam a parâmetros de perfil específicos.
+
+>[!ENDSHADEBOX]
+
+A categoria [!UICONTROL Perfil do Visitante] do construtor de público-alvo em [!DNL Adobe Target] é direcionada a visitantes que atendem a parâmetros de perfil específicos, como visitantes novos ou recorrentes, afinidade de categorias e muito mais. Os parâmetros de perfil do visitante são passados por meio da mbox (perfil).
 
 1. Na interface [!DNL Target], clique em **[!UICONTROL Públicos-alvo]** > **[!UICONTROL Criar público]**.
+
 1. Nomeie o público-alvo e adicione uma descrição opcional.
+
 1. Arraste e solte **[!UICONTROL Perfil do visitante]** no painel do construtor de público-alvo.
 
-1. Clique em **[!UICONTROL Selecionar]** e selecione uma destas opções:
+   ![Categoria de Perfil do Visitante no construtor de público-alvo](assets/target_visitor_profile.png)
 
-   ![imagem target_visitor_profile](assets/target_visitor_profile.png)
-
-   Os parâmetros de perfil do visitante são passados por meio da mbox (perfil). Você pode direcionar visitantes novos ou que retornam, ou incluir todos os usuários.
+1. Clique em **[!UICONTROL Select]** e selecione uma das seguintes opções. Os visitantes novos ou recorrentes podem ser direcionados ou todos os usuários podem ser incluídos.
 
    * **[!UICONTROL Novo visitante]**
    * **[!UICONTROL Visitante Recorrente]**
@@ -47,18 +53,24 @@ Crie públicos-alvo no [!DNL Adobe Target] para direcionar visitantes que atende
 
    Quando um visitante do site faz logon no meio de uma sessão e obtém um `3rdpartyId`, todos os atributos de perfil previamente carregados e vinculados ao `3rdPartyId` ficam imediatamente disponíveis.
 
-   Você pode direcionar parâmetros de perfis personalizados e parâmetros de `user.`. Escolha o parâmetro que deseja usar para direcionar sua atividade. Se o parâmetro desejado não for exibido, o parâmetro não foi acionado por uma mbox.
+   Parâmetros de perfil personalizados e `user.` parâmetros também podem ser direcionados. Escolha o parâmetro a ser usado para direcionar a atividade. Se o parâmetro desejado não for exibido, o parâmetro não foi acionado por uma mbox.
+
+   ![Categoria de Perfil do Visitante no construtor de público-alvo](assets/target_visitor_profile_2.png)
 
 1. (Opcional) Configure regras adicionais para o público-alvo.
 1. Clique em **[!UICONTROL Concluído]**.
 
-## Vídeo de treinamento: Criando públicos-alvo ![Selo de visão geral](/help/main/assets/overview.png)
+## Vídeo de treinamento {#training-video}
 
-Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
++++ Criação de públicos-alvo
+
+Este vídeo inclui informações sobre o uso de categorias de público-alvo:
 
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

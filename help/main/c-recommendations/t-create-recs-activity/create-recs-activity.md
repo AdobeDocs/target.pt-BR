@@ -2,7 +2,7 @@
 keywords: criar recomendações, atividade do recommendations, novas recomendações, visão geral do recommendations
 description: Saiba como usar o [!DNL Target] [!UICONTROL Visual Experience Composer] (VEC) para criar uma atividade [!DNL Recommendations].
 title: Criar uma atividade [!DNL Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -55,7 +55,7 @@ O URL da atividade e o local definem a página e a área dessa página onde as r
 
 1. Especifique o URL da atividade e clique em **[!UICONTROL Criar]**.
 
-   O URL da atividade é a página onde as recomendações são exibidas. [!DNL Target] não diferencia os protocolos de URL ([!DNL https] e [!DNL http]), portanto `http://www.adobe.com/br` e `https://www.adobe.com/br` são correspondentes.
+   O URL da atividade é a página onde as recomendações são exibidas. [!DNL Target] não diferencia os protocolos de URL ([!DNL https] e [!DNL http]), portanto `http://www.adobe.com` e `https://www.adobe.com` são correspondentes.
 
    O VEC é aberto e mostra a página.
 
@@ -103,7 +103,7 @@ Os critérios determinam quais itens são recomendados e como são escolhidos pa
 
    >[!NOTE]
    >
-   >Nem todos os critérios são executados corretamente em cada página. Para que as recomendações do item atual ou da categoria atual sejam compatíveis, a página ou mbox deve passar em `entity.id` ou `entity.categoryId`. É melhor mostrar apenas critérios compatíveis. Para disponibilizar critérios incompatíveis para a atividade, desmarque a caixa de seleção **[!UICONTROL Compatível]**. Esta caixa de seleção pode não ser exibida, dependendo da configuração **[!UICONTROL Administração]** > **[!UICONTROL Recomendações]** > **[!UICONTROL Critérios de Filtro Incompatíveis]**. Para obter mais informações, consulte [Configurações](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=pt-BR){target=_blank}.
+   >Nem todos os critérios são executados corretamente em cada página. Para que as recomendações do item atual ou da categoria atual sejam compatíveis, a página ou mbox deve passar em `entity.id` ou `entity.categoryId`. É melhor mostrar apenas critérios compatíveis. Para disponibilizar critérios incompatíveis para a atividade, desmarque a caixa de seleção **[!UICONTROL Compatível]**. Esta caixa de seleção pode não ser exibida, dependendo da configuração **[!UICONTROL Administração]** > **[!UICONTROL Recomendações]** > **[!UICONTROL Critérios de Filtro Incompatíveis]**. Para obter mais informações, consulte [Configurações](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 1. Opcionalmente, localize ou crie critérios:
 
@@ -152,7 +152,7 @@ Analisar as recomendações e o fluxo de atividade antes de salvar ajuda a confi
 
    O diagrama do fluxo aborda o público-alvo da atividade, as experiências e as métricas de sucesso. No diagrama, as seguintes alterações podem ser feitas:
 
-   * **Público-alvo**: todos os visitantes veem as recomendações por padrão, mas um público-alvo existente pode ser selecionado. Como alternativa para criar um novo público-alvo, um [público-alvo somente atividade](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) pode ser criado ou [vários públicos-alvo podem ser combinados](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) para criar um público-alvo ad hoc.
+   * **Público-alvo**: todos os visitantes veem as recomendações por padrão, mas um público-alvo existente pode ser selecionado. Como alternativa para criar um novo público-alvo, um [público-alvo somente atividade](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) pode ser criado ou [vários públicos-alvo podem ser combinados](/help/main/c-target/combining-multiple-audiences.md#combine) para criar um público-alvo ad hoc.
    * **Critério**: exibir os critérios ou alterar a coleção (ao lado do rótulo **[!UICONTROL Critério]**).
    * **Grupo de controle**: altere a porcentagem de participantes que visualizam a experiência de controle. Em uma atividade [!DNL Recommendations], o grupo de controle visualiza a página sem nenhuma recomendação.
    * **Design**: exibir o código de design, alterar ou remover o design.
@@ -178,6 +178,6 @@ Duas páginas adicionais estão disponíveis na atividade:
 
 ## Vídeo de treinamento: criar uma atividade do Recommendations (7:15) ![Selo do tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33964?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/27688)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ Cada atividade precisa de um nome, pelo menos um local e os públicos-alvo que s
 
    ![](assets/form_2.png)
 
-1. Clique em **[!UICONTROL Adicionar refinamentos de público-alvo]**, selecione um ou mais [públicos-alvo](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522) e clique em **[!UICONTROL Concluído]**.
+1. Clique em **[!UICONTROL Adicionar refinamentos de público-alvo]**, selecione um ou mais [públicos-alvo](/help/main/c-target/target.md#get-started-audiences) e clique em **[!UICONTROL Concluído]**.
 
-   No **[!UICONTROL Experience Composer baseado em formulário]**, a funcionalidade completa de público-alvo substituiu refinamentos. Refinamentos de atividades existentes foram migrados para [públicos somente atividade](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483).
+   No **[!UICONTROL Experience Composer baseado em formulário]**, a funcionalidade completa de público-alvo substituiu refinamentos. Refinamentos de atividades existentes foram migrados para [públicos somente atividade](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience).
 
 ## Adicionar conteúdo a um local {#add-content}
 
@@ -128,7 +128,7 @@ Use essas opções para criar uma nova oferta de código para a localização.
 
 ### Adicionar uma recomendação ou uma decisão de oferta
 
-* **[!UICONTROL Adicionar recomendação]**: disponível para atividades de **[!UICONTROL Recomendações]**. Selecione o tipo de página e siga as etapas da interface. O cartão de critérios selecionado também inclui um link direto para editar esses critérios. Consulte [Criar uma atividade do Recommendations](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
+* **[!UICONTROL Adicionar recomendação]**: disponível para atividades de **[!UICONTROL Recomendações]**. Select o tipo de página e siga as etapas da interface. O cartão de critérios selecionado também inclui um link direto para editar esses critérios. Consulte [Criar uma atividade do Recommendations](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity).
 * **[!UICONTROL Adicionar decisão de oferta]**: disponível na página **[!UICONTROL Direcionamento]** do fluxo de trabalho guiado de três etapas, somente para atividades manuais de **[!UICONTROL Teste A/B]** e **[!UICONTROL Direcionamento de experiência]** (XT). Adiciona uma oferta criada em [!DNL Adobe Journey Optimizer] à atividade para fornecer a melhor oferta dinâmica e experiência com o Offer Decisioning. Consulte [Usar decisões de oferta](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md).
 
 ## Concluir a atividade
@@ -151,6 +151,6 @@ Este vídeo demonstra os seguintes tópicos:
 * Entenda quando usar o **[!UICONTROL Experience Composer baseado em formulário]** em vez do **[!UICONTROL Visual Experience Composer]**.
 * Use refinamentos para direcionar um local.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507884?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

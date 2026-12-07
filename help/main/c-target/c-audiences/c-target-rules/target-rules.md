@@ -1,7 +1,7 @@
 ---
 keywords: Direcionamento, categoria de metas, condições de meta, audience manager, parâmetros de perfil personalizados, perfil do visitante, parâmetros de usuário personalizado, regras de metas
 description: Saiba como usar categorias (como Navegador, Geografia, Rede, Sistema operacional, Perfil do visitante) para direcionar conteúdo.
-title: Quais são as categorias para públicos-alvo?
+title: Introdução a categorias para públicos
 feature: Audiences
 role: User
 level: Beginner
@@ -16,38 +16,53 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 49%
+source-wordcount: '431'
+ht-degree: 11%
 ---
-# Introdução a categorias para públicos
+# Introdução a categorias para públicos {#get-started-categories}
 
-Você pode direcionar qualquer um dos vários atributos de categoria usando [!DNL Adobe Target]. Para criar regras de direcionamento (ou grupos) para cada atributo, arraste e solte os atributos desejados no painel do Audience Builder.
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como direcionar visitantes com as categorias do construtor de público-alvo, como as regras são combinadas e como pesquisar e classificar a lista de públicos-alvo.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] pode segmentar qualquer um dos vários atributos de categoria. Para criar regras de direcionamento (ou grupos) para cada atributo, arraste e solte os atributos desejados no painel do audience builder.
 
 ![Atributos para públicos-alvo](/help/main/c-target/c-audiences/assets/attributes.png)
 
-Quando uma categoria específica é selecionada, você pode aplicar uma ou mais condições de definição de metas. Por exemplo, na categoria Geo, defina uma regra como Cidade=São Francisco. Uma condição OR é criada quando múltiplos valores são adicionados. O visitante somente deve corresponder a um dos valores para atender à condição de definição de metas. Para condições E no mesmo parâmetro, crie uma meta de expressão personalizada.
+Quando uma categoria específica é selecionada, uma ou mais condições de direcionamento podem ser aplicadas. Por exemplo, na categoria **[!UICONTROL Geo]**, defina uma regra como City=San Francisco. Após a criação de uma regra, clique em **[!UICONTROL Concluído]**. Um resumo da regra é exibido ao lado do link de direcionamento do nível direcionado.
 
-Após criar uma regra, clique em **[!UICONTROL Concluído]**. Um resumo das regras é exibido ao lado do link de direcionamento do nível.
+## Combinar condições e regras {#combine-rules}
 
-Você pode refinar uma regra ao adicionar mais condições, ou criar regras adicionais em outras categorias. Por exemplo, você pode direcionar somente usuários do Firefox de São Francisco que acessam seu site pelo Google. Defina a categoria **[!UICONTROL Geo]** para direcionar usuários de São Francisco, a categoria **[!UICONTROL Navegador]** para direcionar usuários usando o Firefox e a categoria **[!UICONTROL Fontes de Tráfego]** para direcionar usuários provenientes de **[!UICONTROL Do Google]**. As regras criadas entre categorias são combinadas com o operador AND.
+Uma regra pode ser refinada adicionando mais condições ou criando regras adicionais em outras categorias:
 
-Para criar regras de direcionamento complexas que incluem operações OR entre categorias, crie um target de expressão.
+* **Vários valores em uma categoria:** A adição de vários valores cria uma condição OR. O visitante somente deve corresponder a um dos valores para atender à condição de definição de metas. Para condições E no mesmo parâmetro, crie uma meta de expressão personalizada.
+* **Regras entre categorias:** as regras criadas entre categorias são combinadas com o operador AND. Por exemplo, para direcionar somente usuários do Firefox de São Francisco que acessam o site pelo Google, defina a categoria **[!UICONTROL Geo]** para direcionar usuários de São Francisco, a categoria **[!UICONTROL Navegador]** para direcionar usuários que usam o Firefox e a categoria **[!UICONTROL Fontes de Tráfego]** para direcionar usuários que vêm do **[!UICONTROL Do Google]**. Para criar regras de direcionamento complexas que incluem operações OR entre categorias, crie um target de expressão.
 
-Você também pode direcionar parâmetros de perfis personalizados e parâmetros de `user.`. Ao adicionar um público-alvo, arraste e solte o **[!UICONTROL Perfil do visitante]** e escolha o parâmetro que você deseja usar para direcionar sua atividade. Se o parâmetro desejado não for exibido, o parâmetro não foi acionado por uma mbox.
+## Parâmetros do perfil do Target {#profile-parameters}
 
-Use a caixa de pesquisa para pesquisar sua lista de **[!UICONTROL Públicos-alvo]**. Você pode procurar qualquer parte de um nome de público-alvo ou pode colocar uma determinada sequência de caracteres entre aspas.
+Parâmetros de perfil personalizados e `user.` parâmetros também podem ser direcionados. Ao adicionar um público-alvo, arraste e solte o **[!UICONTROL Perfil do visitante]** e escolha o parâmetro a ser usado para direcionar a atividade. Se o parâmetro desejado não for exibido, o parâmetro não foi acionado por uma mbox.
 
-Você pode classificar a lista **[!UICONTROL Público-alvo]** por nome de público-alvo ou pela data da última modificação. Para classificar por nome ou data, clique no cabeçalho da coluna e selecione para exibir os públicos-alvo em ordem crescente ou decrescente.
+## Pesquisar e classificar a lista de públicos-alvo {#search-sort}
 
-## Vídeo de treinamento: Criando públicos-alvo ![Selo do tutorial](/help/main/assets/tutorial.png)
+Use a caixa de pesquisa para pesquisar a lista **[!UICONTROL Públicos-alvo]**. Uma pesquisa pode usar qualquer parte de um nome de público-alvo ou uma string específica entre aspas.
 
-Este vídeo inclui as informações sobre o uso das categorias de público-alvo.
+A lista **[!UICONTROL Público-alvo]** pode ser classificada por nome de público-alvo ou pela data da última modificação. Para classificar por nome ou data, clique no cabeçalho da coluna e selecione para exibir os públicos-alvo em ordem crescente ou decrescente.
+
+## Vídeo de treinamento {#training-video}
+
++++ Criação de públicos-alvo
+
+Este vídeo inclui informações sobre o uso de categorias de público-alvo:
 
 * Criar públicos-alvo
 * Definir categorias de públicos-alvo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507774?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

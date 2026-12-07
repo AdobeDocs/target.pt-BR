@@ -16,40 +16,50 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '881'
-ht-degree: 57%
+source-wordcount: '961'
+ht-degree: 16%
 ---
-# Afinidade de categorias
+# Afinidade de categorias {#category-affinity}
 
-O recurso de afinidade de categorias no [!DNL Adobe Target] captura automaticamente as categorias no site que um usuário visita e calcula a afinidade de cada categoria do usuário para que possa ser direcionado e segmentado. A afinidade de categorias ajuda a garantir que o conteúdo seja direcionado para visitantes com maior probabilidade de agir de acordo com essas informações.
+>[!BEGINSHADEBOX]
 
-## Transmitindo informações de afinidade de categoria para [!DNL Target] {#section_B0C8E46EEBAC4549AD90352A47787D04}
+**Nesta página:** saiba como a afinidade de categorias captura as categorias que um visitante exibe, como a pontuação de afinidade é calculada e como direcionar visitantes com base nela.
 
-Sempre que um usuário visitar o site, parâmetros do perfil específicos do visitante serão gravados no banco de dados do [!DNL Target]. Os dados são vinculados ao cookie do usuário. Um parâmetro útil é `user.categoryId`, um parâmetro de mbox atribuído em uma página de produto. Conforme o visitante continua a navegação, ou retorna para outra sessão, as categorias de produtos que um usuário específico visualiza podem ser registradas. Você também pode registrar informações de categoria passando-as como parâmetro de mbox `user.categoryId` em qualquer mbox (incluindo uma mbox aninhada), como um parâmetro de URL `user.categoryId`, ou em parâmetros de página [!DNL Target] com uma mbox global. Consulte seu representante de conta para obter mais detalhes.
+>[!ENDSHADEBOX]
+
+O recurso de afinidade de categorias no [!DNL Adobe Target] captura automaticamente as categorias de um site que um usuário visita e calcula a afinidade do usuário para cada categoria, para que possa ser direcionado e segmentado. A afinidade de categorias ajuda a garantir que o conteúdo seja direcionado para visitantes com maior probabilidade de agir de acordo com essas informações.
+
+## Quando usar a afinidade de categorias {#when-to-use}
+
+A atividade de um visitante em uma sessão, como qual categoria é exibida com mais frequência, pode ser usada para direcionamento em visitas subsequentes. Cada página de categoria que um visitante visualiza durante uma sessão é capturada, e a categoria &quot;favorita&quot; do visitante é calculada com base em um modelo de recenticidade e frequência. Em seguida, sempre que o visitante retornar à página inicial, a área da imagem principal poderá ser direcionada para mostrar o conteúdo relacionado à categoria favorita desse usuário.
+
+Por exemplo, um vendedor on-line de instrumentos musicais quer direcionar promoções de vendas de guitarras baixo para visitantes que já expressaram interesse em guitarras no passado. Usando a afinidade de categorias, podem ser criadas ofertas que são exibidas somente para visitantes com essa afinidade de categorias.
+
+## Passar informações de afinidade de categoria para [!DNL Target] {#pass-category-information}
+
+Sempre que um usuário visitar o site, parâmetros do perfil específicos do visitante serão gravados no banco de dados do [!DNL Target]. Esses dados são vinculados ao cookie do usuário. Um parâmetro útil é `user.categoryId`, um parâmetro de mbox atribuído em uma página de produto. Conforme o visitante continua a navegação, ou retorna para outra sessão, as categorias de produtos que um usuário específico visualiza podem ser registradas. As informações de categoria também podem ser registradas passando-as de uma das seguintes maneiras:
+
+* Como o parâmetro de mbox `user.categoryId` em qualquer mbox (incluindo uma mbox aninhada).
+* Como parâmetro de URL `user.categoryId`.
+* Em parâmetros de página [!DNL Target] com uma mbox global.
+
+Consulte o representante de contas para obter mais detalhes.
 
 Separe as categorias com uma vírgula para incluir um item em várias categorias. Por exemplo:
 
 * `user.categoryId=clothing,shoes,nike,running,nike clothing,nike shoes,nike running shoes`
 
-Com base na frequência e recenticidade das visitas às categorias de seu produto, a afinidade de categoria (se houver) de um usuário será registrada. A Afinidade de categorias pode ser utilizada para definir populações para as suas atividades.
+Com base na frequência e recenticidade das visitas às categorias de produtos, a afinidade de categorias (se houver) de um usuário é registrada. A afinidade de categorias pode ser usada para direcionar as populações para as atividades.
 
-Você pode usar `user.categoryAffinities[]` em um script de perfil para retornar uma matriz das afinidades que um visitante preencheu. Para obter mais informações, consulte [user.categoryAffinities em Objetos e métodos nos atributos de perfil](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects).
+Use `user.categoryAffinities[]` em um script de perfil para retornar uma matriz das afinidades que um visitante preencheu. Para obter mais informações, consulte [user.categoryAffinities em Objetos e métodos nos atributos de perfil](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects).
 
 >[!IMPORTANT]
 >
->O atributo `user.categoryId` usado para o algoritmo de afinidade de categorias é diferente do atributo `entity.categoryId` usado nas recomendações de produto e conteúdo de [!DNL Adobe Target Recommendations]. O `user.categoryId` é necessário rastrear a categoria favorita de um usuário. O `entity.categoryId` é necessário para basear as recomendações na categoria da página ou do item atual. Passe ambos os valores para [!DNL Target] se quiser usar ambos os recursos.
+>O atributo `user.categoryId` usado para o algoritmo de afinidade de categorias é diferente do atributo `entity.categoryId` usado nas recomendações de produto e conteúdo de [!DNL Adobe Target Recommendations]. `user.categoryId` é necessário rastrear a categoria favorita de um usuário. `entity.categoryId` é necessário para basear as recomendações na categoria da página atual ou do item atual. Passe ambos os valores para [!DNL Target] para usar ambos os recursos.
 
-## Caso de negócios para afinidade de categoria {#section_D6FF913E88E6486B8FBCE117CA8B253B}
-
-A atividade de um visitante em uma sessão, como a categoria que ele visualiza com mais frequência, pode ser usada para direcionamento em visitas subsequentes. Cada página de categoria visualizada por um visitante durante uma sessão é capturada e a categoria &quot;favorita&quot; dele ou dela será calculada com base no recenticidade e modelo de frequência. Desta forma, cada vez que o visitante volta para a página inicial, a área da imagem principal pode ser direcionada para exibir conteúdo relacionado à categoria favorita daquele usuário.
-
-## Exemplo de uso de afinidade de categorias {#section_A4AC0CA550924CB4875F4F4047554C18}
-
-Suponha que você venda instrumentos musicais online e queira direcionar as promoções de vendas de baixos para visitantes que já tenham expressado interesse em instrumentos no passado. Utilizando a afinidade de categorias, você pode criar ofertas que sejam exibidas somente para os visitantes que tenham essa afinidade de categorias.
-
-## Algoritmo de afinidade de categorias {#section_8B86C7FF50294208866ABF16F07D5EB9}
+## Algoritmo de afinidade de categorias {#algorithm}
 
 O algoritmo de afinidade de categoria funciona da seguinte maneira:
 
@@ -58,100 +68,67 @@ O algoritmo de afinidade de categoria funciona da seguinte maneira:
 * Quando uma nova categoria é clicada, 1 é subtraído de todas as categorias clicadas anteriormente
 * Se uma categoria já tiver sido clicada (vista), clicar novamente nela não subtrai 1 de todas as outras categorias
 * Se uma sexta nova categoria for clicada, a categoria com menor pontuação entre as primeiras cinco será removida do cálculo
-* No fim da sessão, divida todos os valores por 2
+* No final da sessão, todos os valores são divididos por 2
 
 >[!NOTE]
 >
 >Quando várias categorias são passadas em uma única chamada de mbox, a ordem das categorias em `categoryAffinities` não é garantida. Uma categoria arbitrária é registrada primeiro e recebe uma pontuação de 10.
 
-### Exemplo: algoritmo de afinidade de categoria
+### Exemplo: algoritmo de afinidade de categoria {#algorithm-example}
 
-Por exemplo, visualizar a categoria `mens-clothing`, em seguida, `accessories`, `jewelry`, e `accessories` novamente em uma sessão resulta em afinidades de:
+Na primeira sessão, um usuário visualiza a categoria `mens-clothing`, depois `accessories`, depois `jewelry` e, em seguida, `accessories` novamente. Quando a sessão for encerrada e o usuário retornar posteriormente ao site, as pontuações serão reduzidas:
 
-* `accessories`: 9 (+5 – 1 + 5)
+| Categoria | Pontuação no final da sessão | Cálculo | Pontuação após a metade |
+| --- | --- | --- | --- |
+| `accessories` | 9 | +5 - 1 + 5 | 4.5 (9/2) |
+| `mens-clothing` | 8 | +10 - 1 - 1 | 4 (8/2) |
+| `jewelry` | 5 | +5 | 2.5 (5/2) |
 
-* `mens-clothing`: 8 (+10 – 1 – 1)
+Na próxima sessão, o usuário exibirá, em ordem, `jewelry`, `accessories`, `beauty`, `shoes` e `womens-clothing`. Quando a sessão for encerrada e o usuário retornar posteriormente ao site, as pontuações serão reduzidas novamente:
 
-* `jewelry`: 5 (+5)
+| Categoria | Pontuação no final da sessão | Cálculo | Pontuação após a metade |
+| --- | --- | --- | --- |
+| `accessories` | 6.5 | 4.5 + 5 - 1 - 1 - 1 | 3.3 (6.5/2) |
+| `womens-clothing` | 5 | +5 | 2.5 (5/2) |
+| `jewelry` | 4.5 | 2.5 + 5 - 1 - 1 - 1 | 2.3 (4.5/2) |
+| `shoes` | 4 | +5 - 1 | 2 (4/2) |
+| `beauty` | 3 | +5 - 1 - 1 | 1.5 (3/2) |
 
-Quando a sessão for encerrada e o usuário voltar posteriormente para o site, as pontuações serão reduzidas:
+A categoria `mens-clothing` é descartada após o clique final de `womens-clothing`, como a categoria de pontuação mais baixa com uma pontuação de 1 (4 - 1 - 1 - 1).
 
-* `accessories`: 4,5 (9/2)
+## Usar afinidade de categorias para direcionamento {#targeting}
 
-* `mens-clothing`: 4 (8/2)
+Use um público-alvo da afinidade de categorias para o direcionamento em uma atividade.
 
-* `jewelry`: 2,5 (5/2)
+### Criar um público-alvo para usar a afinidade de categorias {#create-audience}
 
-Considerando que o usuário então visualize, em ordem `jewelry`, `accessories`, `beauty`, `shoes` e `womens-clothing`:
+Crie o público-alvo para direcionar os visitantes com base nas categorias que eles visualizam com mais frequência.
 
-* `accessories`: 6,5 (4.5 + 5 – 1 – 1 - 1)
+1. Escolha uma das seguintes opções:
 
-* `womens-clothing`: 5 (+5)
-
-* `jewelry`: 4,5 (2,5 + 5 – 1 – 1 - 1)
-
-* `shoes`: 4 (+5 – 1)
-
-* `beauty`: 3 (+5 – 1 - 1)
-
-* `mens-clothing` é descartada depois do clique final de `womens-clothing`, como a categoria de pontuação mais baixa com uma pontuação de 1 (4 – 1 – 1 - 1)
-
-Quando a sessão for encerrada e o usuário voltar posteriormente para o site, as pontuações serão reduzidas:
-
-* `accessories`: 3,3 (6,5/2)
-
-* `womens-clothing`: 2,5 (5/2)
-
-* `jewelry`: 2,3 (4,5/2)
-
-* `shoes`: 2 (4/2)
-
-* `beauty`: 1,5 (3/2)
-
-## Usar afinidade de categorias para direcionamento {#concept_5750C9E6C97A40F8B062A5C16F2B5FFC}
-
-As seções a seguir contêm informações para ajudar você a usar um público-alvo de afinidade de categorias para o direcionamento em uma atividade.
-
-### Criar um público-alvo para usar a afinidade de categorias {#section_A27C600BBA664FE7A74F8FE076B78F40}
-
-1. Na lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Criar público-alvo]**.
-
-   Ou
-
-   Para copiar um público-alvo existente, na lista de Públicos-alvo, passe o mouse sobre o público-alvo desejado e clique no ícone Copiar. Você pode editar o público-alvo para criar um público-alvo semelhante.
+   * **Crie um novo público-alvo:** Na lista **[!UICONTROL Públicos-alvo]**, clique em **[!UICONTROL Criar Público]**.
+   * **Copie um público-alvo existente:** da lista **[!UICONTROL Públicos-alvo]**, passe com o mouse sobre o público-alvo desejado e clique no ícone **[!UICONTROL Copiar]**. A cópia pode ser editada para criar um público-alvo semelhante.
 
 1. Digite um nome de público-alvo descritivo.
+
 1. Clique em **[!UICONTROL + Adicionar regra]** > **[!UICONTROL Perfil do visitante]**.
+
 1. Na lista suspensa **[!UICONTROL Perfil do visitante]**, selecione **[!UICONTROL Afinidade de categorias]**.
 
    ![Perfil do visitante > Afinidade de categorias](assets/affinity.png)
 
-1. Selecione a categoria desejada:
+1. Select a categoria desejada: Categoria favorita, Primeira categoria, Segunda categoria, Terceira categoria, Quarta categoria ou Quinta categoria. As opções &quot;Categoria favorita&quot; e &quot;Primeira categoria&quot; são equivalentes.
 
    ![Afinidade de categorias > Categoria](assets/affinity-category.png)
 
-   As categorias incluem:
-
-   * Categoria favorita
-   * Primeira categoria
-   * Segunda categoria
-   * Terceira categoria
-   * Quarta categoria
-   * Quinta categoria
-
-   As opções &quot;Categoria favorita&quot; e &quot;Primeira categoria&quot; são equivalentes.
-
-1. Escolha o avaliador:
-
-   * Contém (não diferencia maiúsculas de minúsculas)
-   * Não contém (não diferencia maiúsculas de minúsculas)
-   * Igual
+1. Escolha o avaliador: Contém (não diferencia maiúsculas de minúsculas), Não contém (não diferencia maiúsculas de minúsculas) ou Igual a.
 
 1. Especifique cada novo valor em uma linha separada (por exemplo, &quot;sapatos&quot;).
+
 1. Clique em **[!UICONTROL Salvar]**.
 
-### Usar o público-alvo da afinidade de categorias em uma atividade {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
+### Usar o público-alvo da afinidade de categorias em uma atividade {#use-in-activity}
 
-Você pode usar públicos-alvo de afinidade de categorias em qualquer atividade. Durante o fluxo de trabalho guiado de três etapas, na etapa **[!UICONTROL Target]**, escolha o público-alvo desejado.
+Os públicos-alvo de afinidade de categorias podem ser usados em qualquer atividade. Durante o fluxo de trabalho guiado de três etapas, na etapa **[!UICONTROL Target]**, escolha o público-alvo desejado.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

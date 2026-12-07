@@ -1,7 +1,7 @@
 ---
 keywords: Direcionamento;públicos-alvo
-description: Saiba como usar os públicos-alvo no [!DNL Adobe Target] para direcionar conteúdo e experiências diferentes para públicos-alvo específicos para otimizar seus esforços de marketing na Web.
-title: Como posso usar [!UICONTROL Públicos-alvo] para direcionar conteúdo diferente para segmentos específicos?
+description: Saiba como usar públicos no Adobe Target para exibir diferentes conteúdos e experiências para grupos específicos de visitantes.
+title: Introdução aos públicos-alvo
 feature: Audiences
 role: User
 level: Beginner
@@ -18,36 +18,43 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 38%
+source-wordcount: '302'
+ht-degree: 5%
 ---
-# Introdução aos públicos-alvo
+# Introdução aos públicos-alvo {#get-started-audiences}
 
-Use os públicos no [!DNL Adobe Target] para direcionar conteúdo e experiências diferentes para públicos-alvo específicos para otimizar o marketing da Web, ao exibir as mensagens certas para as pessoas certas, na hora certa.
+>[!BEGINSHADEBOX]
 
-Um público-alvo é um grupo de novatos em atividade semelhante que visualizam uma atividade direcionada. Um público-alvo é um grupo de pessoas com as mesmas características, como novos visitantes, visitantes recorrentes ou visitantes recorrentes da Califórnia. Se um visitante for identificado como parte de um público-alvo, o [!DNL Target] determinará qual experiência deve ser exibida com base nos critérios estabelecidos quando a atividade foi criada.
+**Nesta página:** saiba o que são públicos-alvo e como [!DNL Target] os utiliza para exibir o conteúdo correto às pessoas certas.
 
-Por padrão, o tráfego é dividido igualmente entre as experiências. No entanto, é possível especificar alvos de porcentagem para cada experiência.
+>[!ENDSHADEBOX]
 
-Os públicos-alvo também podem se basear em regras. Um público-alvo baseado em regras baseia-se nas informações coletadas sobre o visitante, como o local, navegador, sistema operacional, dispositivo móvel ou outros dados do visitante.
+Os públicos-alvo no [!DNL Adobe Target] direcionam conteúdo e experiências diferentes para grupos específicos de visitantes, o que otimiza o marketing da Web ao exibir as mensagens certas para as pessoas certas, na hora certa.
+
+Um público-alvo é um grupo de novatos em atividade semelhante que visualizam uma atividade direcionada. Os membros de um público-alvo têm as mesmas características, como novos visitantes, visitantes recorrentes ou visitantes recorrentes da Califórnia. Os públicos-alvo também podem se basear em regras. Um público-alvo baseado em regras baseia-se nas informações coletadas sobre o visitante, como o local, navegador, sistema operacional, dispositivo móvel ou outros dados do visitante.
+
+Quando um visitante acessa uma página onde uma atividade está configurada, [!DNL Target] determina se o visitante se qualifica como membro de um público-alvo que foi identificado para a atividade:
+
+* Se o visitante for identificado como parte de um público de direcionamento, [!DNL Target] determinará qual experiência deve ser exibida, com base nos critérios definidos durante a criação da atividade. Por padrão, o tráfego é dividido igualmente entre as experiências, mas uma meta de porcentagem pode ser especificada para cada experiência.
+* Se o visitante não puder ser identificado como membro de um público-alvo de direcionamento, será mostrado ao visitante o conteúdo padrão e não estará incluído nos relatórios para essa atividade.
 
 Para mostrar o mesmo conteúdo para todos, mas dividir os dados de relatório por grupo, use filtros de segmento em vez de públicos.
 
-Quando um visitante acessa uma página onde você configurou uma atividade, o [!DNL Target] determina se o visitante se qualifica como membro de um público-alvo que foi identificado para a atividade. Se o visitante não puder ser identificado como membro de um público-alvo de direcionamento, será mostrado para esse visitante o conteúdo padrão e não estará incluído nos relatórios para essa atividade.
+## Vídeo de treinamento {#training-video}
 
-Se o visitante for identificado como parte de um público-alvo de direcionamento, o [!DNL Target] determinará qual experiência deve ser exibida, com base nos critérios estabelecidos quando a atividade foi criado.
++++ Direcionamento de atividade (2:13)
 
-## Vídeo de treinamento: Direcionamento de atividade (2:13) ![Selo do tutorial](/help/main/assets/tutorial.png)
+Este vídeo inclui informações sobre a configuração de direcionamento e públicos-alvo:
 
-Este vídeo inclui informações sobre a configuração do direcionamento e dos públicos-alvo.
-
-* Designar um público-alvo para sua atividade
+* Atribuir um público-alvo a uma atividade
 * Controle do tráfego
-* Selecione seu método de alocação de tráfego
+* Select o método de alocação de tráfego
 * Aloque o tráfego entre diferentes experiências
 
->[!VIDEO](https://video.tv.adobe.com/v/3507593?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}
