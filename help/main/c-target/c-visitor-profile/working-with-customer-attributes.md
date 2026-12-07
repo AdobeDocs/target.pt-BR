@@ -47,7 +47,7 @@ Os dados de clientes corporativos coletados por meio de várias fontes e armazen
 
 ## Como os atributos do cliente funcionam {#overview}
 
-O serviço [Atributos do Cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html) faz parte da [!DNL Adobe Experience Cloud] e fornece às empresas uma ferramenta para enviar os dados dos clientes para a plataforma [!DNL Experience Cloud].
+O serviço [Atributos do Cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=pt-BR) faz parte da [!DNL Adobe Experience Cloud] e fornece às empresas uma ferramenta para enviar os dados dos clientes para a plataforma [!DNL Experience Cloud].
 
 Os dados incorporados à [!DNL Experience Cloud] estão disponíveis para todos os fluxos de trabalho da [!DNL Experience Cloud]. [!DNL Target] usa esses dados para direcionar clientes recorrentes com base em atributos. [!DNL Adobe Analytics] consome esses atributos, e eles podem ser usados para análise e segmentação.
 
@@ -59,7 +59,7 @@ Considere as informações a seguir ao trabalhar com atributos do cliente e [!DN
 
 ### Pré-requisitos e uploads {#prerequisites-uploads}
 
-* Alguns pré-requisitos devem ser atendidos antes de usar o serviço **[!UICONTROL Atributos do cliente]**. Para obter mais informações, consulte [Atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0).
+* Alguns pré-requisitos devem ser atendidos antes de usar o serviço **[!UICONTROL Atributos do cliente]**. Para obter mais informações, consulte [Atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=pt-BR#section_BD38693AFBF34926BA28E964963B4EA0).
 * Esteja ciente das limitações relacionadas aos uploads de arquivo, conforme documentado em [arquivos de dados e fontes de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR). Como prática recomendada:
 
   * Carregar arquivos grandes únicos (dentro dos [limites especificados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=pt-BR)). Arquivos grandes únicos são preferidos sobre vários arquivos menores.
@@ -86,7 +86,7 @@ Conclua as etapas a seguir para usar os dados do CRM no [!DNL Target], conforme 
 
 ![fluxo de trabalho do crm](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-As instruções detalhadas para concluir cada uma das seguintes tarefas podem ser encontradas em [Criar uma fonte de atributo do cliente e carregar o arquivo de dados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html).
+As instruções detalhadas para concluir cada uma das seguintes tarefas podem ser encontradas em [Criar uma fonte de atributo do cliente e carregar o arquivo de dados](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=pt-BR).
 
 1. Em [!DNL Experience Cloud], clique no ícone de menu ( ![ícone de menu](/help/main/c-target/c-visitor-profile/assets/menu-icon.png) ) e clique em **[!UICONTROL Atributos do cliente]**.
 
@@ -115,7 +115,7 @@ As instruções detalhadas para concluir cada uma das seguintes tarefas podem se
    O arquivo de dados deve estar em conformidade com os requisitos de upload de arquivo e não deve exceder 100 MB. Se o arquivo for muito grande ou os dados tiverem de ser carregados de forma recorrente, os arquivos poderão ser carregados por FTP.
 
    * **HTTPS:** arraste e solte o arquivo de dados .csv ou clique em **[!UICONTROL Procurar]** para carregar do sistema de arquivos.
-   * **FTP:** clique no link do FTP para [carregar o arquivo por meio do FTP](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html). Primeiro, forneça uma senha para o servidor FTP fornecido pela Adobe. Especifique a senha e clique em **[!UICONTROL Concluído]**.
+   * **FTP:** clique no link do FTP para [carregar o arquivo por meio do FTP](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html?lang=pt-BR). Primeiro, forneça uma senha para o servidor FTP fornecido pela Adobe. Especifique a senha e clique em **[!UICONTROL Concluído]**.
 
    Em seguida, transfira o arquivo CSV, ZIP ou GZIP para o servidor FTP. Após a transferência ser bem-sucedida, crie um arquivo com o mesmo nome e a extensão `.fin`. Transfira este arquivo vazio para o servidor. Isso indica um Fim de Transferência, e o [!DNL Experience Cloud] começa a processar o arquivo de dados.
 
@@ -129,7 +129,7 @@ As instruções detalhadas para concluir cada uma das seguintes tarefas podem se
 
 1. Configurar assinaturas e ativar a fonte de atributo.
 
-   Clique em **[!UICONTROL Adicionar inscrição]**, em seguida, selecione a solução para inscrever esses atributos. [Configurar assinaturas](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html) define o fluxo de dados entre o [!DNL Experience Cloud] e as soluções. Ativar a fonte de atributo permite que os dados fluam para as soluções assinadas. Os registros do cliente que foram carregados são combinados com sinais de ID recebidos do site ou aplicativo. Para os limites que se aplicam a esta etapa, consulte [Limites](#limits).
+   Clique em **[!UICONTROL Adicionar inscrição]**, em seguida, selecione a solução para inscrever esses atributos. [Configurar assinaturas](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html?lang=pt-BR) define o fluxo de dados entre o [!DNL Experience Cloud] e as soluções. Ativar a fonte de atributo permite que os dados fluam para as soluções assinadas. Os registros do cliente que foram carregados são combinados com sinais de ID recebidos do site ou aplicativo. Para os limites que se aplicam a esta etapa, consulte [Limites](#limits).
 
 ### Limites {#limits}
 
@@ -171,9 +171,9 @@ Para uma implementação bem-sucedida, passe `mbox3rdPartyId` como parâmetro pa
 
 ### Usar o serviço da Experience Cloud ID {#experience-cloud-id}
 
-Se o serviço da Experience Cloud ID for usado, a ID do cliente e o Estado de autenticação deverão ser definidos para usar os atributos do cliente no direcionamento. Para obter mais informações, consulte [IDs do cliente e Estado de autenticação](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html).
+Se o serviço da Experience Cloud ID for usado, a ID do cliente e o Estado de autenticação deverão ser definidos para usar os atributos do cliente no direcionamento. Para obter mais informações, consulte [IDs do cliente e Estado de autenticação](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=pt-BR).
 
-Para obter mais informações sobre como usar os Atributos do cliente no [!DNL Target], consulte [Criar e carregar dados de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html).
+Para obter mais informações sobre como usar os Atributos do cliente no [!DNL Target], consulte [Criar e carregar dados de atributos do cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=pt-BR).
 
 ## Problemas encontrados com frequência {#issues}
 
