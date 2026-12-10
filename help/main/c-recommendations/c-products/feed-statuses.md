@@ -2,7 +2,7 @@
 keywords: feed de recomendações;status do feed;erro de upload;testar conexão;solução de problemas
 description: Saiba como ler o status de um feed, entender erros de carregamento e corrigir falhas comuns de feed em [!DNL Adobe Target] [!DNL Recommendations].
 title: Status do Feed e Erros de Upload em [!DNL Target Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=pt-BR#premium newtab=true" tooltip="Consulte o que está incluído no Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
