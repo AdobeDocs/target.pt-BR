@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # Feeds {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** saiba como os feeds importam entidades para [!DNL Adobe Target Recommendations], quais tipos de origem estão disponíveis e como criar e testar um feed.
+**Nesta página:** saiba como os feeds importam entidades para [!DNL Adobe Target Recommendations], quais tipos de origem estão disponíveis e como criar, testar e diagnosticar ou solucionar problemas com os feeds.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ A lista **[!UICONTROL Feeds]** (**[!UICONTROL Recommendations]** > **[!UICONTROL
 | Coluna | Descrição |
 |---|---|
 | **Nome** | O nome do feed especificado durante a criação. Para editar o nome de um feed, edite o próprio feed. Quando você salva o feed com o novo nome, ele é atualizado. |
-| **Status** | O status atual do feed. Os feeds com problema exibem **[!UICONTROL Falha no carregamento]** ou **[!UICONTROL Parcialmente importado]**. Select o feed para abrir a caixa de diálogo de detalhes. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **Status** | O [status](/help/main/c-recommendations/c-products/feed-statuses.md) atual do feed. Os feeds com problema exibem **[!UICONTROL Falha no carregamento]** ou **[!UICONTROL Parcialmente importado]**. Select o feed para abrir a caixa de diálogo de detalhes. Consulte [Descobrir por que um feed falhou](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors). |
 | **Tipo** | Os tipos incluem [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) e [Classificações do Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Itens** | Exibe o número de itens no feed. |
 | **Agenda** | Exibe o agendamento de atualização do feed: **[!UICONTROL Diariamente]**, **[!UICONTROL Semanalmente]**, **[!DNL Every 2 Weeks]** ou **[!UICONTROL Nunca]**. |
@@ -297,13 +297,11 @@ A fonte determina onde [!DNL Recommendations] recupera os dados da entidade que 
 
 1. (Condicional) Se você selecionou **[!UICONTROL Classificações do Analytics]**, escolha o conjunto de relatórios na lista suspensa.
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. Teste a conexão com o feed. Por padrão, o [!DNL Target] testa a conexão com seu feed pela URL, FTP ou SFTP antes de você poder continuar. Se a configuração do feed não for válida, você não poderá ir para a próxima etapa, o que impede a criação de um feed incorreto. Você também pode clicar em **[!UICONTROL Testar Conexão]** para executar o teste sozinho.
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   Observe que o teste não salva o feed, portanto, você pode encontrar e corrigir problemas com o URL ou as credenciais antes que o feed comece a falhar.
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![Criar página de Feed](../assets/feeds_9.png)
 
 1. Clique na seta **[!UICONTROL Avançar]** para exibir as opções de **[!UICONTROL Agendar]** e selecione uma opção de atualização:
 
@@ -328,9 +326,7 @@ A fonte determina onde [!DNL Recommendations] recupera os dados da entidade que 
 
 1. Clique em **[!UICONTROL Salvar]**.
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+Depois de criar ou editar um feed, ele é executado imediatamente e, em seguida, é atualizado de acordo com suas configurações. O feed deve sincronizar, processar e indexar antes que seus dados estejam disponíveis. O processamento continua mesmo se você fechar [!DNL Target], e você pode seguir o progresso na lista **[!UICONTROL Feeds]** com o [status do feed](/help/main/c-recommendations/c-products/feed-statuses.md#status).
 
 Durante a indexação, os produtos e cabeçalhos de feed são exibidos antes de valores individuais, de modo que você já pode pesquisar produtos e criar coleções, exclusões, designs e atividades.
 
