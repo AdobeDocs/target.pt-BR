@@ -3,10 +3,10 @@ user-guide-title: Guia do profissional de negócios do Adobe Target
 breadcrumb-title: Guia do Target
 user-guide-description: Descubra como personalizar as experiências dos clientes em sites, aplicativos e redes sociais para aumentar a receita.
 feature-set: Target
-source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
+source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 70%
+source-wordcount: '1328'
+ht-degree: 69%
 ---
 
 # Guia do profissional de negócios do Adobe Target {#using}
@@ -289,7 +289,9 @@ ht-degree: 70%
     + [Introdução a entidades](c-recommendations/c-products/products.md)
     + [Atributos da entidade](c-recommendations/c-products/entity-attributes.md)
     + [Atributos de entidade personalizados](c-recommendations/c-products/custom-entity-attributes.md)
-    + [Feeds](c-recommendations/c-products/feeds.md)
+    + Feeds {#feeds}
+      + [Criar feeds](c-recommendations/c-products/feeds.md)
+      + {hide-from-toc}[Status do feed e erros de carregamento](c-recommendations/c-products/feed-statuses.md)
     + [Pesquisa no catálogo](c-recommendations/c-products/catalog-search.md)
     + [Coleções](c-recommendations/c-products/collections.md)
     + [Exclusões](c-recommendations/c-products/exclusions.md)
@@ -331,4 +333,4 @@ ht-degree: 70%
   + [Limites](r-troubleshooting-target/target-limits.md)
 + APIs do Target {#apis}
   + [Introdução aos SDKs e APIs do Adobe Target](/help/main/api/api-overview.md)
-+ [Recursos e informações de contato &#x200B;](cmp-resources-and-contact-information.md)
++ [Recursos e informações de contato ](cmp-resources-and-contact-information.md)
