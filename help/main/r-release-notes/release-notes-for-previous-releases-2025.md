@@ -4,7 +4,7 @@ description: Veja uma lista de recursos, aprimoramentos e correções incluídos
 title: Quais recursos estão incluídos nas versões anteriores de 2025?
 feature: Release Notes
 TQID: 'https://experienceleague.adobe.com/cjheajZKokzwCNspfQckh6PHh5ecetdj7vZrrq9IqXw'
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '25402'
 ht-degree: 5%
@@ -1053,7 +1053,7 @@ Devido aos problemas recentes identificados, principalmente relacionados às per
 
 +++Ver detalhes
 
-* Adição de um novo [!DNL Recommendations] feed [status](/help/main/c-recommendations/c-products/feeds.md#status): [!UICONTROL Falha na importação parcial]. (KB-2215)
+* Adição de um novo [!DNL Recommendations] feed [status](/help/main/c-recommendations/c-products/feed-statuses.md#status): [!UICONTROL Falha na importação parcial]. (KB-2215)
 * Correção de um problema que afetava o fluxo de trabalho de criação da atividade ao adicionar [!DNL Recommendations] com [!UICONTROL promoções]. Quando os usuários selecionaram &quot;[!UICONTROL Promover por atributo]&quot; e adicionaram uma regra de filtragem (por exemplo, [!UICONTROL Correspondência de Parâmetros]), o tipo de regra e os valores de operando selecionados não foram retidos após salvar e editar novamente a atividade. Após a reabertura, o tipo de regra do filtro seria alterado inesperadamente e os valores do operando estariam ausentes. (TGT-53059)
 * Correção de um problema na interface do usuário do [!DNL Recommendations] em que qualquer promoção criada com uma única regra era interpretada e exibida incorretamente como um tipo de promoção &quot;Lista de itens&quot;, independentemente da lógica da regra. (TGT-53063)
 * Correção de um problema ao usar a [!UICONTROL Visão geral]interface atualizada, o botão &quot;[!UICONTROL Baixar dados de recomendações]&quot; estava ausente para [!UICONTROL Direcionamento de experiência] (XT) que inclui [!DNL Recommendations]. (TGT-52730 e TGT-52756)

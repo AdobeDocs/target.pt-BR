@@ -3,7 +3,7 @@ keywords: Notas de versão;notas de pré-lançamento;aprimoramentos futuros;corr
 description: Veja uma lista de recursos, aprimoramentos e correções incluídos em versões anteriores do Adobe Target.
 title: Quais recursos estão incluídos nas versões anteriores?
 feature: Release Notes
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 47%
@@ -1829,7 +1829,7 @@ Devido aos problemas recentes identificados, principalmente relacionados às per
 
 +++Ver detalhes
 
-* Adição de um novo [!DNL Recommendations] feed [status](/help/main/c-recommendations/c-products/feeds.md#status): [!UICONTROL Falha na importação parcial]. (KB-2215)
+* Adição de um novo [!DNL Recommendations] feed [status](/help/main/c-recommendations/c-products/feed-statuses.md#status): [!UICONTROL Falha na importação parcial]. (KB-2215)
 * Correção de um problema que afetava o fluxo de trabalho de criação da atividade ao adicionar [!DNL Recommendations] com [!UICONTROL promoções]. Quando os usuários selecionaram &quot;[!UICONTROL Promover por atributo]&quot; e adicionaram uma regra de filtragem (por exemplo, [!UICONTROL Correspondência de Parâmetros]), o tipo de regra e os valores de operando selecionados não foram retidos após salvar e editar novamente a atividade. Após a reabertura, o tipo de regra do filtro seria alterado inesperadamente e os valores do operando estariam ausentes. (TGT-53059)
 * Correção de um problema na interface do usuário do [!DNL Recommendations] em que qualquer promoção criada com uma única regra era interpretada e exibida incorretamente como um tipo de promoção &quot;Lista de itens&quot;, independentemente da lógica da regra. (TGT-53063)
 * Correção de um problema ao usar a [!UICONTROL Visão geral]interface atualizada, o botão &quot;[!UICONTROL Baixar dados de recomendações]&quot; estava ausente para [!UICONTROL Direcionamento de experiência] (XT) que inclui [!DNL Recommendations]. (TGT-52730 e TGT-52756)

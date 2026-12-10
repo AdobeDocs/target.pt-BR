@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # Feeds {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**Nesta página:** saiba como os feeds importam entidades para [!DNL Adobe Target Recommendations], quais tipos de origem estão disponíveis e como criar e monitorar um feed.
+**Nesta página:** saiba como os feeds importam entidades para [!DNL Adobe Target Recommendations], quais tipos de origem estão disponíveis e como criar e testar um feed.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ A lista **[!UICONTROL Feeds]** (**[!UICONTROL Recommendations]** > **[!UICONTROL
 | Coluna | Descrição |
 |---|---|
 | **Nome** | O nome do feed especificado durante a criação. Para editar o nome de um feed, edite o próprio feed. Quando você salva o feed com o novo nome, ele é atualizado. |
-| **Status** | O [status](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0) atual do feed. |
+| **Status** | O status atual do feed. Os feeds com problema exibem **[!UICONTROL Falha no carregamento]** ou **[!UICONTROL Parcialmente importado]**. Select o feed para abrir a caixa de diálogo de detalhes. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Tipo** | Os tipos incluem [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) e [Classificações do Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Itens** | Exibe o número de itens no feed. |
 | **Agenda** | Exibe o agendamento de atualização do feed: **[!UICONTROL Diariamente]**, **[!UICONTROL Semanalmente]**, **[!DNL Every 2 Weeks]** ou **[!UICONTROL Nunca]**. |
@@ -77,7 +77,7 @@ A lista **[!UICONTROL Feeds]** (**[!UICONTROL Recommendations]** > **[!UICONTROL
 
 * Clique no ícone **[!UICONTROL Personalizar Tabela]** ( ![Ícone Personalizar Tabela](/help/main/assets/icons/ColumnSetting.svg) ) para selecionar ou desmarcar as colunas que deseja exibir.
 * Clique no ícone **[!UICONTROL Informações]** ( ![ícone Informações](/help/main/assets/icons/InfoOutline.svg) ) para exibir um cartão que exibe a data do último carregamento e a URL do feed.
-* Clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) para acessar as seguintes ações: **[!UICONTROL Desativar]**, **[!DNL Edit]**, **[!UICONTROL Copiar]** e **[!UICONTROL Excluir]**.
+* Clique no ícone **[!UICONTROL Mais Ações]** ( ![Ícone Mais Ações](/help/main/assets/icons/MoreSmallList.svg) ) para acessar as seguintes ações: **[!UICONTROL Desativar]**, **[!DNL Edit]**, **[!UICONTROL Exibir histórico de carregamento]**, **[!UICONTROL Copiar]** e **[!UICONTROL Excluir]**.
 
 ## Tipos de Source {#source-types}
 
@@ -297,6 +297,14 @@ A fonte determina onde [!DNL Recommendations] recupera os dados da entidade que 
 
 1. (Condicional) Se você selecionou **[!UICONTROL Classificações do Analytics]**, escolha o conjunto de relatórios na lista suspensa.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. Clique na seta **[!UICONTROL Avançar]** para exibir as opções de **[!UICONTROL Agendar]** e selecione uma opção de atualização:
 
    * **[!UICONTROL Diariamente]**
@@ -320,74 +328,13 @@ A fonte determina onde [!DNL Recommendations] recupera os dados da entidade que 
 
 1. Clique em **[!UICONTROL Salvar]**.
 
-Depois de criar ou editar um feed, ele é executado imediatamente e, em seguida, é atualizado de acordo com suas configurações. O feed deve sincronizar, processar e indexar antes que seus dados estejam disponíveis. O processamento continua mesmo se você fechar [!DNL Target], e você pode seguir o progresso na lista **[!UICONTROL Feeds]** com o [status do feed](/help/main/c-recommendations/c-products/feeds.md#status).
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 Durante a indexação, os produtos e cabeçalhos de feed são exibidos antes de valores individuais, de modo que você já pode pesquisar produtos e criar coleções, exclusões, designs e atividades.
 
 O status &quot;Success&quot; significa que o arquivo foi encontrado e analisado corretamente. Seus dados estão disponíveis somente após a indexação, que leva mais tempo para arquivos maiores. Uma falha pode resultar de um URL incorreto ou informações de FTP, um arquivo ausente ou um erro de análise.
-
-## Status do feed e indicadores {#concept_E475986720D1400999868B3DFD14A7A0}
-
-Esta seção descreve os status possíveis do feed e seus indicadores.
-
-### Status do feed {#status}
-
-A seguir, estão os possíveis status de um feed:
-
-| Status | Descrição |
-|--- |--- |
-| **[!UICONTROL Sincronizando]** | Os detalhes de configuração do feed estão sendo salvos em [!DNL Target]. |
-| **[!UICONTROL Falha na sincronização]** | Os detalhes de configuração do feed não puderam ser salvos em [!DNL Target]. Tente novamente. |
-| **[!UICONTROL Nenhum feed executado]** | Você criou um feed, mas ele não foi agendado (a frequência está definida como Nunca). |
-| Agendado na *data e hora* | O feed não foi executado, mas está agendado para execução na data e hora especificada. |
-| **[!UICONTROL Aguardando o download]** | [!DNL Target] está se preparando para baixar o arquivo de feed. |
-| **[!UICONTROL Baixando Arquivo de Feed]** | [!DNL Target] está baixando o arquivo de feed. |
-| **[!UICONTROL Importando itens]** | [!DNL Target] está importando itens do arquivo de feed. |
-| Feed importado com êxito no *momento* | [!DNL Target] importou o arquivo de feed para o sistema de entrega de conteúdo. Os atributos do item foram alterados no sistema de entrega de conteúdo e serão refletidos em breve nas recomendações entregues. Se você não vir as alterações esperadas, tente novamente e atualize a página que contém as recomendações.<br>Observações:<ul><li>Se as alterações nos atributos de um item resultarem na exclusão de um item das recomendações, a exclusão será refletida imediatamente. Se um item for recém-adicionado ou se as alterações nos atributos resultarem na exclusão de um item *não mais* das recomendações, isso não será refletido até a atualização do próximo algoritmo, que ocorre em 24 horas.</li><li>Quando este status é exibido, as atualizações podem ainda não ser refletidas na interface do usuário da **[!UICONTROL Pesquisa no catálogo]**. Um status separado está listado em **[!UICONTROL Pesquisa no Catálogo]**, indicando a última vez que o catálogo pesquisável foi atualizado.</li></ul> |
-| Falha na importação parcial | Nem todas as linhas do arquivo de feed foram carregadas. Consulte [Falha na importação parcial](#partial-import-failed). |
-| **[!UICONTROL Falha ao indexar]** | Ocorreu uma falha na operação de índice. Tente novamente. |
-| **[!UICONTROL Servidor Não Encontrado]** | Os locais FTP, SFTP ou URL são inválidos ou inacessíveis. |
-
-#### Falha na importação parcial {#partial-import-failed}
-
-Anteriormente, quando nem todas as linhas eram carregadas, o feed ainda era marcado como sucesso. Isso dava a falsa impressão de que todas as linhas tinham sido carregadas. A mensagem agora declara o que aconteceu: o feed é marcado como falha de importação parcial em vez de sucesso.
-
-O cenário a seguir mostra por que uma importação parcial de feed pode ocorrer:
-
-* Você carregou um arquivo de feed para o ambiente de produção, por exemplo, 100 linhas.
-* O feed executou e carregou 80 dessas linhas e descartou 20 linhas devido à formatação incorreta, o campo excedeu os caracteres e assim por diante.
-* O feed foi marcado como sucesso na interface do usuário, dando a impressão de que todas as 100 linhas foram carregadas.
-* Você está esperando alguns desses 20 produtos no delivery de uma atividade, mas isso não está acontecendo.
-* O feed que você carregou tem os detalhes dos produtos em questão, mas você não os vê no back-end ao consultar por meio da API de entidade, o que mostra que eles não estão no back-end.
-
-Para atualizar um feed (por exemplo, para fazer alterações na sua configuração de feed ou arquivo de feed), abra o feed, faça qualquer alteração desejada e clique em **[!UICONTROL Salvar]**. As entidades carregadas expiram após 61 dias. Consulte a observação na [Visão geral dos feeds](#concept_D1E9C7347C5D4583AA69B02E79607890) para saber a frequência do upload.
-
-### Indicadores de status do feed {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-O indicadores de status do feed a seguir são exibidos na coluna **[!UICONTROL Status]**:
-
-| Indicador de status | Descrição |
-|--- |--- |
-| Indicador de status verde | Quando um feed acaba de indexar de modo bem-sucedido, um ponto de status verde indica que o feed está em um estado bem-sucedido. |
-| Indicador de status amarelo | Quando um feed ou índice de feed é atrasado em 25% da frequência de feed, um ponto de status amarelo é exibido. Por exemplo, um ponto amarelo é exibido para um feed definido para execução diária, se o índice não tiver sido concluído seis horas após o horário agendado. Observação: assim que o status do feed for &quot;Aguardando para fila de índice&quot;, os novos valores atualizados estarão disponíveis no processamento de entrega e critérios. |
-| Indicador de status branco | Quando um feed não está agendado, um ponto de status branco indica que o feed ainda não foi executado. |
-| Indicador de status vermelho | Se o feed não carregar dados no servidor, um indicador de status vermelho será mostrado. |
-
-Considere os exemplos a seguir:
-
-**Exemplo 1:**
-
-* Primeiro dia: o feed é processado diariamente às 9h PST.
-* Dia dois: são 15h30 e o feed não funciona desde ontem às 9h.
-
-O status deve ser amarelo, pois o índice deveria ter sido executado há aproximadamente 6,5 horas. 6,5 horas +24 é 127% da janela de feed.
-
-**Exemplo 2:**
-
-* 1 de janeiro: o feed mensal é processado às 9:00 PST.
-* 3 de fevereiro: são 10h e o feed não é executado por um mês, um dia e uma hora atrás.
-
-O status deve ser amarelo, pois o índice deveria ter sido executado há aproximadamente um dia e uma hora. Embora isso seja somente (31+(1/25))/30 = 1,03% da configuração de frequência, ultrapassou o máximo de atraso de um dia.
 
 ## Vídeos de treinamento
 
