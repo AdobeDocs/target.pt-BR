@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # Insights de IA {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >A seção **[!UICONTROL Insights de IA]** está disponível apenas para atividades de **[!UICONTROL Teste A/B]** com alocação de tráfego **[!UICONTROL Manual]**.
 
 O menu **[!UICONTROL Insights de IA]** em sua **[!UICONTROL Visão geral da atividade]** fornece acesso a insights e oportunidades de otimização. Use esta guia para revisar os aprendizados dos experimentos, comparar tratamentos e identificar alterações que possam melhorar as taxas de conversão.
+
+O banner **[!UICONTROL Status da atividade]** da guia **[!UICONTROL Insights de IA]** exibe o status da atividade, as recomendações e os avisos para ajudá-lo a decidir sobre a próxima etapa:
+
+* **Status**: a significância estatística, a experiência principal e o tempo estimado para significância.
+* **[!UICONTROL Recomendação]**: a próxima etapa sugerida, por exemplo, interromper a atividade e implantar a experiência vencedora ou interromper uma atividade que provavelmente não atingirá significância.
+* **Avisos**: problemas como exibições ou resultados ausentes, tráfego lento ou aumento negativo alto.
+
+As recomendações são somente informativas. [!DNL Target] não interrompe uma atividade ou implanta uma experiência automaticamente.
+
+![](assets/ai-insights-activity-status.png)
 
 ## Configuração de insights e oportunidades de IA
 
@@ -75,7 +85,7 @@ A métrica primária é retirada automaticamente das configurações de relatór
 
 1. Abra sua atividade no [!DNL Adobe Target].
 
-1. Selecione o menu **[!UICONTROL Insights de IA]** para abrir o painel de configuração.
+1. Use o menu **[!UICONTROL Insights de IA]** para abrir o painel de configuração.
 
 1. Clique em ![](assets/do-not-localize/Smock_Edit_18_N.svg) para criar uma hipótese para seu experimento.
 
