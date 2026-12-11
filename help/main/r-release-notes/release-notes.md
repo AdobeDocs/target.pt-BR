@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1165'
+ht-degree: 14%
 ---
 # Notas de versão do [!DNL Target] (atuais)
 
@@ -40,7 +40,84 @@ Explore os recursos, aprimoramentos e correções mais recentes no [!DNL Adobe T
 
 Os números de edição, como TGT-12345, são para uso interno [!DNL Adobe].
 
-## [!DNL Target Standard/Premium] 26.12.1 (10 de dezembro de 2026)
+## [!DNL Target Standard/Premium] 26.12.2 (11 de dezembro de 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Prioridades acionáveis adicionadas ao menu Atividades</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>A nova página <strong>Prioridades acionáveis</strong> centraliza as situações na sua conta [!DNL Target] que exigem uma decisão ou uma ação, o que elimina a necessidade de examinar cada atividade individualmente. O [!DNL Target] analisa os dados da sua conta diariamente e exibe cada situação detectada como um cartão que os descreve e recomenda a próxima etapa.</p>
+<ul>
+<li>A guia <strong>Precisa de atenção</strong> identifica os testes ao vivo que estão prontos para uma decisão, que estão em tendência de ganhar ou que provavelmente não produzirão um resultado conclusivo.</li>
+<li>A guia <strong>Candidatos a Teste</strong> identifica locais de alto tráfego que nenhuma atividade usa e recursos de personalização que sua conta ainda não usa.</li>
+<li>A guia <strong>Limpeza</strong> lista os públicos salvos que não são mais modificados ou usados, para que você possa reutilizá-los ou excluí-los.</li>
+<li>Nos cartões, você pode diagnosticar um teste, criar um teste ou revisar os públicos-alvo não utilizados com o [!DNL Coworker].</li>
+</ul>
+<p>Para acessar esta página, selecione <strong>Atividades</strong> &gt; <strong>Prioridades acionáveis</strong>.</p>
+<p>Para obter mais informações, consulte a <a href="../c-activities/actionable-priorities.md">página de prioridades acionáveis</a>.</p>
+<p>Referência do problema: TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>Adição de mensagens de erro de teste de conexão e upload aos feeds do Recommendations</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] O agora fornece comentários mais detalhados sobre os uploads do feed do [!DNL Recommendations]. Quando um carregamento falha ou é importado apenas parcialmente, a interface do usuário do [!DNL Target] indica a causa do problema e a próxima etapa recomendada, que ajuda a resolver problemas de feed antes que eles afetem suas recomendações.</p>
+<ul>
+<li>Um botão <strong>Testar Conexão</strong> verifica se [!DNL Target] pode acessar o feed antes de salvá-lo.</li>
+<li>Os detalhes do Feed mostram a última tentativa de upload, os itens com falha de uma importação parcial com o motivo de cada falha e o histórico de upload do feed.</li>
+<li>Se sua organização tiver acesso a [!DNL Coworker], <strong>Peça ajuda ao colega</strong> para corrigir o erro.</li>
+</ul>
+<p>Para obter mais informações, consulte <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">Descobrir por que um feed falhou</a>.</p>
+<p>Referência do problema: TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| Área | Alteração | Problema |
+|---|---|---|
+| [!UICONTROL Relatórios] | **Sobreposição de segmentos no painel lateral de relatórios de segmentos automatizados**<br> Correção de um problema em que os detalhes do segmento no painel lateral do relatório de segmentos automatizados se sobrepunham, tornando-os ilegíveis. | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 (3 de dezembro de 2026)
 
 <table>
 <thead>

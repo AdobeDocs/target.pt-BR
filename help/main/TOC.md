@@ -3,9 +3,9 @@ user-guide-title: Guia do profissional de negócios do Adobe Target
 breadcrumb-title: Guia do Target
 user-guide-description: Descubra como personalizar as experiências dos clientes em sites, aplicativos e redes sociais para aumentar a receita.
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 69%
 ---
 
@@ -117,6 +117,7 @@ ht-degree: 69%
 + Atividades {#activities}
   + [Introdução a atividades](c-activities/activities.md)
   + [Painel de insights](c-activities/insights-dashboard.md)
+  + [Prioridades acionáveis](c-activities/actionable-priorities.md)
   + [Calculadora de tamanho da amostra](c-activities/sample-size-calculator.md)
   + [Tipos de atividade do Target](c-activities/target-activities-guide.md)
   + [Editar uma atividade](c-activities/edit-activity.md)
