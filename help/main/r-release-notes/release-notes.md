@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '1165'
-ht-degree: 14%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # Notas de versão do [!DNL Target] (atuais)
 
@@ -61,34 +61,31 @@ Os números de edição, como TGT-12345, são para uso interno [!DNL Adobe].
 <p>Para acessar esta página, selecione <strong>Atividades</strong> &gt; <strong>Prioridades acionáveis</strong>.</p>
 <p>Para obter mais informações, consulte a <a href="../c-activities/actionable-priorities.md">página de prioridades acionáveis</a>.</p>
 <p>Referência do problema: TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
 </td>
 </tr>
 </tbody>
 </table>
 
-<!--
+
 <table>
 <thead>
 <tr>
-<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+<th><strong>Recomendações adicionadas ao banner Insights de IA</strong><br/></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
-<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
-<ul>
-<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
-<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
-<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
-</ul>
-<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
-<p>Issue reference: TOP-6063</p>
+<p>O banner <strong>Status da atividade</strong> na guia <strong>Insights de IA</strong> das atividades A/B manuais qualificadas agora mostra o status da atividade, as recomendações e os avisos para ajudar você a decidir o que fazer a seguir. </p>
+<p>O conselho é apenas informativo. [!DNL Target] não interrompe uma atividade ou implanta uma experiência automaticamente.</p>
+<p>Para obter mais informações, consulte a <a href="../c-activities/ai-insights.md">página Insights de IA</a>.</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>Referência do problema: TOP-6063</p>
 </td>
 </tr>
 </tbody>
 </table>
--->
 
 <table>
 <thead>
@@ -219,5 +216,5 @@ Os recursos a seguir permitem ver as novidades previstas para a próxima versão
 
 | Recurso | Detalhes |
 |---|---|
-| [Atualização de produtos prioritários da Adobe](https://www.adobe.com/br/subscription/priority-product-update.html){target=_blank} | Receba notificações antecipadas sobre futuros aprimoramentos de produtos para o [!DNL Target] e outras soluções da [!DNL Adobe Experience Cloud]. |
+| [Atualização de produtos prioritários da Adobe](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Receba notificações antecipadas sobre futuros aprimoramentos de produtos para o [!DNL Target] e outras soluções da [!DNL Adobe Experience Cloud]. |
 | [Notas de versão do Target - Pré-lançamento](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informações sobre os lançamentos do [!DNL Target] do mês atual, incluindo informações de pré-lançamento. |
