@@ -5,9 +5,9 @@ title: Prioridades acionáveis
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # Prioridades acionáveis {#actionable-priorities}
@@ -43,7 +43,8 @@ Os sinais desta guia aplicam-se apenas aos seguintes testes A/B:
 * Testes A/B manuais que estão ativos, que foram ativados pela primeira vez há pelo menos 14 dias e que não têm uma data final ou uma data final no futuro.
 * Testes que usam o método estatístico [!DNL Target] padrão. Os testes que usam relatórios Bayesianos são excluídos.
 * Testes com uma métrica de meta de conversão ou receita.
-* Testes que usam [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) como fonte de relatórios são avaliados em dados [!DNL Analytics]. Testes que usam [!DNL Customer Journey Analytics] como fonte de geração de relatórios são excluídos.
+* Testes que usam [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) como fonte de relatórios são avaliados em dados [!DNL Analytics].
+* Testes que usam [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md) como fonte de relatórios são avaliados em dados [!DNL Customer Journey Analytics].
 
 Uma experiência é comparada com o controle somente depois de receber pelo menos 1.000 visitantes.
 
