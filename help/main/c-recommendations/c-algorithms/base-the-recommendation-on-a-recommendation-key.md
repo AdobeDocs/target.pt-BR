@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -128,15 +128,21 @@ Por exemplo, visualizar a categoria A e depois a categoria B em uma sessão resu
 Por exemplo, o script a seguir, chamado `recsAttributeRegion`, baseia as recomendações na região do visitante:
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 Da mesma forma, o script a seguir, chamado `recsAttributeLoyaltyTier`, baseia as recomendações no nível de fidelidade do visitante:
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 Depois que o script é criado e ativado, a entrada **[!UICONTROL Region]** ou **[!UICONTROL Camada de Fidelidade]** correspondente fica disponível na lista suspensa de atributos de perfil da janela de criação de critérios. O prefixo `recsAttribute` em si não é mostrado na lista suspensa.

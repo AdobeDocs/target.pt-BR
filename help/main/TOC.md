@@ -3,10 +3,10 @@ user-guide-title: Guia do profissional de negócios do Adobe Target
 breadcrumb-title: Guia do Target
 user-guide-description: Descubra como personalizar as experiências dos clientes em sites, aplicativos e redes sociais para aumentar a receita.
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 69%
+source-wordcount: '1348'
+ht-degree: 68%
 ---
 
 # Guia do profissional de negócios do Adobe Target {#using}
@@ -31,9 +31,13 @@ ht-degree: 69%
     + [Compreensão do tempo limite da interface do Target](/help/main/c-intro/understand-the-target-ui.md)
     + {hide-from-toc}[Perguntas frequentes sobre atualização da interface do usuário do Target](/help/main/c-intro/updated-ui-faq.md)
     + [Glossário](c-intro/glossary.md)
-  + Introdução {#get-started}
+  + Começar {#get-started}
     + [Acessar o Target na Adobe Experience Cloud](c-intro/target-access-from-mac.md)
-    + [Habilidades de colega de trabalho para o Adobe Target](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [Usar o colega de trabalho no Adobe Target](c-intro/coworker-skills.md)
+      + {hide-from-toc}[Usar o Colaborador no Adobe Target](c-intro/coworker-skills-gs.md)
+      + {hide-from-toc}[Colaborador do Adobe Target](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[Colaborador para Otimização da Experiência](c-intro/coworker-experience-optimization-skills.md)
     + Kit de boas-vindas do Adobe Target {#welcome}
       + [Introdução ao kit de boas-vindas do Target](/help/main/c-intro/target-welcome-kit.md)
       + [Capítulo 1: Introdução](/help/main/c-intro/target-welcome-kit-1.md)
@@ -157,7 +161,7 @@ ht-degree: 69%
     + [Ofertas de Automated Personalization do Target](c-activities/t-automated-personalization/ap-target-offers.md)
     + [Gerenciar exclusões](c-activities/t-automated-personalization/managing-exclusions.md)
     + [Oferecer Grupos de relatório na Automated Personalization](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
-    + [Selecionar a experiência de controle](c-activities/t-automated-personalization/experience-as-control.md)
+    + [Select a experiência de controle](c-activities/t-automated-personalization/experience-as-control.md)
     + [Perguntas frequentes sobre Automated Personalization](c-activities/t-automated-personalization/automated-personalization-faq.md)
     + [Solução de problemas de Automated Personalization](c-activities/t-automated-personalization/ap-trouble.md)
   + Direcionamento de experiência {#experience-targeting}
@@ -323,6 +327,7 @@ ht-degree: 69%
     + [Configurações de atividade do Recomendações](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[Pré-visualizar e iniciar atividade do Recomendações](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [Recomendações como oferta](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[Fornecer recomendações específicas do mercado](c-recommendations/deliver-market-specific-recommendations.md)
   + Perguntas frequentes {#recommendations-faq}
     + [Perguntas frequentes do Recomendações](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [Integração do Recomendações ao email](c-recommendations/c-recommendations-faq/integrating-recs-email.md)
